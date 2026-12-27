@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f6fb">
+<title>期末研习室 · 期末复习共享平台</title>
+<meta name="description" content="按教材勾画范围，复习知识点、专项练习、模拟考试与错题巩固。">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="notes.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <button id="brand" class="brand" aria-label="期末研习室首页">
+      <span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M5 8.5c4.2-.9 8.2 0 11 2.5 2.8-2.5 6.8-3.4 11-2.5v16c-4.2-.9-8.2 0-11 2.5-2.8-2.5-6.8-3.4-11-2.5v-16Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M16 11v16M9 13.7l3 .7m8 0 3-.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <span><strong>期末研习室</strong><small>FINAL STUDY</small></span>
+    </button>
+    <div class="topbar-right">
+      <span class="local-badge"><i></i> 本机学习记录</span>
+      <button class="header-action" id="settingsBtn" aria-label="学习数据与设置"><svg viewBox="0 0 24 24" fill="none"><path d="M12 8.5v-5M12 20.5v-5M5.5 12H2.5M21.5 12h-3M7.4 7.4l-2.5-2.5m14.2 14.2-2.5-2.5M7.4 16.6l-2.5 2.5M19.1 4.9l-2.5 2.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/></svg><span>学习数据</span></button>
+    </div>
+  </div>
+</header>
+<div class="app-shell">
+  <aside id="sidebar" class="sidebar" aria-label="导航"></aside>
+  <main id="main" tabindex="-1" aria-live="polite"><div class="loading"><span class="loader"></span><h2>研习室正在准备...</h2><p>加载课程资料与题库</p></div></main>
+</div>
+<footer class="foot"><span>期末研习室</span><span>根据教材勾画范围整理 · 复习辅助，考试范围以授课教师为准</span><span>答题与成绩仅保存在本设备</span></footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog" class="dialog"></dialog>
+<script src="data/network-variants.js" defer onerror="this.remove()"></script>
+<script src="notes-render.js" defer></script>
+<script src="app.js" defer></script>
+</body></html>

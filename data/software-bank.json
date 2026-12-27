@@ -1,0 +1,5646 @@
+[
+  {
+    "id": "s-001",
+    "chapter": 1,
+    "type": "choice",
+    "stem": "某系统先交付查询功能，第二个版本增加预约，第三个版本增加缴费。主要体现的是（ ）。",
+    "topic": "迭代与增量",
+    "source": "教材P28–30；讲义P2",
+    "explanation": "功能范围分批扩大，属于增量。教材P28–30，讲义P2。",
+    "difficulty": "适中",
+    "options": [
+      "原型淘汰",
+      "迭代求精",
+      "增量开发",
+      "瀑布式顺序推进"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-002",
+    "chapter": 1,
+    "type": "choice",
+    "stem": "开发团队在决定是否立项前，评估技术、资金和资源条件，属于软件生命周期的哪个阶段？（ ）",
+    "topic": "生命周期",
+    "source": "教材P22–23；讲义P1",
+    "explanation": "判断项目能否实施是可行性研究。教材P22–23，讲义P1。",
+    "difficulty": "适中",
+    "options": [
+      "可行性研究",
+      "详细设计",
+      "实现",
+      "退役"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-003",
+    "chapter": 1,
+    "type": "choice",
+    "stem": "Scrum团队在一次Sprint结束时，向产品负责人和相关方展示本次完成的产品成果，这对应（ ）。",
+    "topic": "Scrum",
+    "source": "教材P47；课件P172起；讲义P3",
+    "explanation": "评审展示成果；回顾关注团队改进。教材P47，课件P172起，讲义P3。",
+    "difficulty": "适中",
+    "options": [
+      "每日站会",
+      "Sprint计划会议",
+      "Sprint回顾会议",
+      "Sprint评审会议"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-004",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "在类图中，某关联一端的多重度为0..1，表示该端的对象数量（ ）。",
+    "topic": "关联多重性",
+    "source": "教材§2.5；讲义P5",
+    "explanation": "0..1允许缺省或仅一个。教材§2.5，讲义P5。",
+    "difficulty": "适中",
+    "options": [
+      "至少一个",
+      "零个或一个",
+      "恰好一个",
+      "任意多个"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-005",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "以下哪一项属于UML模型的基本构成分类？（ ）",
+    "topic": "UML结构",
+    "source": "教材P67图2-2；讲义P4",
+    "explanation": "UML结构由事物、关系和图构成。教材P67图2-2，讲义P4。",
+    "difficulty": "适中",
+    "options": [
+      "事物",
+      "程序源代码",
+      "数据库索引",
+      "项目预算"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-006",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "类A的某方法临时使用类B作为参数；B的改变可能影响A，但A不拥有B作为成员。这主要是（ ）。",
+    "topic": "依赖关系",
+    "source": "教材§2.5；讲义P5",
+    "explanation": "临时使用且可能受其变化影响，是依赖。教材§2.5，讲义P5。",
+    "difficulty": "适中",
+    "options": [
+      "组合关系",
+      "泛化关系",
+      "聚合关系",
+      "依赖关系"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-007",
+    "chapter": 3,
+    "type": "choice",
+    "stem": "项目经理检查实际进度并与计划比较，发现偏差后采取纠正措施。这属于（ ）。",
+    "topic": "五过程组",
+    "source": "教材P119–120；讲义P9",
+    "explanation": "监控过程组衡量进展、纠正偏差；§3.7选择考点。教材P119–120，讲义P9。",
+    "difficulty": "适中",
+    "options": [
+      "启动过程组",
+      "监控过程组",
+      "执行过程组",
+      "收尾过程组"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-008",
+    "chapter": 3,
+    "type": "choice",
+    "stem": "所有交付成果已经完成，客户正式验收，团队进行项目审计并有序结束项目。这属于（ ）。",
+    "topic": "五过程组",
+    "source": "教材P119–120；讲义P9",
+    "explanation": "验收、审计和有序结束属于收尾。教材P119–120，讲义P9。",
+    "difficulty": "适中",
+    "options": [
+      "规划过程组",
+      "执行过程组",
+      "收尾过程组",
+      "启动过程组"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-009",
+    "chapter": 3,
+    "type": "choice",
+    "stem": "若一种新工具有可能提前完成项目并节省成本，从风险管理角度看它属于（ ）。",
+    "topic": "项目风险",
+    "source": "教材P121–122；讲义P9",
+    "explanation": "提高有利不确定事件的概率或影响。教材P121–122，讲义P9。",
+    "difficulty": "适中",
+    "options": [
+      "正面风险（机会）",
+      "负面风险（威胁）",
+      "已经发生的缺陷",
+      "已批准的变更"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-010",
+    "chapter": 4,
+    "type": "choice",
+    "stem": "问卷要求先从预设选项中选择，再填写未列出的原因。这种问卷属于（ ）。",
+    "topic": "问卷类型",
+    "source": "教材P151–152；讲义P10",
+    "explanation": "预设选择加自由填写，为混合型。教材P151–152，讲义P10。",
+    "difficulty": "适中",
+    "options": [
+      "开放型回答",
+      "封闭型回答",
+      "观察法",
+      "混合型回答"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-011",
+    "chapter": 4,
+    "type": "choice",
+    "stem": "“用户能够在系统中查询自己的检验报告”表达的是用户要完成的任务，直接属于（ ）。",
+    "topic": "需求层次",
+    "source": "教材P146–148；讲义P10",
+    "explanation": "用户需求说明用户利用系统完成什么任务。教材P146–148，讲义P10。",
+    "difficulty": "适中",
+    "options": [
+      "业务需求",
+      "用户需求",
+      "程序设计说明",
+      "软件维护计划"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-012",
+    "chapter": 5,
+    "type": "choice",
+    "stem": "订单系统向外部支付平台发起扣款请求，支付平台返回结果。在这一交互中，支付平台是（ ）。",
+    "topic": "参与者",
+    "source": "教材P169–172；讲义P11",
+    "explanation": "系统主动请求外部参与者的服务，对方为辅助参与者。教材P169–172，讲义P11。",
+    "difficulty": "适中",
+    "options": [
+      "系统内部实体",
+      "主参与者",
+      "辅助参与者",
+      "用例规约"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-013",
+    "chapter": 5,
+    "type": "choice",
+    "stem": "需求分析人员先列出实际业务活动中发生的事件，再分析系统怎样支持这些事件，以识别用例。这是从（ ）获取系统用例。",
+    "topic": "用例获取",
+    "source": "教材P177–178；讲义P12",
+    "explanation": "通过业务流程捕获事件识别用例。教材P177–178，讲义P12。",
+    "difficulty": "适中",
+    "options": [
+      "业务流程角度",
+      "程序代码角度",
+      "数据库表结构角度",
+      "设备型号角度"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-014",
+    "chapter": 5,
+    "type": "choice",
+    "stem": "系统故障后要求在规定时间内恢复使用，该要求主要属于哪个质量属性？（ ）",
+    "topic": "非功能需求",
+    "source": "教材P183–184；讲义P13",
+    "explanation": "故障恢复后重新可用，重点为可用性。教材P183–184，讲义P13。",
+    "difficulty": "适中",
+    "options": [
+      "安全性",
+      "兼容性",
+      "性能",
+      "可用性"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-015",
+    "chapter": 6,
+    "type": "choice",
+    "stem": "发现对象时，“姓名”只描述某个顾客的特征，不具有独立业务职责。按照教材筛选原则，宜将其（ ）。",
+    "topic": "对象筛选",
+    "source": "教材§6.1；讲义P14",
+    "explanation": "属于另一对象的特征，应并为属性。教材§6.1，讲义P14。",
+    "difficulty": "适中",
+    "options": [
+      "作为无关对象删除，不保存",
+      "作为顾客属性处理",
+      "作为独立控制对象",
+      "作为边界对象"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-016",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "一个模块专门把系统启动时必须执行的多项初始化操作放在一起，这属于（ ）。",
+    "topic": "时间内聚",
+    "source": "教材P225；讲义P18",
+    "explanation": "同一时间段执行，时间内聚。教材P225，讲义P18。",
+    "difficulty": "适中",
+    "options": [
+      "时间内聚",
+      "偶然内聚",
+      "通信内聚",
+      "功能内聚"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-017",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "模块A向模块B传递一个标志，明确命令B执行某一种输出操作。这属于（ ）。",
+    "topic": "控制耦合",
+    "source": "教材P225–226；讲义P18",
+    "explanation": "传递控制信息来指挥另一模块行为。教材P225–226，讲义P18。",
+    "difficulty": "适中",
+    "options": [
+      "数据耦合",
+      "公共耦合",
+      "控制耦合",
+      "内容耦合"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-018",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "某对象状态改变时，需要自动通知已订阅它的多个其他对象，适合采用（ ）。",
+    "topic": "观察者",
+    "source": "教材P242–244；讲义P20",
+    "explanation": "订阅对象随主题变化获通知，观察者。教材P242–244，讲义P20。",
+    "difficulty": "适中",
+    "options": [
+      "简单工厂模式",
+      "工厂方法模式",
+      "中介者模式",
+      "观察者模式"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-019",
+    "chapter": 8,
+    "type": "choice",
+    "stem": "测试用例使某程序中每个判定的真分支和假分支都至少执行一次，该方法是（ ）。",
+    "topic": "逻辑覆盖",
+    "source": "教材P274–278；讲义P22",
+    "explanation": "覆盖每个判定的真假分支即判定覆盖。教材P274–278，讲义P22。",
+    "difficulty": "适中",
+    "options": [
+      "语句覆盖",
+      "判定覆盖",
+      "条件组合覆盖",
+      "路径覆盖"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-020",
+    "chapter": 9,
+    "type": "choice",
+    "stem": "在原系统中增加用户要求的新报表，并改善查询效率；没有修复已发现的错误，也没有更换运行环境。这属于（ ）。",
+    "topic": "四种维护",
+    "source": "教材P303–304；讲义P24",
+    "explanation": "扩展功能、改善性能属于完善性维护。教材P303–304，讲义P24。",
+    "difficulty": "适中",
+    "options": [
+      "纠错性维护",
+      "适应性维护",
+      "完善性维护",
+      "预防性维护"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-021",
+    "chapter": 1,
+    "type": "fill",
+    "stem": "1993年IEEE定义强调将系统化、规范化、__________的方法应用于软件开发、运行和维护。",
+    "topic": "IEEE定义",
+    "source": "教材P9–10，讲义P1。",
+    "explanation": "正确答案：可度量",
+    "difficulty": "基础",
+    "answer": [
+      "可度量"
+    ]
+  },
+  {
+    "id": "s-022",
+    "chapter": 1,
+    "type": "fill",
+    "stem": "RUP采用用例驱动、以架构为中心及__________开发的方式。",
+    "topic": "RUP特点",
+    "source": "教材P36，讲义P3。",
+    "explanation": "正确答案：迭代增量（迭代和增量）",
+    "difficulty": "基础",
+    "answer": [
+      "迭代增量",
+      "迭代和增量",
+      "迭代与增量"
+    ]
+  },
+  {
+    "id": "s-023",
+    "chapter": 2,
+    "type": "fill",
+    "stem": "UML中的包属于__________事物。",
+    "topic": "UML结构",
+    "source": "教材P67图2-2及§2.4，讲义P4。",
+    "explanation": "正确答案：组织",
+    "difficulty": "基础",
+    "answer": [
+      "组织",
+      "组织事物"
+    ]
+  },
+  {
+    "id": "s-024",
+    "chapter": 4,
+    "type": "fill",
+    "stem": "按教材的公式，业务需求＝业务目的＋__________。",
+    "topic": "需求层次",
+    "source": "教材P146–148，讲义P10。",
+    "explanation": "正确答案：业务目标",
+    "difficulty": "基础",
+    "answer": [
+      "业务目标"
+    ]
+  },
+  {
+    "id": "s-025",
+    "chapter": 5,
+    "type": "fill",
+    "stem": "系统用例规约中，完整描述用例步骤及变化的形式称为__________。",
+    "topic": "规约形式",
+    "source": "教材P180–181，讲义P12。",
+    "explanation": "正确答案：详述",
+    "difficulty": "基础",
+    "answer": [
+      "详述"
+    ]
+  },
+  {
+    "id": "s-026",
+    "chapter": 5,
+    "type": "fill",
+    "stem": "从软件实现成果反向追查对应需求的跟踪方式称为__________。",
+    "topic": "需求跟踪",
+    "source": "教材P184，讲义P13。",
+    "explanation": "正确答案：逆向跟踪",
+    "difficulty": "基础",
+    "answer": [
+      "逆向跟踪"
+    ]
+  },
+  {
+    "id": "s-027",
+    "chapter": 6,
+    "type": "fill",
+    "stem": "发现候选对象时，除考虑系统边界、系统责任外，还可以扫描名词、代词及__________。",
+    "topic": "发现对象",
+    "source": "教材§6.1、P208填空，讲义P14。",
+    "explanation": "正确答案：名词短语",
+    "difficulty": "基础",
+    "answer": [
+      "名词短语"
+    ]
+  },
+  {
+    "id": "s-028",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "软件详细设计包括类设计、界面设计和__________。",
+    "topic": "系统设计",
+    "source": "教材P211；讲义P16（组成由此前正文核验补充，PDF原件保持不变）。",
+    "explanation": "正确答案：数据库设计",
+    "difficulty": "基础",
+    "answer": [
+      "数据库设计"
+    ]
+  },
+  {
+    "id": "s-029",
+    "chapter": 8,
+    "type": "fill",
+    "stem": "测试过程的三类输入是软件配置、__________和测试工具。",
+    "topic": "测试输入",
+    "source": "教材P272，讲义P21。",
+    "explanation": "正确答案：测试配置",
+    "difficulty": "基础",
+    "answer": [
+      "测试配置"
+    ]
+  },
+  {
+    "id": "s-030",
+    "chapter": 9,
+    "type": "fill",
+    "stem": "维护时改变程序使用的数据结构而引发意外影响，属于修改__________的副作用。",
+    "topic": "副作用",
+    "source": "教材P309–310，讲义P24。",
+    "explanation": "正确答案：数据",
+    "difficulty": "基础",
+    "answer": [
+      "数据"
+    ]
+  },
+  {
+    "id": "s-031",
+    "chapter": 1,
+    "type": "judge",
+    "stem": "20世纪70年代中期至80年代中期的传统软件工程阶段引入工程化思想，采用结构化方法。",
+    "topic": "传统软件工程",
+    "source": "教材P5；讲义P1",
+    "explanation": "教材P5，讲义P1。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-032",
+    "chapter": 2,
+    "type": "judge",
+    "stem": "UML既是一种建模语言，也规定了必须遵守的具体软件开发方法。",
+    "topic": "UML定义",
+    "source": "教材P63；讲义P4",
+    "explanation": "UML不是开发方法，独立于软件过程。教材P63，讲义P4。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-033",
+    "chapter": 4,
+    "type": "judge",
+    "stem": "面谈可分为结构化、半结构化和非结构化三类。",
+    "topic": "面谈与观察",
+    "source": "教材P152–154；讲义P10",
+    "explanation": "教材P152–154，讲义P10。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-034",
+    "chapter": 5,
+    "type": "judge",
+    "stem": "用例的前置条件和后置条件描述的是用例执行的操作步骤。",
+    "topic": "前置后置条件",
+    "source": "教材P181–182；讲义P12",
+    "explanation": "它们是系统可检测的状态或约束，并非操作步骤。教材P181–182，讲义P12。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-035",
+    "chapter": 5,
+    "type": "judge",
+    "stem": "需求变更应客观评估其收益与损失，并按已定义的变更规程执行。",
+    "topic": "需求变更",
+    "source": "教材P185；讲义P13",
+    "explanation": "变更需遵守规程。教材P185，讲义P13。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-036",
+    "chapter": 7,
+    "type": "judge",
+    "stem": "B/S架构通常不要求用户安装专门的业务客户端，使用浏览器即可访问。",
+    "topic": "C/S和B/S",
+    "source": "教材P213–214；讲义P17",
+    "explanation": "B/S方便异地访问及客户端维护。教材P213–214，讲义P17。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-037",
+    "chapter": 7,
+    "type": "judge",
+    "stem": "在类设计中，模块直接访问另一个模块的内部数据属于内容耦合，应尽量避免。",
+    "topic": "内容耦合",
+    "source": "教材P226–227；讲义P18",
+    "explanation": "内容耦合强，违反正式接口边界。教材P226–227，讲义P18。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-038",
+    "chapter": 8,
+    "type": "judge",
+    "stem": "软件测试的对象仅限于最终编写完成的源程序。",
+    "topic": "测试对象",
+    "source": "教材P272；讲义P21",
+    "explanation": "需求、分析、设计等各阶段制品均可测试。教材P272，讲义P21。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-039",
+    "chapter": 1,
+    "type": "short",
+    "stem": "简述瀑布模型的四项优点和四项缺点。",
+    "topic": "瀑布模型",
+    "source": "第1章 教材P32，讲义P3；教材简答8。",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "优点：提供统一过程模板，指导各项开发活动。",
+        "points": 1
+      },
+      {
+        "text": "优点：开发过程规范、有序。",
+        "points": 1
+      },
+      {
+        "text": "优点：易理解、管理成本低。",
+        "points": 1
+      },
+      {
+        "text": "优点：重视早期计划、需求调查和产品测试。",
+        "points": 1
+      },
+      {
+        "text": "缺点：实际项目难严格按线性顺序，变更易引发返工和混乱。",
+        "points": 1
+      },
+      {
+        "text": "缺点：要求早期明确全部需求，难适应需求变化。",
+        "points": 1
+      },
+      {
+        "text": "缺点：客户较晚看到运行版本，错误发现晚，风险控制能力弱。",
+        "points": 1
+      },
+      {
+        "text": "缺点：阶段之间相互等待，容易造成堵塞。",
+        "points": 1
+      }
+    ]
+  },
+  {
+    "id": "s-040",
+    "chapter": 6,
+    "type": "short",
+    "stem": "简述使用BCE模式建模时，参与者、边界对象、控制对象和实体对象之间的四条交互原则。",
+    "topic": "BCE原则",
+    "source": "第6章 教材P204，讲义P15；教材简答4。",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "参与者仅与边界对象交互。",
+        "points": 2
+      },
+      {
+        "text": "边界对象仅与参与者、控制对象交互。",
+        "points": 2
+      },
+      {
+        "text": "实体对象仅与控制对象交互。",
+        "points": 2
+      },
+      {
+        "text": "控制对象可以与边界、实体和其他控制对象交互，不能直接与参与者交互（按教材四条原则整体理解）。",
+        "points": 2
+      }
+    ]
+  },
+  {
+    "id": "s-041",
+    "chapter": 7,
+    "type": "short",
+    "stem": "什么是RUP的“4+1视图模型”？写出五种视图的名称及各自的主要含义。",
+    "topic": "4+1视图",
+    "source": "第7章 教材P212–213，讲义P16；教材简答1。",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "说明模型由四个视图和用例视图组成，以用例视图为中心。",
+        "points": 1
+      },
+      {
+        "text": "用例视图：描述功能和需求，用例与场景。",
+        "points": 1
+      },
+      {
+        "text": "逻辑视图：描述设计类及组织结构。",
+        "points": 1.5
+      },
+      {
+        "text": "实施视图：描述软件模块及实施包的组织。",
+        "points": 1.5
+      },
+      {
+        "text": "进程视图：描述进程、任务、并发及性能。",
+        "points": 1.5
+      },
+      {
+        "text": "配置视图：描述物理节点及部署。",
+        "points": 1.5
+      }
+    ]
+  },
+  {
+    "id": "s-042",
+    "chapter": 8,
+    "type": "short",
+    "stem": "什么是黑盒测试？列出本教材介绍的六种黑盒测试用例设计方法。",
+    "topic": "黑盒方法",
+    "source": "第8章 教材P274、P282–293，讲义P21、23；教材简答7对应知识点。",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "不考虑程序内部结构，以功能规格为依据，从接口输入并检查输出是否符合预期。",
+        "points": 2
+      },
+      {
+        "text": "等价类划分。",
+        "points": 1
+      },
+      {
+        "text": "边界值分析。",
+        "points": 1
+      },
+      {
+        "text": "错误推测法。",
+        "points": 1
+      },
+      {
+        "text": "因果图法。",
+        "points": 1
+      },
+      {
+        "text": "场景法。",
+        "points": 1
+      },
+      {
+        "text": "判定表法。",
+        "points": 1
+      }
+    ]
+  },
+  {
+    "id": "s-043",
+    "chapter": 1,
+    "type": "choice",
+    "stem": "20世纪70年代中期到80年代中期，软件开发引入的主要思想是什么？",
+    "topic": "传统软件工程",
+    "source": "教材P5；讲义P1",
+    "explanation": "传统软件工程将工程思想引入开发，并采用结构化方法进行规模化开发。",
+    "difficulty": "基础",
+    "options": [
+      "网络化思想",
+      "仅依赖个人编程技巧",
+      "只重视硬件设计",
+      "工程化思想"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-044",
+    "chapter": 1,
+    "type": "fill",
+    "stem": "传统软件工程阶段把____引入软件开发。",
+    "topic": "传统软件工程",
+    "source": "教材P5；讲义P1",
+    "explanation": "传统软件工程将工程思想引入开发，并采用结构化方法进行规模化开发。",
+    "difficulty": "基础",
+    "answer": [
+      "工程化思想",
+      "工程化"
+    ]
+  },
+  {
+    "id": "s-045",
+    "chapter": 1,
+    "type": "choice",
+    "stem": "传统软件工程阶段主要采用何种方法来开展规模化开发？",
+    "topic": "传统软件工程",
+    "source": "教材P5；讲义P1",
+    "explanation": "教材强调工程化思想与结构化方法。",
+    "difficulty": "基础",
+    "options": [
+      "仅凭经验编程",
+      "结构化方法",
+      "持续集成平台",
+      "发布订阅方法"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-046",
+    "chapter": 1,
+    "type": "choice",
+    "stem": "IEEE在1993年给出的软件工程定义中，与系统化、规范化并列的是哪一要求？",
+    "topic": "IEEE定义",
+    "source": "教材P9–10；讲义P1",
+    "explanation": "IEEE三个关键词为系统化、规范化、可度量。",
+    "difficulty": "基础",
+    "options": [
+      "可视化",
+      "个性化",
+      "可度量",
+      "随机化"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-047",
+    "chapter": 1,
+    "type": "choice",
+    "stem": "在软件生命周期中，确定待解决的总体问题和目标属于什么阶段？",
+    "topic": "生命周期",
+    "source": "教材P22–23；讲义P1",
+    "explanation": "问题定义明确项目要解决什么问题及总目标。",
+    "difficulty": "适中",
+    "options": [
+      "运行维护",
+      "详细设计",
+      "实现",
+      "问题定义"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-048",
+    "chapter": 1,
+    "type": "fill",
+    "stem": "在软件生命周期中，首先明确开发项目的总体目标，属于____阶段。",
+    "topic": "生命周期",
+    "source": "教材P22–23；讲义P1",
+    "explanation": "问题定义阶段明确项目要解决什么问题和总体目标。",
+    "difficulty": "基础",
+    "answer": [
+      "问题定义"
+    ]
+  },
+  {
+    "id": "s-049",
+    "chapter": 1,
+    "type": "choice",
+    "stem": "明确客户所要求的软件功能与约束，首先对应哪个生命周期阶段的任务？",
+    "topic": "生命周期",
+    "source": "教材P22–23；讲义P1",
+    "explanation": "需求阶段明确客户要求的功能与约束。",
+    "difficulty": "基础",
+    "options": [
+      "详细设计",
+      "退役",
+      "实现",
+      "需求"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-050",
+    "chapter": 1,
+    "type": "choice",
+    "stem": "项目组确定模块的总体划分和模块之间关系，属于哪个阶段？",
+    "topic": "生命周期",
+    "source": "教材P22–23；讲义P1",
+    "explanation": "架构设计负责总体结构与模块划分。",
+    "difficulty": "适中",
+    "options": [
+      "问题定义",
+      "系统架构设计",
+      "退役",
+      "实现"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-051",
+    "chapter": 1,
+    "type": "choice",
+    "stem": "确定模块内部的处理逻辑、数据与接口细节，属于软件开发的什么阶段？",
+    "topic": "生命周期",
+    "source": "教材P22–23；讲义P1",
+    "explanation": "详细设计将总体架构细化给实现人员。",
+    "difficulty": "适中",
+    "options": [
+      "问题定义",
+      "详细设计",
+      "可行性研究",
+      "退役"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-052",
+    "chapter": 1,
+    "type": "fill",
+    "stem": "模块内部处理逻辑及接口细节由____阶段确定。",
+    "topic": "生命周期",
+    "source": "教材P22–23；讲义P1",
+    "explanation": "详细设计将总体架构细化给实现人员。",
+    "difficulty": "基础",
+    "answer": [
+      "详细设计"
+    ]
+  },
+  {
+    "id": "s-053",
+    "chapter": 1,
+    "type": "choice",
+    "stem": "软件是否继续维护划算，或者应由新系统替代，是哪个阶段关心的？",
+    "topic": "生命周期",
+    "source": "教材P22–23；讲义P1",
+    "explanation": "退役判断软件是否应停止使用、被替代。",
+    "difficulty": "基础",
+    "options": [
+      "测试",
+      "退役",
+      "需求",
+      "分析"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-054",
+    "chapter": 1,
+    "type": "choice",
+    "stem": "同一个预约模块连续三个版本都在完善校验、纠正错误，而没有增加新模块，体现的是？",
+    "topic": "迭代与增量",
+    "source": "教材P28–30；讲义P2",
+    "explanation": "迭代强调对已有制品反复求精。",
+    "difficulty": "基础",
+    "options": [
+      "一次性开发",
+      "增量",
+      "迭代",
+      "退役"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-055",
+    "chapter": 1,
+    "type": "fill",
+    "stem": "反复修改已有软件功能，使之逐步接近目标，称为____。",
+    "topic": "迭代与增量",
+    "source": "教材P28–30；讲义P2",
+    "explanation": "迭代强调对已有制品反复求精。",
+    "difficulty": "基础",
+    "answer": [
+      "迭代"
+    ]
+  },
+  {
+    "id": "s-056",
+    "chapter": 1,
+    "type": "choice",
+    "stem": "软件每次发布都加入新的独立功能片段，主要体现？",
+    "topic": "迭代与增量",
+    "source": "教材P28–30；讲义P2",
+    "explanation": "增量强调分批扩大交付功能范围。",
+    "difficulty": "基础",
+    "options": [
+      "退役",
+      "一次性开发",
+      "迭代求精",
+      "增量"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-057",
+    "chapter": 1,
+    "type": "choice",
+    "stem": "前一阶段的输出作为下一阶段的输入、按预定顺序推进，属于哪个过程模型？",
+    "topic": "瀑布模型",
+    "source": "教材P30–32；讲义P2–3",
+    "explanation": "瀑布模型按阶段顺序推进，通常由文档驱动。",
+    "difficulty": "适中",
+    "options": [
+      "观察者模式",
+      "工厂方法",
+      "中介者模式",
+      "瀑布模型"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-058",
+    "chapter": 1,
+    "type": "fill",
+    "stem": "按规定顺序逐阶段推进，上一阶段的成果作为下一阶段输入的模型称为____。",
+    "topic": "瀑布模型",
+    "source": "教材P30–32；讲义P2–3",
+    "explanation": "瀑布模型按阶段顺序推进，通常由文档驱动。",
+    "difficulty": "基础",
+    "answer": [
+      "瀑布模型"
+    ]
+  },
+  {
+    "id": "s-059",
+    "chapter": 1,
+    "type": "choice",
+    "stem": "以下哪一项是瀑布模型的典型不足？",
+    "topic": "瀑布模型",
+    "source": "教材P32；讲义P3；简答8",
+    "explanation": "后期才能看到可运行版本，风险控制能力弱。",
+    "difficulty": "基础",
+    "options": [
+      "易理解",
+      "客户往往到开发后期才看到运行版本",
+      "开发过程规范有序",
+      "有统一的过程模板"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-060",
+    "chapter": 1,
+    "type": "choice",
+    "stem": "RUP描述软件过程时，以下哪一项不属于它的三个主要特点？",
+    "topic": "RUP特点",
+    "source": "教材P36；讲义P3",
+    "explanation": "RUP强调用例驱动、架构中心及迭代增量。",
+    "difficulty": "适中",
+    "options": [
+      "用例驱动",
+      "以架构为中心",
+      "每个项目必须只迭代一次",
+      "迭代增量开发"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-061",
+    "chapter": 1,
+    "type": "choice",
+    "stem": "哪一个角色负责确定产品需求优先级？",
+    "topic": "Scrum",
+    "source": "教材P47及课件P172–186；讲义P3",
+    "explanation": "产品负责人负责需求排序与验收成果。",
+    "difficulty": "基础",
+    "options": [
+      "敏捷专家（SM）",
+      "观察者",
+      "产品负责人（PO）",
+      "开发团队"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-062",
+    "chapter": 1,
+    "type": "fill",
+    "stem": "Scrum中负责产品待办列表优先级的角色简称____。",
+    "topic": "Scrum",
+    "source": "教材P47及课件P172–186；讲义P3",
+    "explanation": "产品负责人负责需求排序与验收成果。",
+    "difficulty": "基础",
+    "answer": [
+      "PO",
+      "Product Owner",
+      "产品负责人"
+    ]
+  },
+  {
+    "id": "s-063",
+    "chapter": 1,
+    "type": "choice",
+    "stem": "团队总结本轮协作经验、制定下次改进措施，属于哪个会议？",
+    "topic": "Scrum",
+    "source": "教材P47及课件P172–186；讲义P3",
+    "explanation": "回顾重在改进团队过程，评审重在展示产品。",
+    "difficulty": "适中",
+    "options": [
+      "Sprint回顾会议",
+      "Sprint计划会议",
+      "Sprint评审会议",
+      "每日站会"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-064",
+    "chapter": 1,
+    "type": "choice",
+    "stem": "记录本次迭代已经选定的任务，属于哪个物件？",
+    "topic": "Scrum",
+    "source": "教材P47及课件P172–186；讲义P3",
+    "explanation": "Sprint Backlog记录本次迭代选择的工作。",
+    "difficulty": "适中",
+    "options": [
+      "迭代待办列表",
+      "产品愿景",
+      "产品增量",
+      "产品待办列表"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-065",
+    "chapter": 1,
+    "type": "fill",
+    "stem": "Scrum中本轮迭代任务的物件称为____。",
+    "topic": "Scrum",
+    "source": "教材P47及课件P172–186；讲义P3",
+    "explanation": "Sprint Backlog记录本次迭代选择的工作。",
+    "difficulty": "基础",
+    "answer": [
+      "迭代待办列表",
+      "Sprint Backlog",
+      "迭代待办事项列表"
+    ]
+  },
+  {
+    "id": "s-066",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "关于UML，哪种说法正确？",
+    "topic": "UML定义",
+    "source": "教材P63；讲义P4",
+    "explanation": "UML不是开发方法，独立于软件过程。",
+    "difficulty": "基础",
+    "options": [
+      "Java的编译器",
+      "一种必须遵守的软件开发流程",
+      "一种数据库语言",
+      "用于标准化描述模型的建模语言"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-067",
+    "chapter": 2,
+    "type": "fill",
+    "stem": "UML的中文全称是____。",
+    "topic": "UML定义",
+    "source": "教材P63；讲义P4",
+    "explanation": "UML不是开发方法，独立于软件过程。",
+    "difficulty": "基础",
+    "answer": [
+      "统一建模语言"
+    ]
+  },
+  {
+    "id": "s-068",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "UML模型的三类基本组成包括关系、图及哪一项？",
+    "topic": "UML结构",
+    "source": "教材P67图2-2；讲义P4",
+    "explanation": "UML基本结构是事物、关系、图。",
+    "difficulty": "基础",
+    "options": [
+      "事物",
+      "需求文档",
+      "测试数据",
+      "项目进度"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-069",
+    "chapter": 2,
+    "type": "fill",
+    "stem": "UML由事物、关系和____组成。",
+    "topic": "UML结构",
+    "source": "教材P67图2-2；讲义P4",
+    "explanation": "UML基本结构是事物、关系、图。",
+    "difficulty": "基础",
+    "answer": [
+      "图"
+    ]
+  },
+  {
+    "id": "s-070",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "包在UML四类事物中属于哪一类？",
+    "topic": "UML结构",
+    "source": "教材P67图2-2；讲义P4",
+    "explanation": "包用于组织建模元素。",
+    "difficulty": "适中",
+    "options": [
+      "结构事物",
+      "行为事物",
+      "辅助事物",
+      "组织事物"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-071",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "注释在UML中属于哪一类事物？",
+    "topic": "UML结构",
+    "source": "教材P67图2-2；讲义P4",
+    "explanation": "辅助事物用于解释模型，注释是其典型代表。",
+    "difficulty": "适中",
+    "options": [
+      "泛化事物",
+      "辅助事物",
+      "行为事物",
+      "组织事物"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-072",
+    "chapter": 2,
+    "type": "fill",
+    "stem": "UML中注释属于____事物。",
+    "topic": "UML结构",
+    "source": "教材P67图2-2；讲义P4",
+    "explanation": "辅助事物用于解释模型，注释是其典型代表。",
+    "difficulty": "基础",
+    "answer": [
+      "辅助",
+      "辅助事物"
+    ]
+  },
+  {
+    "id": "s-073",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "活动、状态机和交互属于哪类事物？",
+    "topic": "UML结构",
+    "source": "教材P67图2-2；讲义P4",
+    "explanation": "它们刻画系统的行为。",
+    "difficulty": "适中",
+    "options": [
+      "结构事物",
+      "组织事物",
+      "行为事物",
+      "辅助事物"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-074",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "UML类图里，属性前的减号“-”表示什么？",
+    "topic": "可见性",
+    "source": "教材P67图2-3；讲义P4",
+    "explanation": "减号表示私有；加号公有，井号受保护，波浪号包可见。",
+    "difficulty": "基础",
+    "options": [
+      "public 公有",
+      "protected 受保护",
+      "private 私有",
+      "包可见"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-075",
+    "chapter": 2,
+    "type": "fill",
+    "stem": "UML类图中“#”表示____可见性。",
+    "topic": "可见性",
+    "source": "教材P67图2-3；讲义P4",
+    "explanation": "减号表示私有；加号公有，井号受保护，波浪号包可见。",
+    "difficulty": "基础",
+    "answer": [
+      "protected",
+      "受保护",
+      "保护"
+    ]
+  },
+  {
+    "id": "s-076",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "“银行卡”是“卡片”的一种，两类之间最适合用哪种关系？",
+    "topic": "泛化关系",
+    "source": "教材P69–77；讲义P5",
+    "explanation": "特殊类和一般类之间是泛化关系。",
+    "difficulty": "基础",
+    "options": [
+      "聚合",
+      "组合",
+      "依赖",
+      "泛化"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-077",
+    "chapter": 2,
+    "type": "fill",
+    "stem": "UML中实线加空心三角指向一般类，表示____关系。",
+    "topic": "泛化关系",
+    "source": "教材P69–77；讲义P5",
+    "explanation": "特殊类和一般类之间是泛化关系。",
+    "difficulty": "基础",
+    "answer": [
+      "泛化",
+      "继承",
+      "泛化关系"
+    ]
+  },
+  {
+    "id": "s-078",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "从几个特殊类中向上抽取共性的方向是什么？",
+    "topic": "泛化关系",
+    "source": "教材P69–77；讲义P5；填8–9",
+    "explanation": "泛化从特殊类向一般类抽象，共性自底向上。",
+    "difficulty": "基础",
+    "options": [
+      "无方向",
+      "自顶向下",
+      "从右向左",
+      "自底向上"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-079",
+    "chapter": 2,
+    "type": "fill",
+    "stem": "教材区分继承一般采用____的方向，而泛化反向抽取共性。",
+    "topic": "泛化关系",
+    "source": "教材P69–77；讲义P5；填8–9",
+    "explanation": "泛化从特殊类向一般类抽象，共性自底向上。",
+    "difficulty": "基础",
+    "answer": [
+      "自顶向下"
+    ]
+  },
+  {
+    "id": "s-080",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "汽车与可以被拆下并独立存在的轮胎之间主要体现？",
+    "topic": "聚合关系",
+    "source": "教材P69–77；讲义P5",
+    "explanation": "弱的整体—部分关系，部分可独立存在。",
+    "difficulty": "基础",
+    "options": [
+      "实现",
+      "聚合",
+      "依赖",
+      "泛化"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-081",
+    "chapter": 2,
+    "type": "fill",
+    "stem": "实线加空心菱形，且菱形在整体端，表示____关系。",
+    "topic": "聚合关系",
+    "source": "教材P69–77；讲义P5",
+    "explanation": "弱的整体—部分关系，部分可独立存在。",
+    "difficulty": "基础",
+    "answer": [
+      "聚合",
+      "聚合关系"
+    ]
+  },
+  {
+    "id": "s-082",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "一个对象完全负责其各组成对象的生命周期，这种整体—部分关系是？",
+    "topic": "组合关系",
+    "source": "教材P69–77；讲义P5",
+    "explanation": "整体对部分生命周期负责是组合。",
+    "difficulty": "基础",
+    "options": [
+      "一般关联",
+      "组合",
+      "依赖",
+      "实现"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-083",
+    "chapter": 2,
+    "type": "fill",
+    "stem": "实线加实心菱形，菱形位于整体端，表示____关系。",
+    "topic": "组合关系",
+    "source": "教材P69–77；讲义P5",
+    "explanation": "整体对部分生命周期负责是组合。",
+    "difficulty": "基础",
+    "answer": [
+      "组合",
+      "组合关系"
+    ]
+  },
+  {
+    "id": "s-084",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "Java类实现某接口，图中应画哪种箭头？",
+    "topic": "实现关系",
+    "source": "教材P69–77；讲义P5",
+    "explanation": "实现使用虚线空心三角指向接口。",
+    "difficulty": "适中",
+    "options": [
+      "实线加空心三角指向实现类",
+      "实线加实心菱形",
+      "虚线加空心三角，指向接口",
+      "虚线加普通箭头"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-085",
+    "chapter": 2,
+    "type": "fill",
+    "stem": "虚线加空心三角并指向接口表示____关系。",
+    "topic": "实现关系",
+    "source": "教材P69–77；讲义P5",
+    "explanation": "实现使用虚线空心三角指向接口。",
+    "difficulty": "基础",
+    "answer": [
+      "实现",
+      "实现关系"
+    ]
+  },
+  {
+    "id": "s-086",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "某关联的一端标有1..*，表示该端对象的数量？",
+    "topic": "关联多重性",
+    "source": "教材P71–73；讲义P5",
+    "explanation": "1..*允许1个或更多，不能为0。",
+    "difficulty": "适中",
+    "options": [
+      "至少一个",
+      "不超过一个",
+      "可以没有且至多一个",
+      "恰好一个"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-087",
+    "chapter": 2,
+    "type": "fill",
+    "stem": "关联端的0..*表示____个对象。",
+    "topic": "关联多重性",
+    "source": "教材P71–73；讲义P5",
+    "explanation": "1..*允许1个或更多，不能为0。",
+    "difficulty": "基础",
+    "answer": [
+      "零或多个",
+      "0或多个",
+      "零到多个",
+      "0到多个"
+    ]
+  },
+  {
+    "id": "s-088",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "一类对象可通过关联与同类中另一个对象相连，这是？",
+    "topic": "关联多重性",
+    "source": "教材P71–73；讲义P5",
+    "explanation": "同一类回连自身称为自身关联。",
+    "difficulty": "基础",
+    "options": [
+      "自身关联",
+      "泛化",
+      "实现",
+      "聚合"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-089",
+    "chapter": 2,
+    "type": "fill",
+    "stem": "一个类到自身的关联称为____。",
+    "topic": "关联多重性",
+    "source": "教材P71–73；讲义P5",
+    "explanation": "同一类回连自身称为自身关联。",
+    "difficulty": "基础",
+    "answer": [
+      "自身关联",
+      "自关联"
+    ]
+  },
+  {
+    "id": "s-090",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "用例图中的椭圆代表什么？",
+    "topic": "用例图",
+    "source": "教材P77–81；讲义P6",
+    "explanation": "椭圆是用例，小人是参与者，矩形通常是边界。",
+    "difficulty": "基础",
+    "options": [
+      "参与者",
+      "活动终止节点",
+      "用例",
+      "系统边界"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-091",
+    "chapter": 2,
+    "type": "fill",
+    "stem": "业务建模使用____图，边界矩形表示组织。",
+    "topic": "用例图",
+    "source": "教材P77–81；讲义P6",
+    "explanation": "椭圆是用例，小人是参与者，矩形通常是边界。",
+    "difficulty": "基础",
+    "answer": [
+      "业务用例",
+      "业务用例图"
+    ]
+  },
+  {
+    "id": "s-092",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "购买商品必须执行身份验证；购买用例与验证用例间的合适关系是？",
+    "topic": "包含扩展",
+    "source": "教材P77–81；讲义P6、P11",
+    "explanation": "包含表示必需复用行为，基用例指向包含用例。",
+    "difficulty": "基础",
+    "options": [
+      "包含",
+      "扩展",
+      "泛化",
+      "实现"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-093",
+    "chapter": 2,
+    "type": "fill",
+    "stem": "表示必需复用的用例关系英文标记为____。",
+    "topic": "包含扩展",
+    "source": "教材P77–81；讲义P6、P11",
+    "explanation": "包含表示必需复用行为，基用例指向包含用例。",
+    "difficulty": "基础",
+    "answer": [
+      "include",
+      "<<include>>",
+      "«include»"
+    ]
+  },
+  {
+    "id": "s-094",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "登录时遇到忘记密码才进行密码找回，找回密码与登录之间适合用？",
+    "topic": "包含扩展",
+    "source": "教材P77–81；讲义P6、P11",
+    "explanation": "扩展是有条件的可选行为，箭头从扩展用例指向基用例。",
+    "difficulty": "基础",
+    "options": [
+      "组合",
+      "扩展",
+      "实现",
+      "包含"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-095",
+    "chapter": 2,
+    "type": "fill",
+    "stem": "用例的可选附加行为关系的英文标记是____。",
+    "topic": "包含扩展",
+    "source": "教材P77–81；讲义P6、P11",
+    "explanation": "扩展是有条件的可选行为，箭头从扩展用例指向基用例。",
+    "difficulty": "基础",
+    "answer": [
+      "extend",
+      "<<extend>>",
+      "«extend»"
+    ]
+  },
+  {
+    "id": "s-096",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "主要用于领域分析，且类只有业务属性不含方法的图是？",
+    "topic": "类图",
+    "source": "教材P81–82；讲义P6",
+    "explanation": "领域类图描述业务实体、属性和关系。",
+    "difficulty": "基础",
+    "options": [
+      "领域类图",
+      "分析类图",
+      "活动图",
+      "实现类图"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-097",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "用于设计并指导编码、含平台技术信息的类图是？",
+    "topic": "类图",
+    "source": "教材P81–82；讲义P6",
+    "explanation": "实现类图用于设计阶段。",
+    "difficulty": "基础",
+    "options": [
+      "业务用例图",
+      "实现类图",
+      "序列图",
+      "领域类图"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-098",
+    "chapter": 2,
+    "type": "fill",
+    "stem": "设计阶段用于指导编码的类图称为____。",
+    "topic": "类图",
+    "source": "教材P81–82；讲义P6",
+    "explanation": "实现类图用于设计阶段。",
+    "difficulty": "基础",
+    "answer": [
+      "实现类图"
+    ]
+  },
+  {
+    "id": "s-099",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "需要突出对象之间消息发生的先后顺序，最适合的UML图是？",
+    "topic": "序列图",
+    "source": "教材P85–87；讲义P7",
+    "explanation": "序列图显示交互消息的时间顺序。",
+    "difficulty": "基础",
+    "options": [
+      "部署图",
+      "用例图",
+      "类图",
+      "序列图"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-100",
+    "chapter": 2,
+    "type": "fill",
+    "stem": "序列图中从对象头部向下延伸的虚线称为____。",
+    "topic": "序列图",
+    "source": "教材P85–87；讲义P7",
+    "explanation": "序列图显示交互消息的时间顺序。",
+    "difficulty": "基础",
+    "answer": [
+      "生命线"
+    ]
+  },
+  {
+    "id": "s-101",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "活动图中，用一条粗线实现并行活动汇合，这类符号叫作？",
+    "topic": "活动图",
+    "source": "教材P89–91；讲义P8",
+    "explanation": "同步横杠可表达并行分叉与汇合。",
+    "difficulty": "基础",
+    "options": [
+      "判定",
+      "对象",
+      "注释",
+      "同步"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-102",
+    "chapter": 2,
+    "type": "fill",
+    "stem": "活动图中的职责分隔区域称为____。",
+    "topic": "活动图",
+    "source": "教材P89–91；讲义P8",
+    "explanation": "同步横杠可表达并行分叉与汇合。",
+    "difficulty": "基础",
+    "answer": [
+      "泳道"
+    ]
+  },
+  {
+    "id": "s-103",
+    "chapter": 2,
+    "type": "choice",
+    "stem": "活动图中多分支条件选择用哪个符号表示？",
+    "topic": "活动图",
+    "source": "教材P89–91；讲义P8",
+    "explanation": "判定按监护条件选择分支，分叉同步是并行而非条件选择。",
+    "difficulty": "基础",
+    "options": [
+      "同步粗线",
+      "菱形判定结点",
+      "实心黑圆点",
+      "活动终止结点"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-104",
+    "chapter": 3,
+    "type": "choice",
+    "stem": "通用项目生命周期CPLC中，在形成管理团队和确定适合的人员时主要处在哪一阶段？",
+    "topic": "项目生命周期",
+    "source": "教材P117–118；讲义P9；选择1",
+    "explanation": "启动项目以人员为中心，组建团队。",
+    "difficulty": "基础",
+    "options": [
+      "完成项目",
+      "启动项目",
+      "执行项目工作",
+      "退役软件"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-105",
+    "chapter": 3,
+    "type": "choice",
+    "stem": "通用项目生命周期中落实人力和资源计划、明确目标属于哪一阶段？",
+    "topic": "项目生命周期",
+    "source": "教材P117–118；讲义P9；选择1",
+    "explanation": "组织与准备明确目标并落实计划及专业团队。",
+    "difficulty": "适中",
+    "options": [
+      "退役软件",
+      "组织与准备",
+      "启动项目",
+      "完成项目"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-106",
+    "chapter": 3,
+    "type": "choice",
+    "stem": "通用项目生命周期的阶段数量是？",
+    "topic": "项目生命周期",
+    "source": "教材P117–118；讲义P9；选择1",
+    "explanation": "CPLC分为启动项目、组织与准备、执行项目工作、完成项目四阶段。",
+    "difficulty": "基础",
+    "options": [
+      "7",
+      "4",
+      "3",
+      "5"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-107",
+    "chapter": 3,
+    "type": "choice",
+    "stem": "制定项目管理计划和估算项目成本的工作对应哪个过程组？",
+    "topic": "五过程组",
+    "source": "教材P119–120；讲义P9；选择2–6",
+    "explanation": "规划制定计划并完成范围、时间、成本及资源估算。",
+    "difficulty": "基础",
+    "options": [
+      "监控过程组",
+      "收尾过程组",
+      "规划过程组",
+      "执行过程组"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-108",
+    "chapter": 3,
+    "type": "choice",
+    "stem": "任命项目经理、形成项目章程属于哪个过程组？",
+    "topic": "五过程组",
+    "source": "教材P119–120；讲义P9；选择2–6",
+    "explanation": "启动确定项目目标和初步范围，形成章程并指定经理。",
+    "difficulty": "适中",
+    "options": [
+      "启动过程组",
+      "规划过程组",
+      "执行过程组",
+      "监控过程组"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-109",
+    "chapter": 3,
+    "type": "choice",
+    "stem": "按项目计划开展质量保证及团队建设活动，主要对应哪个过程组？",
+    "topic": "五过程组",
+    "source": "教材P119–120；讲义P9；选择2–6",
+    "explanation": "执行过程组按照计划完成项目工作。",
+    "difficulty": "基础",
+    "options": [
+      "启动过程组",
+      "监控过程组",
+      "执行过程组",
+      "收尾过程组"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-110",
+    "chapter": 3,
+    "type": "choice",
+    "stem": "核查进度偏差、管理范围变更，应归哪一过程组？",
+    "topic": "五过程组",
+    "source": "教材P119–120；讲义P9；选择2–6",
+    "explanation": "监控衡量状态、分析偏差并控制变更。",
+    "difficulty": "基础",
+    "options": [
+      "收尾过程组",
+      "执行过程组",
+      "监控过程组",
+      "启动过程组"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-111",
+    "chapter": 3,
+    "type": "choice",
+    "stem": "项目已完成计划工作，需要验证全部交付成果、开展项目审计并结束阶段，属于？",
+    "topic": "五过程组",
+    "source": "教材P119–120；讲义P9；选择2–6",
+    "explanation": "收尾负责验收结果并使项目有序结束。",
+    "difficulty": "适中",
+    "options": [
+      "收尾过程组",
+      "监控过程组",
+      "启动过程组",
+      "规划过程组"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-112",
+    "chapter": 3,
+    "type": "choice",
+    "stem": "关于项目生命周期阶段和管理过程组，下列正确的是？",
+    "topic": "五过程组",
+    "source": "教材P119–120；讲义P9；选择2–6",
+    "explanation": "生命周期阶段与管理活动过程组是不同概念。",
+    "difficulty": "基础",
+    "options": [
+      "生命周期四个阶段和五过程组完全相同",
+      "监控过程只在项目收尾发生",
+      "每个项目阶段可以包含五个管理过程组",
+      "管理过程组只有四个"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-113",
+    "chapter": 3,
+    "type": "choice",
+    "stem": "项目团队发现供应延迟可能导致工期延误，这属于？",
+    "topic": "项目风险",
+    "source": "教材P121–122；讲义P9；选择7–8",
+    "explanation": "未来的负面不确定因素会威胁项目目标。",
+    "difficulty": "适中",
+    "options": [
+      "验收结果",
+      "负面风险（威胁）",
+      "正面风险（机会）",
+      "已经消除的风险"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-114",
+    "chapter": 3,
+    "type": "choice",
+    "stem": "对于可能节约项目成本的有利不确定事件，风险管理应当？",
+    "topic": "项目风险",
+    "source": "教材P121–122；讲义P9；选择7–8",
+    "explanation": "风险管理既应对威胁，也利用机会。",
+    "difficulty": "基础",
+    "options": [
+      "不予关注",
+      "直接视为确定事实",
+      "提高发生的概率或有利影响",
+      "一律降低其概率"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-115",
+    "chapter": 4,
+    "type": "choice",
+    "stem": "软件需求的三方面含义不包括哪项？",
+    "topic": "需求定义",
+    "source": "教材P145；讲义P10；填1",
+    "explanation": "需求的三方面分别从客户、系统和文档描述角度展开。",
+    "difficulty": "基础",
+    "options": [
+      "系统必须拥有的条件或权能",
+      "对这些条件或权能的文档说明",
+      "客户所需的条件或权能",
+      "必须规定项目成员的姓名"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-116",
+    "chapter": 4,
+    "type": "fill",
+    "stem": "软件需求是客户解决问题或达到目标所需要的条件或____。",
+    "topic": "需求定义",
+    "source": "教材P145；讲义P10；填1",
+    "explanation": "需求的三方面分别从客户、系统和文档描述角度展开。",
+    "difficulty": "基础",
+    "answer": [
+      "权能"
+    ]
+  },
+  {
+    "id": "s-117",
+    "chapter": 4,
+    "type": "choice",
+    "stem": "“为什么开发系统、组织高层目标是什么”主要对应哪类需求？",
+    "topic": "需求层次",
+    "source": "教材P146–148；讲义P10；填2–4",
+    "explanation": "业务需求描述组织高层愿景。",
+    "difficulty": "基础",
+    "options": [
+      "测试配置",
+      "系统需求",
+      "用户需求",
+      "业务需求"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-118",
+    "chapter": 4,
+    "type": "fill",
+    "stem": "描述组织高层目标及开发愿景的需求称为____。",
+    "topic": "需求层次",
+    "source": "教材P146–148；讲义P10；填2–4",
+    "explanation": "业务需求描述组织高层愿景。",
+    "difficulty": "基础",
+    "answer": [
+      "业务需求"
+    ]
+  },
+  {
+    "id": "s-119",
+    "chapter": 4,
+    "type": "choice",
+    "stem": "为实现用户要求的功能而规定系统组成部分必须具备的能力，对应哪类需求？",
+    "topic": "需求层次",
+    "source": "教材P146–148；讲义P10；填2–4",
+    "explanation": "系统需求进一步细化用户需求，也涵盖软硬件需求。",
+    "difficulty": "基础",
+    "options": [
+      "业务需求",
+      "组织目标",
+      "用户需求",
+      "系统需求"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-120",
+    "chapter": 4,
+    "type": "fill",
+    "stem": "为了满足用户需求而细化的系统或系统组成部分条件和能力，称为____。",
+    "topic": "需求层次",
+    "source": "教材P146–148；讲义P10；填2–4",
+    "explanation": "系统需求进一步细化用户需求，也涵盖软硬件需求。",
+    "difficulty": "基础",
+    "answer": [
+      "系统需求"
+    ]
+  },
+  {
+    "id": "s-121",
+    "chapter": 4,
+    "type": "choice",
+    "stem": "业务目标与业务目的的区别，哪个正确？",
+    "topic": "需求层次",
+    "source": "教材P146–148；讲义P10；填2–4",
+    "explanation": "业务目的说为什么，业务目标说明结果。",
+    "difficulty": "基础",
+    "options": [
+      "二者完全相同",
+      "目标偏具体结果，目的偏内在动机",
+      "目的与业务需求无关",
+      "目标是抽象动机，目的必定具体"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-122",
+    "chapter": 4,
+    "type": "choice",
+    "stem": "问卷不预先给定选项，要求参与者自行撰写完整意见，属于？",
+    "topic": "问卷类型",
+    "source": "教材P151–152；讲义P10；填5",
+    "explanation": "开放型回答可自由表达但统计分析较困难。",
+    "difficulty": "适中",
+    "options": [
+      "封闭型回答",
+      "结构化面谈",
+      "混合型回答",
+      "开放型回答"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-123",
+    "chapter": 4,
+    "type": "fill",
+    "stem": "不预设具体答案、被调查者自由填写的问卷属于____回答。",
+    "topic": "问卷类型",
+    "source": "教材P151–152；讲义P10；填5",
+    "explanation": "开放型回答可自由表达但统计分析较困难。",
+    "difficulty": "基础",
+    "answer": [
+      "开放型",
+      "开放型回答"
+    ]
+  },
+  {
+    "id": "s-124",
+    "chapter": 4,
+    "type": "choice",
+    "stem": "请受访者在给定的五个候选项中选择唯一一项，属于？",
+    "topic": "问卷类型",
+    "source": "教材P151–152；讲义P10；填5",
+    "explanation": "封闭型在预设范围内选择，便于统计。",
+    "difficulty": "适中",
+    "options": [
+      "开放型回答",
+      "封闭型回答",
+      "主动观察",
+      "混合型回答"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-125",
+    "chapter": 4,
+    "type": "choice",
+    "stem": "以下哪一个不属于教材面谈分类？",
+    "topic": "面谈与观察",
+    "source": "教材P152–154；讲义P10；填6",
+    "explanation": "面谈三类为结构化、半结构化和非结构化。",
+    "difficulty": "适中",
+    "options": [
+      "结构化面谈",
+      "封闭式面谈",
+      "非结构化面谈",
+      "半结构化面谈"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-126",
+    "chapter": 4,
+    "type": "fill",
+    "stem": "结构化与非结构化之间的面谈形式称为____面谈。",
+    "topic": "面谈与观察",
+    "source": "教材P152–154；讲义P10；填6",
+    "explanation": "面谈三类为结构化、半结构化和非结构化。",
+    "difficulty": "基础",
+    "answer": [
+      "半结构化",
+      "半结构化面谈"
+    ]
+  },
+  {
+    "id": "s-127",
+    "chapter": 4,
+    "type": "choice",
+    "stem": "调研人员先查看工作人员日常操作过程，记录信息后再提问，这种观察属于？",
+    "topic": "面谈与观察",
+    "source": "教材P152–154；讲义P10；填7",
+    "explanation": "被动观察先看后问；主动观察时直接询问或参与。",
+    "difficulty": "适中",
+    "options": [
+      "结构化面谈",
+      "被动观察",
+      "开放式问卷",
+      "主动观察"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-128",
+    "chapter": 4,
+    "type": "fill",
+    "stem": "观察中直接询问或参与工作过程的技术称为____。",
+    "topic": "面谈与观察",
+    "source": "教材P152–154；讲义P10；填7",
+    "explanation": "被动观察先看后问；主动观察时直接询问或参与。",
+    "difficulty": "基础",
+    "answer": [
+      "主动观察",
+      "可见观察",
+      "主动"
+    ]
+  },
+  {
+    "id": "s-129",
+    "chapter": 5,
+    "type": "choice",
+    "stem": "系统边界主要划分什么？",
+    "topic": "参与者",
+    "source": "教材P169–172；讲义P11；选择1、判断1–6",
+    "explanation": "系统边界不是物理边界，而是责任分界。",
+    "difficulty": "基础",
+    "options": [
+      "服务器物理机的位置",
+      "项目人员工位",
+      "代码的文件存储目录",
+      "系统责任的范围"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-130",
+    "chapter": 5,
+    "type": "fill",
+    "stem": "用例模型中的系统边界是系统____的分界。",
+    "topic": "参与者",
+    "source": "教材P169–172；讲义P11；选择1、判断1–6",
+    "explanation": "系统边界不是物理边界，而是责任分界。",
+    "difficulty": "基础",
+    "answer": [
+      "责任"
+    ]
+  },
+  {
+    "id": "s-131",
+    "chapter": 5,
+    "type": "choice",
+    "stem": "工资系统每月到达结算日期自动触发结算，该触发参与者为？",
+    "topic": "参与者",
+    "source": "教材P169–172；讲义P11；选择1、判断1–6",
+    "explanation": "时间、人员、外部系统、设备都可以作为系统参与者。",
+    "difficulty": "基础",
+    "options": [
+      "业务数据库表",
+      "程序内部变量",
+      "用例文档",
+      "时间"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-132",
+    "chapter": 5,
+    "type": "choice",
+    "stem": "直接向系统提出服务请求并得到系统响应的参与者称为？",
+    "topic": "参与者",
+    "source": "教材P169–172；讲义P11；判断1–6",
+    "explanation": "主参与者发起请求，系统用例由主参与者发起。",
+    "difficulty": "基础",
+    "options": [
+      "主参与者",
+      "辅助参与者",
+      "测试工具",
+      "实体对象"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-133",
+    "chapter": 5,
+    "type": "fill",
+    "stem": "系统用例的发起者称为____。",
+    "topic": "参与者",
+    "source": "教材P169–172；讲义P11；判断1–6",
+    "explanation": "主参与者发起请求，系统用例由主参与者发起。",
+    "difficulty": "基础",
+    "answer": [
+      "主参与者"
+    ]
+  },
+  {
+    "id": "s-134",
+    "chapter": 5,
+    "type": "choice",
+    "stem": "系统调用外部地图接口完成地址查询，外部地图系统在本交互中的角色为？",
+    "topic": "参与者",
+    "source": "教材P169–172；讲义P11；判断1–6",
+    "explanation": "辅助参与者响应本系统的服务请求。",
+    "difficulty": "基础",
+    "options": [
+      "系统需求规约",
+      "辅助参与者",
+      "系统内部实体",
+      "主参与者"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-135",
+    "chapter": 5,
+    "type": "choice",
+    "stem": "系统用例之间必须复用另一用例的行为时，采用的关系是？",
+    "topic": "包含扩展",
+    "source": "教材P174–176；讲义P11；判断7–11",
+    "explanation": "基用例需要包含用例才完整。",
+    "difficulty": "基础",
+    "options": [
+      "扩展",
+      "实现",
+      "包含",
+      "聚合"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-136",
+    "chapter": 5,
+    "type": "choice",
+    "stem": "在扩展关系中，箭头从哪个用例指向哪个用例？",
+    "topic": "包含扩展",
+    "source": "教材P174–176；讲义P11；判断7–11",
+    "explanation": "扩展表示满足条件时附加行为。",
+    "difficulty": "基础",
+    "options": [
+      "基用例指向扩展用例",
+      "扩展用例指向参与者",
+      "基用例指向自身",
+      "扩展用例指向基用例"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-137",
+    "chapter": 5,
+    "type": "choice",
+    "stem": "逐一分析外部角色需要完成的任务和修改的信息，以寻找系统用例，属于从哪方面获取？",
+    "topic": "用例获取",
+    "source": "教材P177–178；讲义P12；填1",
+    "explanation": "基于参与者目标识别系统服务。",
+    "difficulty": "适中",
+    "options": [
+      "程序代码角度",
+      "测试工具角度",
+      "数据库设计角度",
+      "系统参与者角度"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-138",
+    "chapter": 5,
+    "type": "fill",
+    "stem": "获取系统用例途径包括系统参与者角度、系统功能角度及____角度。",
+    "topic": "用例获取",
+    "source": "教材P177–178；讲义P12；填1",
+    "explanation": "基于参与者目标识别系统服务。",
+    "difficulty": "基础",
+    "answer": [
+      "业务流程",
+      "业务流程角度"
+    ]
+  },
+  {
+    "id": "s-139",
+    "chapter": 5,
+    "type": "choice",
+    "stem": "为了核查参与者要求的每个系统功能都有对应的用例，应从哪个角度获取用例？",
+    "topic": "用例获取",
+    "source": "教材P177–178；讲义P12；填1",
+    "explanation": "系统功能角度根据功能要求和系统响应来获取用例。",
+    "difficulty": "基础",
+    "options": [
+      "系统功能角度",
+      "系统物理位置",
+      "项目风险角度",
+      "程序代码角度"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-140",
+    "chapter": 5,
+    "type": "choice",
+    "stem": "以一小段文字概括用例成功场景的形式为？",
+    "topic": "规约形式",
+    "source": "教材P180–181；讲义P12；填2",
+    "explanation": "摘要简短概括；非正式描述不同场景；详述覆盖所有步骤及变化。",
+    "difficulty": "基础",
+    "options": [
+      "非正式",
+      "测试配置",
+      "详述",
+      "摘要"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-141",
+    "chapter": 5,
+    "type": "fill",
+    "stem": "用例规约中用若干段文字描述不同场景的形式称为____。",
+    "topic": "规约形式",
+    "source": "教材P180–181；讲义P12；填2",
+    "explanation": "摘要简短概括；非正式描述不同场景；详述覆盖所有步骤及变化。",
+    "difficulty": "基础",
+    "answer": [
+      "非正式"
+    ]
+  },
+  {
+    "id": "s-142",
+    "chapter": 5,
+    "type": "choice",
+    "stem": "“用户已登录”放在购买用例开始之前，属于哪部分？",
+    "topic": "前置后置条件",
+    "source": "教材P181–182；讲义P12；填3、判断12–13",
+    "explanation": "前置条件是用例开始前必须成立的可检测状态。",
+    "difficulty": "适中",
+    "options": [
+      "扩展路径",
+      "前置条件",
+      "基本路径",
+      "后置条件"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-143",
+    "chapter": 5,
+    "type": "fill",
+    "stem": "在用例结束后应成立的系统状态称为____。",
+    "topic": "前置后置条件",
+    "source": "教材P181–182；讲义P12；填3、判断12–13",
+    "explanation": "前置条件是用例开始前必须成立的可检测状态。",
+    "difficulty": "基础",
+    "answer": [
+      "后置条件"
+    ]
+  },
+  {
+    "id": "s-144",
+    "chapter": 5,
+    "type": "choice",
+    "stem": "要求系统在故障后30秒内重新提供服务，重点描述什么质量属性？",
+    "topic": "非功能需求",
+    "source": "教材P183–184；讲义P13；选择2",
+    "explanation": "故障后的服务恢复属于可用性，正常响应速度属于性能。",
+    "difficulty": "基础",
+    "options": [
+      "性能",
+      "可用性",
+      "兼容性",
+      "安全性"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-145",
+    "chapter": 5,
+    "type": "choice",
+    "stem": "要求只有经身份认证并获得权限的人才能看到记录，体现什么质量属性？",
+    "topic": "非功能需求",
+    "source": "教材P183–184；讲义P13；选择2",
+    "explanation": "身份认证与授权属于安全性。",
+    "difficulty": "基础",
+    "options": [
+      "可靠性",
+      "性能",
+      "安全性",
+      "可维护性"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-146",
+    "chapter": 5,
+    "type": "fill",
+    "stem": "用户身份认证和授权是软件质量属性中的____。",
+    "topic": "非功能需求",
+    "source": "教材P183–184；讲义P13；选择2",
+    "explanation": "身份认证与授权属于安全性。",
+    "difficulty": "基础",
+    "answer": [
+      "安全性"
+    ]
+  },
+  {
+    "id": "s-147",
+    "chapter": 5,
+    "type": "choice",
+    "stem": "要求程序在指定的三种浏览器中均可运行，反映哪种质量属性？",
+    "topic": "非功能需求",
+    "source": "教材P183–184；讲义P13",
+    "explanation": "不同运行环境之间的适配属于兼容性。",
+    "difficulty": "基础",
+    "options": [
+      "兼容性",
+      "安全性",
+      "性能",
+      "可维护性"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-148",
+    "chapter": 5,
+    "type": "choice",
+    "stem": "企业已有数据库平台投资，要求必须使用指定数据库产品，这属于？",
+    "topic": "设计约束",
+    "source": "教材P183–184；讲义P13",
+    "explanation": "限定设计实现可选择的方案属于设计约束。",
+    "difficulty": "适中",
+    "options": [
+      "项目风险",
+      "设计约束",
+      "前置条件",
+      "用户任务"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-149",
+    "chapter": 5,
+    "type": "fill",
+    "stem": "对设计实现可采用技术或方式作出的限制称为____。",
+    "topic": "设计约束",
+    "source": "教材P183–184；讲义P13",
+    "explanation": "限定设计实现可选择的方案属于设计约束。",
+    "difficulty": "基础",
+    "answer": [
+      "设计约束"
+    ]
+  },
+  {
+    "id": "s-150",
+    "chapter": 5,
+    "type": "choice",
+    "stem": "从客户需求追查对应设计、代码和测试的方式是？",
+    "topic": "需求跟踪",
+    "source": "教材P184；讲义P13；填4–5",
+    "explanation": "正向从需求到实现和测试，逆向反查。",
+    "difficulty": "基础",
+    "options": [
+      "用例扩展",
+      "正向跟踪",
+      "逆向跟踪",
+      "配置管理"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-151",
+    "chapter": 5,
+    "type": "fill",
+    "stem": "需求跟踪维持从客户需求到测试的完整性与____。",
+    "topic": "需求跟踪",
+    "source": "教材P184；讲义P13；填4–5",
+    "explanation": "正向从需求到实现和测试，逆向反查。",
+    "difficulty": "基础",
+    "answer": [
+      "一致性"
+    ]
+  },
+  {
+    "id": "s-152",
+    "chapter": 5,
+    "type": "choice",
+    "stem": "评估需求变更的收益和损失后，若允许变更，还必须满足什么？",
+    "topic": "需求变更",
+    "source": "教材P185；讲义P13；填6",
+    "explanation": "需求变更必须按规程进行，防止失控。",
+    "difficulty": "基础",
+    "options": [
+      "不考虑其他需求",
+      "由程序员自行决定",
+      "不留任何记录",
+      "按已定义的变更规程执行"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-153",
+    "chapter": 5,
+    "type": "fill",
+    "stem": "需求变更控制必须遵循____。",
+    "topic": "需求变更",
+    "source": "教材P185；讲义P13；填6",
+    "explanation": "需求变更必须按规程进行，防止失控。",
+    "difficulty": "基础",
+    "answer": [
+      "已定义的变更规程",
+      "变更规程"
+    ]
+  },
+  {
+    "id": "s-154",
+    "chapter": 6,
+    "type": "choice",
+    "stem": "面向对象分析的五个步骤中，发现对象之后紧接着做什么？",
+    "topic": "OOA过程",
+    "source": "教材P191–192；讲义P14；简答1",
+    "explanation": "五步骤为发现对象、对象分类、定义属性、确定关系、定义方法。",
+    "difficulty": "基础",
+    "options": [
+      "代码实现",
+      "定义类方法",
+      "对象分类",
+      "测试"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-155",
+    "chapter": 6,
+    "type": "fill",
+    "stem": "面向对象分析五步骤中最后一步是____。",
+    "topic": "OOA过程",
+    "source": "教材P191–192；讲义P14；简答1",
+    "explanation": "五步骤为发现对象、对象分类、定义属性、确定关系、定义方法。",
+    "difficulty": "基础",
+    "answer": [
+      "定义类的方法",
+      "定义类方法"
+    ]
+  },
+  {
+    "id": "s-156",
+    "chapter": 6,
+    "type": "choice",
+    "stem": "分析外部参与者输入和系统反馈来确定界面或接口对象，属于哪种发现对象途径？",
+    "topic": "发现对象",
+    "source": "教材P191–198；讲义P14；填空、简答2",
+    "explanation": "系统边界可揭示用户或外部系统交互的对象。",
+    "difficulty": "适中",
+    "options": [
+      "考虑部署节点",
+      "考虑系统边界",
+      "考虑代码编译",
+      "考虑测试覆盖率"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-157",
+    "chapter": 6,
+    "type": "fill",
+    "stem": "从用例描述提取名词、代词以及____，可以发现候选对象。",
+    "topic": "发现对象",
+    "source": "教材P191–198；讲义P14；填空、简答2",
+    "explanation": "系统边界可揭示用户或外部系统交互的对象。",
+    "difficulty": "基础",
+    "answer": [
+      "名词短语"
+    ]
+  },
+  {
+    "id": "s-158",
+    "chapter": 6,
+    "type": "choice",
+    "stem": "在用例规约中发现某项关键验证工作无人负责，从而寻找新对象，主要从哪个方面考虑？",
+    "topic": "发现对象",
+    "source": "教材P191–198；讲义P14；简答2",
+    "explanation": "用例规约中的职责需要有对象承担。",
+    "difficulty": "适中",
+    "options": [
+      "项目工期",
+      "系统源码",
+      "系统物理地址",
+      "系统责任"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-159",
+    "chapter": 6,
+    "type": "choice",
+    "stem": "“顾客、客户”在需求中指同一个业务对象，应该如何处理？",
+    "topic": "对象筛选",
+    "source": "教材6.1；讲义P14；简答2",
+    "explanation": "同一事物的多个名称是冗余。",
+    "difficulty": "基础",
+    "options": [
+      "都改为界面对象",
+      "作为操作删除",
+      "按冗余项合并，保留清楚的代表名",
+      "保留两个完全独立实体"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-160",
+    "chapter": 6,
+    "type": "choice",
+    "stem": "候选名称“对象”过于宽泛，而且存在更具体的同义名称，归于哪类候选筛选？",
+    "topic": "对象筛选",
+    "source": "教材6.1；讲义P14；简答2",
+    "explanation": "笼统是名称宽泛且不够具体。",
+    "difficulty": "基础",
+    "options": [
+      "操作",
+      "笼统",
+      "无关",
+      "属性"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-161",
+    "chapter": 6,
+    "type": "choice",
+    "stem": "“年龄”只用来描述人员的特征，无独立业务职责，应当？",
+    "topic": "对象筛选",
+    "source": "教材6.1；讲义P14；简答2",
+    "explanation": "属性是另一个对象的特征，应并入对应对象。",
+    "difficulty": "基础",
+    "options": [
+      "作为独立系统控制对象",
+      "作为边界对象",
+      "作为系统参与者",
+      "作为人员属性"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-162",
+    "chapter": 6,
+    "type": "choice",
+    "stem": "符合BCE原则的是？",
+    "topic": "BCE原则",
+    "source": "教材P204；讲义P15；简答4",
+    "explanation": "参与者只能与边界交互。",
+    "difficulty": "基础",
+    "options": [
+      "边界直接修改实体对象",
+      "两个实体对象直接通信",
+      "参与者直接访问实体对象",
+      "参与者通过边界对象与系统交互"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-163",
+    "chapter": 6,
+    "type": "fill",
+    "stem": "BCE原则中，参与者只应与____对象通信。",
+    "topic": "BCE原则",
+    "source": "教材P204；讲义P15；简答4",
+    "explanation": "参与者只能与边界交互。",
+    "difficulty": "基础",
+    "answer": [
+      "边界",
+      "边界对象",
+      "Boundary"
+    ]
+  },
+  {
+    "id": "s-164",
+    "chapter": 6,
+    "type": "choice",
+    "stem": "实体对象在BCE模式中只能直接与哪类对象通信？",
+    "topic": "BCE原则",
+    "source": "教材P204；讲义P15；简答4",
+    "explanation": "实体只与控制对象进行通信。",
+    "difficulty": "基础",
+    "options": [
+      "控制对象",
+      "其他实体对象",
+      "边界对象",
+      "外部参与者"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-165",
+    "chapter": 6,
+    "type": "fill",
+    "stem": "BCE原则中实体仅与____对象通信。",
+    "topic": "BCE原则",
+    "source": "教材P204；讲义P15；简答4",
+    "explanation": "实体只与控制对象进行通信。",
+    "difficulty": "基础",
+    "answer": [
+      "控制",
+      "控制对象",
+      "Control"
+    ]
+  },
+  {
+    "id": "s-166",
+    "chapter": 6,
+    "type": "choice",
+    "stem": "用户直接连接控制对象处理登录请求，是否符合教材原则？",
+    "topic": "BCE原则",
+    "source": "教材P204；讲义P15；简答4",
+    "explanation": "参与者只能连接边界，控制不直接与参与者通信。",
+    "difficulty": "适中",
+    "options": [
+      "符合，所有对象可与参与者直接交互",
+      "不符合，用户必须经边界对象",
+      "符合，因为控制对象承担职责",
+      "符合，因为系统无需界面"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-167",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "确定系统元素及其关系的总体抽象结构属于？",
+    "topic": "系统设计",
+    "source": "教材P211；讲义P16；填1–2",
+    "explanation": "软件系统设计分为架构设计和详细设计。",
+    "difficulty": "适中",
+    "options": [
+      "软件架构设计",
+      "编码实现",
+      "软件测试",
+      "详细设计"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-168",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "软件系统设计由软件架构设计和____组成。",
+    "topic": "系统设计",
+    "source": "教材P211；讲义P16；填1–2",
+    "explanation": "软件系统设计分为架构设计和详细设计。",
+    "difficulty": "基础",
+    "answer": [
+      "软件详细设计",
+      "详细设计"
+    ]
+  },
+  {
+    "id": "s-169",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "以下哪个不是详细设计的组成之一？",
+    "topic": "系统设计",
+    "source": "教材P211；讲义P16；填2",
+    "explanation": "详细设计包括类、界面和数据库设计；这里根据已核验教材P211补充。",
+    "difficulty": "基础",
+    "options": [
+      "项目风险审计",
+      "界面设计",
+      "数据库设计",
+      "类设计"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-170",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "软件详细设计包括类设计、界面设计和____。",
+    "topic": "系统设计",
+    "source": "教材P211；讲义P16（组成由此前正文核验补充，PDF原件保持不变）。",
+    "explanation": "详细设计包括类、界面和数据库设计；这里根据已核验教材P211补充。",
+    "difficulty": "基础",
+    "answer": [
+      "数据库设计"
+    ]
+  },
+  {
+    "id": "s-171",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "4+1架构视图模型中，处于中心的视图是？",
+    "topic": "4+1视图",
+    "source": "教材P212–213；讲义P16；简答1",
+    "explanation": "用例及场景体现用户需求，为其他四种视图提供基础。",
+    "difficulty": "基础",
+    "options": [
+      "配置视图",
+      "进程视图",
+      "逻辑视图",
+      "用例视图"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-172",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "4+1视图模型的中心是____视图。",
+    "topic": "4+1视图",
+    "source": "教材P212–213；讲义P16；简答1",
+    "explanation": "用例及场景体现用户需求，为其他四种视图提供基础。",
+    "difficulty": "基础",
+    "answer": [
+      "用例",
+      "用例视图"
+    ]
+  },
+  {
+    "id": "s-173",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "哪个视图刻画设计类以及类到包、子系统和层的组织关系？",
+    "topic": "4+1视图",
+    "source": "教材P212–213；讲义P16；简答1",
+    "explanation": "逻辑视图关注软件设计结构。",
+    "difficulty": "基础",
+    "options": [
+      "用例视图",
+      "逻辑视图",
+      "进程视图",
+      "配置视图"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-174",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "将逻辑视图中的类和包分配给实施包与模块，属于哪种视图？",
+    "topic": "4+1视图",
+    "source": "教材P212–213；讲义P16；简答1",
+    "explanation": "实施视图关注软件实施模型的模块和包组织。",
+    "difficulty": "适中",
+    "options": [
+      "用例视图",
+      "进程视图",
+      "配置视图",
+      "实施视图"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-175",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "4+1中的模块、实施包组织由____视图描述。",
+    "topic": "4+1视图",
+    "source": "教材P212–213；讲义P16；简答1",
+    "explanation": "实施视图关注软件实施模型的模块和包组织。",
+    "difficulty": "基础",
+    "answer": [
+      "实施",
+      "实施视图"
+    ]
+  },
+  {
+    "id": "s-176",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "针对高并发系统，重点描述任务、并发和吞吐量的视图是？",
+    "topic": "4+1视图",
+    "source": "教材P212–213；讲义P16；简答1",
+    "explanation": "进程视图关注任务、进程、并发和性能。",
+    "difficulty": "基础",
+    "options": [
+      "用例视图",
+      "逻辑视图",
+      "配置视图",
+      "进程视图"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-177",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "设计文档需要描述任务如何部署在物理节点上，应重点使用哪个视图？",
+    "topic": "4+1视图",
+    "source": "教材P212–213；讲义P16；简答1",
+    "explanation": "配置视图描述部署节点及任务分配。",
+    "difficulty": "基础",
+    "options": [
+      "用例视图",
+      "实施视图",
+      "配置视图",
+      "逻辑视图"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-178",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "4+1视图中描述物理节点部署关系的是____视图。",
+    "topic": "4+1视图",
+    "source": "教材P212–213；讲义P16；简答1",
+    "explanation": "配置视图描述部署节点及任务分配。",
+    "difficulty": "基础",
+    "answer": [
+      "配置",
+      "配置视图"
+    ]
+  },
+  {
+    "id": "s-179",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "良好的分层体系架构，层的内部与层间关系应怎样？",
+    "topic": "分层架构",
+    "source": "教材P213；讲义P17",
+    "explanation": "分层强调层内高内聚、层间松耦合。",
+    "difficulty": "基础",
+    "options": [
+      "每层内部较高内聚，各层之间较松耦合",
+      "所有层直接相互修改数据",
+      "每层内部低内聚，各层之间紧耦合",
+      "分层越多越不需要接口"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-180",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "C/S架构中的C表示什么？",
+    "topic": "C/S和B/S",
+    "source": "教材P213–214；讲义P17；填3–4",
+    "explanation": "C/S是Client/Server。",
+    "difficulty": "基础",
+    "options": [
+      "控制器",
+      "数据层",
+      "浏览器",
+      "客户端"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-181",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "C/S中的C表示____。",
+    "topic": "C/S和B/S",
+    "source": "教材P213–214；讲义P17；填3–4",
+    "explanation": "C/S是Client/Server。",
+    "difficulty": "基础",
+    "answer": [
+      "客户端",
+      "Client"
+    ]
+  },
+  {
+    "id": "s-182",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "同一个业务系统只需使用浏览器而不安装专门客户端，通常属于？",
+    "topic": "C/S和B/S",
+    "source": "教材P213–214；讲义P17；填3–4",
+    "explanation": "B/S统一浏览器客户端，功能集中在服务器。",
+    "difficulty": "适中",
+    "options": [
+      "专用C/S客户端",
+      "B/S架构",
+      "单机场景",
+      "纯离线应用"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-183",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "B/S中的B表示____。",
+    "topic": "C/S和B/S",
+    "source": "教材P213–214；讲义P17；填3–4",
+    "explanation": "B/S统一浏览器客户端，功能集中在服务器。",
+    "difficulty": "基础",
+    "answer": [
+      "浏览器",
+      "Browser"
+    ]
+  },
+  {
+    "id": "s-184",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "三层架构中位于界面与数据访问之间、执行业务规则的是哪层？",
+    "topic": "三层架构",
+    "source": "教材P214；讲义P17",
+    "explanation": "业务逻辑层处理规则和流程。",
+    "difficulty": "基础",
+    "options": [
+      "数据访问层",
+      "界面层",
+      "物理层",
+      "业务逻辑层"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-185",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "在三层架构中，处理业务规则的中间层称为____。",
+    "topic": "三层架构",
+    "source": "教材P214；讲义P17",
+    "explanation": "业务逻辑层处理规则和流程。",
+    "difficulty": "基础",
+    "answer": [
+      "业务逻辑层",
+      "业务层"
+    ]
+  },
+  {
+    "id": "s-186",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "接收用户输入、协调模型处理和视图更新的MVC组件是？",
+    "topic": "MVC",
+    "source": "教材P214–215；讲义P17；填5",
+    "explanation": "Controller控制输入和协调。",
+    "difficulty": "基础",
+    "options": [
+      "Browser",
+      "Controller",
+      "Model",
+      "View"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-187",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "MVC中的C代表____。",
+    "topic": "MVC",
+    "source": "教材P214–215；讲义P17；填5",
+    "explanation": "Controller控制输入和协调。",
+    "difficulty": "基础",
+    "answer": [
+      "Controller",
+      "控制器"
+    ]
+  },
+  {
+    "id": "s-188",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "MVC中封装业务数据、业务逻辑的组件为？",
+    "topic": "MVC",
+    "source": "教材P214–215；讲义P17",
+    "explanation": "模型代表业务数据及其逻辑。",
+    "difficulty": "基础",
+    "options": [
+      "Server",
+      "Controller",
+      "Model",
+      "View"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-189",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "一个栈类围绕同一栈结构提供入栈、出栈、取栈顶，三种操作各有独立入口及代码。属于？",
+    "topic": "信息内聚",
+    "source": "教材P225；讲义P18",
+    "explanation": "同一数据结构、独立入口和代码是信息内聚。",
+    "difficulty": "适中",
+    "options": [
+      "时间内聚",
+      "信息内聚",
+      "偶然内聚",
+      "功能内聚"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-190",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "围绕同一数据结构安排多项操作，每项操作独立入口及代码，属于____内聚。",
+    "topic": "信息内聚",
+    "source": "教材P225；讲义P18",
+    "explanation": "同一数据结构、独立入口和代码是信息内聚。",
+    "difficulty": "基础",
+    "answer": [
+      "信息",
+      "信息内聚"
+    ]
+  },
+  {
+    "id": "s-191",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "一个模块的所有组成部分只为共同完成一次费用合计，属于？",
+    "topic": "功能内聚",
+    "source": "教材P225；讲义P18",
+    "explanation": "各部分一起完成一个单一功能是功能内聚。",
+    "difficulty": "适中",
+    "options": [
+      "逻辑内聚",
+      "功能内聚",
+      "偶然内聚",
+      "时间内聚"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-192",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "某些操作因共同使用同一个输入数据而组合在一起，属于？",
+    "topic": "通信内聚",
+    "source": "教材P225；讲义P18",
+    "explanation": "操作共享输入或输出数据是通信内聚，不要求共同完成一个功能。",
+    "difficulty": "适中",
+    "options": [
+      "时间内聚",
+      "偶然内聚",
+      "通信内聚",
+      "过程内聚"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-193",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "多项操作因同一输入或输出数据而组织，称为____内聚。",
+    "topic": "通信内聚",
+    "source": "教材P225；讲义P18",
+    "explanation": "操作共享输入或输出数据是通信内聚，不要求共同完成一个功能。",
+    "difficulty": "基础",
+    "answer": [
+      "通信",
+      "通信内聚"
+    ]
+  },
+  {
+    "id": "s-194",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "把几个相关操作放一起，只因为它们必须按规定工作过程顺序执行，属于？",
+    "topic": "过程内聚",
+    "source": "教材P225；讲义P18",
+    "explanation": "操作必须按照规定过程依次执行为过程内聚。",
+    "difficulty": "适中",
+    "options": [
+      "过程内聚",
+      "偶然内聚",
+      "信息内聚",
+      "时间内聚"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-195",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "程序关闭时，集中执行清理缓存、关闭连接和释放资源，不同功能只是发生在同一时间段，属于？",
+    "topic": "时间内聚",
+    "source": "教材P225；讲义P18",
+    "explanation": "时间内聚按共同执行时机组合操作。",
+    "difficulty": "适中",
+    "options": [
+      "逻辑内聚",
+      "偶然内聚",
+      "时间内聚",
+      "功能内聚"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-196",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "把不同类型打印任务的处理集中在同一模块，通过类别决定执行哪种功能，属于？",
+    "topic": "逻辑内聚",
+    "source": "教材P225；讲义P18",
+    "explanation": "逻辑上同类的一组功能集中，是逻辑内聚。",
+    "difficulty": "适中",
+    "options": [
+      "通信内聚",
+      "逻辑内聚",
+      "信息内聚",
+      "功能内聚"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-197",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "多个逻辑上同类的功能集中到一模块，如统一放置不同输出功能，是____内聚。",
+    "topic": "逻辑内聚",
+    "source": "教材P225；讲义P18",
+    "explanation": "逻辑上同类的一组功能集中，是逻辑内聚。",
+    "difficulty": "基础",
+    "answer": [
+      "逻辑",
+      "逻辑内聚"
+    ]
+  },
+  {
+    "id": "s-198",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "将年龄计算与文件加密等无关操作随意放在一个模块，属于？",
+    "topic": "偶然内聚",
+    "source": "教材P225；讲义P18",
+    "explanation": "内部成分没有实质联系，仅偶然组合。",
+    "difficulty": "适中",
+    "options": [
+      "过程内聚",
+      "信息内聚",
+      "功能内聚",
+      "偶然内聚"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-199",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "本教材内聚强弱排序中，最强的一种是？",
+    "topic": "内聚排序",
+    "source": "教材P225；讲义P18",
+    "explanation": "教材由强至弱为信息、功能、通信、过程、时间、逻辑、偶然。",
+    "difficulty": "基础",
+    "options": [
+      "功能内聚",
+      "偶然内聚",
+      "信息内聚",
+      "逻辑内聚"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-200",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "教材七类内聚中最弱的是____内聚。",
+    "topic": "内聚排序",
+    "source": "教材P225；讲义P18",
+    "explanation": "教材由强至弱为信息、功能、通信、过程、时间、逻辑、偶然。",
+    "difficulty": "基础",
+    "answer": [
+      "偶然",
+      "偶然内聚"
+    ]
+  },
+  {
+    "id": "s-201",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "A只将一个必要的编号交给B，B返回处理结果，不传控制信息或公共对象，属于？",
+    "topic": "数据耦合",
+    "source": "教材P225–226；讲义P18；填7–10",
+    "explanation": "仅通过必要数据交换信息，是数据耦合。",
+    "difficulty": "适中",
+    "options": [
+      "公共耦合",
+      "数据耦合",
+      "控制耦合",
+      "印记耦合"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-202",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "模块之间仅通过必要的数据参数交换信息，属于____耦合。",
+    "topic": "数据耦合",
+    "source": "教材P225–226；讲义P18；填7–10",
+    "explanation": "仅通过必要数据交换信息，是数据耦合。",
+    "difficulty": "基础",
+    "answer": [
+      "数据",
+      "数据耦合"
+    ]
+  },
+  {
+    "id": "s-203",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "A将标志传给B，指挥B选择执行不同操作，属于？",
+    "topic": "控制耦合",
+    "source": "教材P225–226；讲义P18；填7–10",
+    "explanation": "控制耦合使用控制信息指挥另一模块。",
+    "difficulty": "适中",
+    "options": [
+      "数据耦合",
+      "控制耦合",
+      "内容耦合",
+      "公共耦合"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-204",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "函数仅用人员的身份证号码，却需要调用者传入包含所有个人资料的Person对象，属于？",
+    "topic": "印记耦合",
+    "source": "教材P225–226；讲义P18；填7–10",
+    "explanation": "整个数据结构仅用部分，是印记耦合（特征耦合）。",
+    "difficulty": "适中",
+    "options": [
+      "数据耦合",
+      "印记耦合",
+      "内容耦合",
+      "公共耦合"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-205",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "印记耦合又称____耦合。",
+    "topic": "印记耦合",
+    "source": "教材P225–226；讲义P18；填7–10",
+    "explanation": "整个数据结构仅用部分，是印记耦合（特征耦合）。",
+    "difficulty": "基础",
+    "answer": [
+      "特征",
+      "特征耦合"
+    ]
+  },
+  {
+    "id": "s-206",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "两个模块都依赖同一个全局变量中的共享数据，属于？",
+    "topic": "公共耦合",
+    "source": "教材P225–226；讲义P18；填7–10",
+    "explanation": "依赖公共数据环境属于公共耦合。",
+    "difficulty": "适中",
+    "options": [
+      "数据耦合",
+      "内容耦合",
+      "公共耦合",
+      "控制耦合"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-207",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "多个模块共用全局数据环境形成____耦合。",
+    "topic": "公共耦合",
+    "source": "教材P225–226；讲义P18；填7–10",
+    "explanation": "依赖公共数据环境属于公共耦合。",
+    "difficulty": "基础",
+    "answer": [
+      "公共",
+      "公共耦合"
+    ]
+  },
+  {
+    "id": "s-208",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "A绕过B的公开接口，直接操作B内部存储的数据。这属于？",
+    "topic": "内容耦合",
+    "source": "教材P225–226；讲义P18",
+    "explanation": "越过接口直接访问内部数据，属于内容耦合。",
+    "difficulty": "适中",
+    "options": [
+      "内容耦合",
+      "控制耦合",
+      "公共耦合",
+      "数据耦合"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-209",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "软件模块设计目标是？",
+    "topic": "内聚耦合定义",
+    "source": "教材P225–226；讲义P18；填6、11",
+    "explanation": "模块内部联系紧密、模块之间相互依赖少是设计目标。",
+    "difficulty": "基础",
+    "options": [
+      "高内聚、高耦合",
+      "低内聚、低耦合",
+      "低内聚、高耦合",
+      "高内聚、低耦合"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-210",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "耦合是评价一个模块中各个元素之间连接或____的尺度（教材原词）。",
+    "topic": "内聚耦合定义",
+    "source": "教材P225–226；讲义P18；填6、11",
+    "explanation": "模块内部联系紧密、模块之间相互依赖少是设计目标。",
+    "difficulty": "基础",
+    "answer": [
+      "依赖强弱关系",
+      "依赖的强弱关系"
+    ]
+  },
+  {
+    "id": "s-211",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "设计模式按设计目的可分为创建型、行为型和哪类？",
+    "topic": "设计模式",
+    "source": "教材P237–238；讲义P19；填12",
+    "explanation": "三类分别为创建、结构、行为。",
+    "difficulty": "基础",
+    "options": [
+      "架构型",
+      "结构型",
+      "运行型",
+      "界面型"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-212",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "设计模式中通过组合类或对象形成更大结构的一类称为____模式。",
+    "topic": "设计模式",
+    "source": "教材P237–238；讲义P19；填12",
+    "explanation": "三类分别为创建、结构、行为。",
+    "difficulty": "基础",
+    "answer": [
+      "结构型",
+      "结构型模式"
+    ]
+  },
+  {
+    "id": "s-213",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "一个工厂类根据传入的产品种类采用条件分支，返回对应的具体产品对象，属于？",
+    "topic": "简单工厂",
+    "source": "教材P238–240；讲义P19",
+    "explanation": "简单工厂集中管理实例化，由条件决定产品类型。",
+    "difficulty": "适中",
+    "options": [
+      "中介者模式",
+      "工厂方法模式",
+      "简单工厂模式",
+      "观察者模式"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-214",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "简单工厂模式又称____模式。",
+    "topic": "简单工厂",
+    "source": "教材P238–240；讲义P19",
+    "explanation": "简单工厂集中管理实例化，由条件决定产品类型。",
+    "difficulty": "基础",
+    "answer": [
+      "静态工厂方法",
+      "静态工厂方法模式"
+    ]
+  },
+  {
+    "id": "s-215",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "定义统一创建接口，由不同工厂实现分别决定创建哪种产品，属于？",
+    "topic": "工厂方法",
+    "source": "教材P240–241；讲义P19；填13",
+    "explanation": "工厂方法把创建过程延迟给相应具体工厂。",
+    "difficulty": "适中",
+    "options": [
+      "中介者模式",
+      "简单工厂模式",
+      "观察者模式",
+      "工厂方法模式"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-216",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "工厂方法模式又称____模式。",
+    "topic": "工厂方法",
+    "source": "教材P240–241；讲义P19；填13",
+    "explanation": "工厂方法把创建过程延迟给相应具体工厂。",
+    "difficulty": "基础",
+    "answer": [
+      "虚拟构造器",
+      "虚拟构造器模式",
+      "多态工厂",
+      "多态工厂模式"
+    ]
+  },
+  {
+    "id": "s-217",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "聊天室成员无需彼此直接联系，消息都由中心聊天室协调转发。这最符合哪种模式？",
+    "topic": "中介者",
+    "source": "教材P241–243；讲义P20",
+    "explanation": "多个对象之间交互由中介对象集中协调。",
+    "difficulty": "基础",
+    "options": [
+      "工厂方法模式",
+      "观察者模式",
+      "中介者模式",
+      "简单工厂模式"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-218",
+    "chapter": 7,
+    "type": "choice",
+    "stem": "天气数据对象变化时，自动通知注册的温度面板和趋势显示模块。最合适的设计是？",
+    "topic": "观察者",
+    "source": "教材P243–244；讲义P20",
+    "explanation": "一个目标状态改变时通知多个注册观察者。",
+    "difficulty": "基础",
+    "options": [
+      "简单工厂模式",
+      "工厂方法模式",
+      "中介者模式",
+      "观察者模式"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-219",
+    "chapter": 7,
+    "type": "fill",
+    "stem": "观察者模式定义了目标和观察者之间的____依赖关系。",
+    "topic": "观察者",
+    "source": "教材P243–244；讲义P20",
+    "explanation": "一个目标状态改变时通知多个注册观察者。",
+    "difficulty": "基础",
+    "answer": [
+      "一对多",
+      "1对多"
+    ]
+  },
+  {
+    "id": "s-220",
+    "chapter": 8,
+    "type": "choice",
+    "stem": "下列哪一项属于软件测试对象？",
+    "topic": "测试对象",
+    "source": "教材P272；讲义P21；判断3",
+    "explanation": "测试对象涉及开发各阶段的制品，例如需求、分析、设计与源程序。",
+    "difficulty": "适中",
+    "options": [
+      "只有最终源代码",
+      "只有最终可执行程序",
+      "只有测试配置文档",
+      "软件需求规格说明书"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-221",
+    "chapter": 8,
+    "type": "choice",
+    "stem": "证实软件在给定外部环境中的逻辑正确性，这一活动称为？",
+    "topic": "测试对象",
+    "source": "教材P272；讲义P21；填6",
+    "explanation": "确认包括需求规格说明确认及程序确认。",
+    "difficulty": "基础",
+    "options": [
+      "维护",
+      "确认",
+      "验证",
+      "规划"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-222",
+    "chapter": 8,
+    "type": "fill",
+    "stem": "软件确认包括程序确认和____。",
+    "topic": "测试对象",
+    "source": "教材P272；讲义P21；填6",
+    "explanation": "确认包括需求规格说明确认及程序确认。",
+    "difficulty": "基础",
+    "answer": [
+      "需求规格说明的确认",
+      "需求规格说明确认"
+    ]
+  },
+  {
+    "id": "s-223",
+    "chapter": 8,
+    "type": "choice",
+    "stem": "不用计算机实际运行程序，靠人工分析或程序正确性证明进行的确认是？",
+    "topic": "测试对象",
+    "source": "教材P272；讲义P21",
+    "explanation": "静态确认不实际运行，动态确认依赖动态分析和程序测试。",
+    "difficulty": "基础",
+    "options": [
+      "动态确认",
+      "静态确认",
+      "接口测试",
+      "用户访谈"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-224",
+    "chapter": 8,
+    "type": "choice",
+    "stem": "测试计划、测试用例及测试驱动程序属于测试过程的哪一类输入？",
+    "topic": "测试输入",
+    "source": "教材P272；讲义P21；填7",
+    "explanation": "三类输入为软件配置、测试配置、测试工具。",
+    "difficulty": "适中",
+    "options": [
+      "测试结果",
+      "需求跟踪",
+      "软件配置",
+      "测试配置"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-225",
+    "chapter": 8,
+    "type": "choice",
+    "stem": "软件需求规格说明、设计规格说明和源代码属于哪类测试输入？",
+    "topic": "测试输入",
+    "source": "教材P272；讲义P21",
+    "explanation": "软件配置是被测软件相关制品。",
+    "difficulty": "适中",
+    "options": [
+      "软件配置",
+      "测试工具",
+      "测试配置",
+      "测试输出"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-226",
+    "chapter": 8,
+    "type": "fill",
+    "stem": "自动生成测试数据的程序属于测试过程输入中的____。",
+    "topic": "测试输入",
+    "source": "教材P272；讲义P21",
+    "explanation": "软件配置是被测软件相关制品。",
+    "difficulty": "基础",
+    "answer": [
+      "测试工具"
+    ]
+  },
+  {
+    "id": "s-227",
+    "chapter": 8,
+    "type": "choice",
+    "stem": "不关注程序内部逻辑，仅根据功能需求选择输入并检查输出，这种测试叫作？",
+    "topic": "黑盒白盒",
+    "source": "教材P274；讲义P21；简答7–8",
+    "explanation": "黑盒依据功能规格设计用例。",
+    "difficulty": "基础",
+    "options": [
+      "静态确认",
+      "白盒测试",
+      "代码走查",
+      "黑盒测试"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-228",
+    "chapter": 8,
+    "type": "fill",
+    "stem": "根据功能规格在接口处检查软件输入输出，而不关注内部逻辑的测试是____。",
+    "topic": "黑盒白盒",
+    "source": "教材P274；讲义P21；简答7–8",
+    "explanation": "黑盒依据功能规格设计用例。",
+    "difficulty": "基础",
+    "answer": [
+      "黑盒测试"
+    ]
+  },
+  {
+    "id": "s-229",
+    "chapter": 8,
+    "type": "choice",
+    "stem": "根据程序中的分支及循环等内部结构设计测试用例，属于？",
+    "topic": "黑盒白盒",
+    "source": "教材P274；讲义P21；简答7–8",
+    "explanation": "白盒测试关注程序内部逻辑路径。",
+    "difficulty": "适中",
+    "options": [
+      "白盒测试",
+      "需求跟踪",
+      "需求变更",
+      "黑盒测试"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-230",
+    "chapter": 8,
+    "type": "choice",
+    "stem": "每条可执行语句至少执行一次，是何种逻辑覆盖？",
+    "topic": "逻辑覆盖",
+    "source": "教材P274–278；讲义P22；选择4、简答9",
+    "explanation": "语句覆盖又称点覆盖，是六种方法中最弱的。",
+    "difficulty": "基础",
+    "options": [
+      "条件覆盖",
+      "判定覆盖",
+      "语句覆盖",
+      "路径覆盖"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-231",
+    "chapter": 8,
+    "type": "fill",
+    "stem": "六种逻辑覆盖中最弱的一种是____。",
+    "topic": "逻辑覆盖",
+    "source": "教材P274–278；讲义P22；选择4、简答9",
+    "explanation": "语句覆盖又称点覆盖，是六种方法中最弱的。",
+    "difficulty": "基础",
+    "answer": [
+      "语句覆盖",
+      "点覆盖"
+    ]
+  },
+  {
+    "id": "s-232",
+    "chapter": 8,
+    "type": "choice",
+    "stem": "某判定中各个原子条件都取得过真和假，但整个判定结果未取到两种状态，这满足哪种覆盖要求？",
+    "topic": "逻辑覆盖",
+    "source": "教材P274–278；讲义P22；简答9",
+    "explanation": "条件覆盖要求各条件可能取值至少出现一次，未必覆盖判定结果。",
+    "difficulty": "适中",
+    "options": [
+      "条件覆盖",
+      "判定覆盖",
+      "判定—条件覆盖",
+      "条件组合覆盖"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-233",
+    "chapter": 8,
+    "type": "choice",
+    "stem": "两个原子条件A、B要求TT、TF、FT、FF四种可行取值组合都被测试，属于？",
+    "topic": "逻辑覆盖",
+    "source": "教材P274–278；讲义P22；简答9",
+    "explanation": "条件组合覆盖关注条件所有可行组合。",
+    "difficulty": "适中",
+    "options": [
+      "判定覆盖",
+      "语句覆盖",
+      "条件组合覆盖",
+      "条件覆盖"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-234",
+    "chapter": 8,
+    "type": "fill",
+    "stem": "同时要求满足判定覆盖和条件覆盖的方法称为____。",
+    "topic": "逻辑覆盖",
+    "source": "教材P274–278；讲义P22；简答9",
+    "explanation": "条件组合覆盖关注条件所有可行组合。",
+    "difficulty": "基础",
+    "answer": [
+      "判定—条件覆盖",
+      "判定-条件覆盖",
+      "判定条件覆盖"
+    ]
+  },
+  {
+    "id": "s-235",
+    "chapter": 8,
+    "type": "choice",
+    "stem": "要求覆盖所有可能执行路径、含循环时往往无法穷尽，属于？",
+    "topic": "逻辑覆盖",
+    "source": "教材P274–278；讲义P22；简答9",
+    "explanation": "路径覆盖是对可能执行路径的要求。",
+    "difficulty": "适中",
+    "options": [
+      "条件覆盖",
+      "语句覆盖",
+      "判定覆盖",
+      "路径覆盖"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-236",
+    "chapter": 8,
+    "type": "choice",
+    "stem": "一个单连通控制流图共有9条边、7个结点，按V(G)=E−N+2计算，圈复杂度是多少？",
+    "topic": "基本路径",
+    "source": "教材P278–282；讲义P22",
+    "explanation": "9−7+2=4。",
+    "difficulty": "基础",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "4"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-237",
+    "chapter": 8,
+    "type": "fill",
+    "stem": "基本路径测试中决定基本独立路径数量的度量称为____。",
+    "topic": "基本路径",
+    "source": "教材P278–282；讲义P22",
+    "explanation": "9−7+2=4。",
+    "difficulty": "基础",
+    "answer": [
+      "圈复杂度",
+      "环路复杂度",
+      "循环复杂度"
+    ]
+  },
+  {
+    "id": "s-238",
+    "chapter": 8,
+    "type": "choice",
+    "stem": "将大量可能输入划分为若干类别，再在每类中选择代表值进行测试，属于？",
+    "topic": "等价类",
+    "source": "教材P282–283；讲义P23；填8、简答10",
+    "explanation": "等价类按输入对发现错误的作用分类并选代表值。",
+    "difficulty": "适中",
+    "options": [
+      "因果图法",
+      "基本路径法",
+      "错误推测法",
+      "等价类划分"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-239",
+    "chapter": 8,
+    "type": "fill",
+    "stem": "符合输入规格的等价类称为____。",
+    "topic": "等价类",
+    "source": "教材P282–283；讲义P23；填8、简答10",
+    "explanation": "等价类按输入对发现错误的作用分类并选代表值。",
+    "difficulty": "基础",
+    "answer": [
+      "有效等价类"
+    ]
+  },
+  {
+    "id": "s-240",
+    "chapter": 8,
+    "type": "choice",
+    "stem": "年龄规定为18至60的整数，重点测试17、18、19、59、60和61，体现哪种黑盒测试方法？",
+    "topic": "边界值",
+    "source": "教材P283–285；讲义P23",
+    "explanation": "恰好位于、略低于和略高于边界的值最易暴露边界处理错误。",
+    "difficulty": "基础",
+    "options": [
+      "场景法",
+      "边界值分析",
+      "错误推测",
+      "逻辑覆盖"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-241",
+    "chapter": 8,
+    "type": "choice",
+    "stem": "测试人员凭经验发现空列表、只有一个元素、重复值可能引发错误，特意设计这些用例，属于？",
+    "topic": "错误推测",
+    "source": "教材P282–293；讲义P23",
+    "explanation": "凭经验和直觉挑选易错条件属于错误推测。",
+    "difficulty": "适中",
+    "options": [
+      "场景法",
+      "判定覆盖",
+      "错误推测法",
+      "基本路径测试"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-242",
+    "chapter": 8,
+    "type": "choice",
+    "stem": "多个输入存在组合逻辑约束，先画出输入输出关系及限制，再转换为判定表。这是？",
+    "topic": "因果图",
+    "source": "教材P285；讲义P23；简答11",
+    "explanation": "因果图法表达原因与结果的逻辑关系，然后转判定表。",
+    "difficulty": "基础",
+    "options": [
+      "路径覆盖",
+      "错误推测法",
+      "因果图法",
+      "等价类划分"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-243",
+    "chapter": 8,
+    "type": "fill",
+    "stem": "因果图法在分析原因、结果及其关系后，将因果图转换为____，再设计测试用例。",
+    "topic": "因果图",
+    "source": "教材P285；讲义P23；简答11",
+    "explanation": "因果图法表达原因与结果的逻辑关系，然后转判定表。",
+    "difficulty": "基础",
+    "answer": [
+      "判定表"
+    ]
+  },
+  {
+    "id": "s-244",
+    "chapter": 8,
+    "type": "choice",
+    "stem": "从ATM的正常取款、密码错误和余额不足等基本流及备选流组合中设计用例，属于？",
+    "topic": "场景法",
+    "source": "教材P282–293；讲义P23",
+    "explanation": "场景法按业务流程中的基本流和备选流组合测试。",
+    "difficulty": "适中",
+    "options": [
+      "语句覆盖",
+      "基本路径法",
+      "边界值分析",
+      "场景法"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-245",
+    "chapter": 8,
+    "type": "choice",
+    "stem": "由多个二值条件的取值组合决定不同操作，直接列成条件桩、动作桩及规则列来设计用例，属于？",
+    "topic": "判定表",
+    "source": "教材P282–293；讲义P23",
+    "explanation": "判定表的每列是一条规则，n个二值条件初始有2^n种组合。",
+    "difficulty": "适中",
+    "options": [
+      "语句覆盖",
+      "错误推测法",
+      "判定表法",
+      "路径覆盖"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-246",
+    "chapter": 9,
+    "type": "choice",
+    "stem": "投入运行后发现原有计算公式错误并修复，是什么维护？",
+    "topic": "四种维护",
+    "source": "教材P303–304；讲义P24；选择2–3",
+    "explanation": "修复已暴露错误是纠错性维护。",
+    "difficulty": "基础",
+    "options": [
+      "完善性维护",
+      "预防性维护",
+      "适应性维护",
+      "纠错性维护"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-247",
+    "chapter": 9,
+    "type": "fill",
+    "stem": "修复运行中已发现的错误或缺陷属于____维护。",
+    "topic": "四种维护",
+    "source": "教材P303–304；讲义P24；选择2–3",
+    "explanation": "修复已暴露错误是纠错性维护。",
+    "difficulty": "基础",
+    "answer": [
+      "纠错性",
+      "纠错性维护"
+    ]
+  },
+  {
+    "id": "s-248",
+    "chapter": 9,
+    "type": "choice",
+    "stem": "原操作系统升级，应用需修改才能在新环境运行，属于？",
+    "topic": "四种维护",
+    "source": "教材P303–304；讲义P24；选择2–3",
+    "explanation": "适应运行环境变化的修改属于适应性维护。",
+    "difficulty": "适中",
+    "options": [
+      "纠错性维护",
+      "预防性维护",
+      "完善性维护",
+      "适应性维护"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-249",
+    "chapter": 9,
+    "type": "choice",
+    "stem": "系统目前正常运行，开发者为防止未来维护困难，提前改进结构和可维护性。属于？",
+    "topic": "四种维护",
+    "source": "教材P303–304；讲义P24；选择2–3",
+    "explanation": "为未来问题做预防性改进属于预防性维护。",
+    "difficulty": "适中",
+    "options": [
+      "纠错性维护",
+      "适应性维护",
+      "预防性维护",
+      "完善性维护"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-250",
+    "chapter": 9,
+    "type": "choice",
+    "stem": "四类维护中通常占比最大的是哪类？",
+    "topic": "四种维护",
+    "source": "教材P303–304；讲义P24；选择2–3",
+    "explanation": "完善性维护扩充功能或改善性能，正文约占50%–60%。",
+    "difficulty": "基础",
+    "options": [
+      "适应性维护",
+      "完善性维护",
+      "纠错性维护",
+      "预防性维护"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "s-251",
+    "chapter": 9,
+    "type": "fill",
+    "stem": "在软件生命周期各阶段中，通常消耗70%以上工作量的是____阶段。",
+    "topic": "四种维护",
+    "source": "教材P303–304；讲义P24；选择2–3",
+    "explanation": "软件维护时期通常消耗整个软件生命周期70%以上的工作量；在四种维护类型中，完善性维护占比最大是另一个考点。",
+    "difficulty": "基础",
+    "answer": [
+      "软件维护",
+      "维护",
+      "软件运行维护"
+    ]
+  },
+  {
+    "id": "s-252",
+    "chapter": 9,
+    "type": "choice",
+    "stem": "软件维护需求可能来源于哪些阶段？",
+    "topic": "维护来源",
+    "source": "教材P303–307；讲义P24；选择4",
+    "explanation": "维护需求可源于开发各阶段，不局限于代码。",
+    "difficulty": "基础",
+    "options": [
+      "仅测试阶段",
+      "仅实现阶段",
+      "仅需求阶段",
+      "需求、分析设计及实现测试"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-253",
+    "chapter": 9,
+    "type": "choice",
+    "stem": "删去一个子程序后，导致其他程序的行为意外发生变化，属于何种副作用？",
+    "topic": "副作用",
+    "source": "教材P309–310；讲义P24；选择1、填3",
+    "explanation": "删除、修改子程序及逻辑等导致的是代码修改副作用。",
+    "difficulty": "适中",
+    "options": [
+      "适应性维护",
+      "修改文档的副作用",
+      "修改数据的副作用",
+      "修改代码的副作用"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "s-254",
+    "chapter": 9,
+    "type": "choice",
+    "stem": "软件修改后没有同步更新使用说明，造成说明与软件不一致，属于？",
+    "topic": "副作用",
+    "source": "教材P309–310；讲义P24；选择1、填3",
+    "explanation": "不同文档间或文档和程序间出现不一致是文档修改副作用。",
+    "difficulty": "适中",
+    "options": [
+      "修改代码的副作用",
+      "预防性维护",
+      "修改文档的副作用",
+      "修改数据的副作用"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-255",
+    "chapter": 9,
+    "type": "fill",
+    "stem": "软件修改后因未同步更新说明而引起的副作用属于修改____的副作用。",
+    "topic": "副作用",
+    "source": "教材P309–310；讲义P24；选择1、填3",
+    "explanation": "不同文档间或文档和程序间出现不一致是文档修改副作用。",
+    "difficulty": "基础",
+    "answer": [
+      "文档"
+    ]
+  },
+  {
+    "id": "s-256",
+    "chapter": 9,
+    "type": "choice",
+    "stem": "修改程序后，需要先测试修改部分，再隔离测试未修改部分，最后集成测试。这是？",
+    "topic": "确认测试",
+    "source": "教材P310–311；讲义P24；填2",
+    "explanation": "确认测试是一种回归测试，检查原错误和修改副作用。",
+    "difficulty": "基础",
+    "options": [
+      "确认测试",
+      "静态确认",
+      "需求调研",
+      "软件退役"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "s-257",
+    "chapter": 9,
+    "type": "fill",
+    "stem": "修改程序后测试已修改部分、隔离测试未修改部分并集成测试，教材称为____。",
+    "topic": "确认测试",
+    "source": "教材P310–311；讲义P24；填2",
+    "explanation": "确认测试是一种回归测试，检查原错误和修改副作用。",
+    "difficulty": "基础",
+    "answer": [
+      "确认测试",
+      "回归测试"
+    ]
+  },
+  {
+    "id": "s-258",
+    "chapter": 9,
+    "type": "choice",
+    "stem": "以下哪项不属于教材给出的提高可维护性的途径？",
+    "topic": "可维护性",
+    "source": "教材P312；讲义P24；填1",
+    "explanation": "四条途径还包括采用易维护的技术和工具，不能省略文档。",
+    "difficulty": "适中",
+    "options": [
+      "明确质量标准",
+      "建立完整的文档",
+      "省略设计历史和文档更新",
+      "加强可维护性复审"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "s-259",
+    "chapter": 9,
+    "type": "fill",
+    "stem": "提高可维护性的四条途径中，明确软件目标、设计和历史数据需要____。",
+    "topic": "可维护性",
+    "source": "教材P312；讲义P24；填1",
+    "explanation": "完整文档有助于明确并保留软件目标、设计与历史数据；其与明确质量标准、采用易维护技术工具及加强复审构成四条途径。",
+    "difficulty": "基础",
+    "answer": [
+      "建立完整的文档",
+      "建立完整文档"
+    ]
+  },
+  {
+    "id": "s-260",
+    "chapter": 1,
+    "type": "judge",
+    "stem": "软件生命周期的三个时期是软件定义、软件开发、软件运行维护。",
+    "topic": "生命周期",
+    "source": "教材P22–23；讲义P1",
+    "explanation": "三个时期包含软件从产生到停止使用的全过程。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-261",
+    "chapter": 1,
+    "type": "judge",
+    "stem": "软件退役要在系统设计阶段完成。",
+    "topic": "生命周期",
+    "source": "教材P22–23；讲义P1",
+    "explanation": "退役属于软件运行维护时期，决定是否继续维护或停止使用。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-262",
+    "chapter": 1,
+    "type": "judge",
+    "stem": "迭代主要强调通过反复修改完善已有功能。",
+    "topic": "迭代与增量",
+    "source": "教材P28–30；讲义P2；判断6–7",
+    "explanation": "迭代重在求精，而非仅增加新功能。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-263",
+    "chapter": 1,
+    "type": "judge",
+    "stem": "只要增加了新功能，就意味着没有发生增量开发。",
+    "topic": "迭代与增量",
+    "source": "教材P28–30；讲义P2；判断6–7",
+    "explanation": "新增功能片段是增量开发的典型特征。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-264",
+    "chapter": 1,
+    "type": "judge",
+    "stem": "典型瀑布模型要求每一阶段的成果成为下一阶段的输入。",
+    "topic": "瀑布模型",
+    "source": "教材P30–32；讲义P2–3",
+    "explanation": "模型按阶段顺序推进，并通过文档和评审约束过程。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-265",
+    "chapter": 1,
+    "type": "judge",
+    "stem": "需求频繁变化时，典型瀑布模型通常比需求稳定时更易控制返工风险。",
+    "topic": "瀑布模型",
+    "source": "教材P30–32；讲义P2–3",
+    "explanation": "需求变化会破坏阶段顺序，返工代价较高。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-266",
+    "chapter": 1,
+    "type": "judge",
+    "stem": "RUP以架构为中心，并采用迭代增量方式。",
+    "topic": "RUP特点",
+    "source": "教材P36；讲义P3",
+    "explanation": "RUP还具有用例驱动的特点。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-267",
+    "chapter": 1,
+    "type": "judge",
+    "stem": "Sprint评审会议和Sprint回顾会议的主要目的完全相同。",
+    "topic": "Scrum",
+    "source": "教材P47及课件P172–186；讲义P3",
+    "explanation": "评审展示产品成果，回顾改进团队过程。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-268",
+    "chapter": 1,
+    "type": "judge",
+    "stem": "Scrum中产品待办列表和迭代待办列表代表不同范围的工作。",
+    "topic": "Scrum",
+    "source": "教材P47及课件P172–186；讲义P3",
+    "explanation": "前者是产品需求，后者是当前迭代选定的任务。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-269",
+    "chapter": 2,
+    "type": "judge",
+    "stem": "UML是一种建模语言，不等同于某个软件开发方法。",
+    "topic": "UML定义",
+    "source": "教材P63；讲义P4；判断1",
+    "explanation": "UML独立于软件过程。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-270",
+    "chapter": 2,
+    "type": "judge",
+    "stem": "包属于UML的行为事物。",
+    "topic": "UML结构",
+    "source": "教材P67图2-2；讲义P4；判断2",
+    "explanation": "包是组织事物，活动、状态机、交互是行为事物。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-271",
+    "chapter": 2,
+    "type": "judge",
+    "stem": "UML泛化关系表达一般与特殊之间的关系。",
+    "topic": "泛化关系",
+    "source": "教材P69–77；讲义P5；判断3",
+    "explanation": "特殊类继承一般类的属性和操作。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-272",
+    "chapter": 2,
+    "type": "judge",
+    "stem": "0..1的关联端可以没有对象，但若有对象最多只能有一个。",
+    "topic": "关联多重性",
+    "source": "教材P71–73；讲义P5；判断4",
+    "explanation": "关联多重性范围为零或一。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-273",
+    "chapter": 2,
+    "type": "judge",
+    "stem": "标有1..1的一端可以没有对象。",
+    "topic": "关联多重性",
+    "source": "教材P71–73；讲义P5；判断4",
+    "explanation": "1..1规定恰好一个对象。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-274",
+    "chapter": 2,
+    "type": "judge",
+    "stem": "聚合关系的菱形位于部分端。",
+    "topic": "聚合关系",
+    "source": "教材P69–77；讲义P5",
+    "explanation": "空心或实心菱形都位于整体端。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-275",
+    "chapter": 2,
+    "type": "judge",
+    "stem": "组合关系使用实线实心菱形表达。",
+    "topic": "组合关系",
+    "source": "教材P69–77；讲义P5",
+    "explanation": "组合是强整体—部分关系。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-276",
+    "chapter": 2,
+    "type": "judge",
+    "stem": "依赖关系中的虚线箭头应由被依赖者指向使用者。",
+    "topic": "依赖关系",
+    "source": "教材P69–77；讲义P5",
+    "explanation": "虚线箭头由使用者指向被使用者。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-277",
+    "chapter": 2,
+    "type": "judge",
+    "stem": "按本教材分类，领域类图用于领域分析，类只有业务属性而没有方法。",
+    "topic": "类图",
+    "source": "教材P81–82；讲义P6；判断6",
+    "explanation": "领域类图描述业务实体、属性和关系。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-278",
+    "chapter": 2,
+    "type": "judge",
+    "stem": "序列图的消息时间顺序通常由上向下阅读。",
+    "topic": "序列图",
+    "source": "教材P85–87；讲义P7",
+    "explanation": "生命线竖向延伸，消息体现时序。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-279",
+    "chapter": 2,
+    "type": "judge",
+    "stem": "教材所述活动图判定节点可有一个入口、多个带监护条件的出口。",
+    "topic": "活动图",
+    "source": "教材P89–91；讲义P8；判断9",
+    "explanation": "判定用于条件分支。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-280",
+    "chapter": 2,
+    "type": "judge",
+    "stem": "活动图的不同泳道之间不能有控制流。",
+    "topic": "活动图",
+    "source": "教材P89–91；讲义P8",
+    "explanation": "泳道划分参与者或对象职责，控制流可以跨泳道。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-281",
+    "chapter": 4,
+    "type": "judge",
+    "stem": "软件需求的定义包括客户所需条件、系统所需条件及对这些条件的文档说明。",
+    "topic": "需求定义",
+    "source": "教材P145；讲义P10",
+    "explanation": "分别从客户、系统、文档说明三方面理解。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-282",
+    "chapter": 4,
+    "type": "judge",
+    "stem": "业务目的通常描述行为的原因及内在动机。",
+    "topic": "需求层次",
+    "source": "教材P146–148；讲义P10；判断1–2",
+    "explanation": "业务目的较抽象，业务目标强调具体结果。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-283",
+    "chapter": 4,
+    "type": "judge",
+    "stem": "业务目标比业务目的更加抽象，并且不关心行为结果。",
+    "topic": "需求层次",
+    "source": "教材P146–148；讲义P10；判断1–2",
+    "explanation": "目标更具体，关注结果。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-284",
+    "chapter": 4,
+    "type": "judge",
+    "stem": "用户需求主要描述用户利用系统能够完成的任务。",
+    "topic": "需求层次",
+    "source": "教材P146–148；讲义P10",
+    "explanation": "业务需求说明为什么，用户需求说明做什么，系统需求进一步细化能力。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-285",
+    "chapter": 4,
+    "type": "judge",
+    "stem": "开放型问卷与预先给出所有选项的问卷相比，回答的表达自由度通常更高。",
+    "topic": "问卷类型",
+    "source": "教材P151–152；讲义P10",
+    "explanation": "开放型不预设具体答案，便于自由表达。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-286",
+    "chapter": 4,
+    "type": "judge",
+    "stem": "混合型回答绝不允许自由填写意见。",
+    "topic": "问卷类型",
+    "source": "教材P151–152；讲义P10",
+    "explanation": "开放与封闭相结合。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-287",
+    "chapter": 4,
+    "type": "judge",
+    "stem": "封闭式面谈是教材明确列出的三类面谈之一。",
+    "topic": "面谈与观察",
+    "source": "教材P152–154；讲义P10；判断3",
+    "explanation": "教材列出结构化、半结构化和非结构化。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-288",
+    "chapter": 4,
+    "type": "judge",
+    "stem": "被动观察通常先观察工作，再对疑问进行提问。",
+    "topic": "面谈与观察",
+    "source": "教材P152–154；讲义P10",
+    "explanation": "主动观察允许边观察边直接询问或参与。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-289",
+    "chapter": 5,
+    "type": "judge",
+    "stem": "系统边界必然与服务器的物理边界一致。",
+    "topic": "参与者",
+    "source": "教材P169–172；讲义P11；判断1–6",
+    "explanation": "系统边界是责任分界，不一定对应物理边界。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-290",
+    "chapter": 5,
+    "type": "judge",
+    "stem": "时间、外部系统和设备都可能成为系统参与者。",
+    "topic": "参与者",
+    "source": "教材P169–172；讲义P11；判断1–6",
+    "explanation": "参与者不只指人。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-291",
+    "chapter": 5,
+    "type": "judge",
+    "stem": "所有系统用例都应由辅助参与者发起。",
+    "topic": "参与者",
+    "source": "教材P169–172；讲义P11；判断1–6",
+    "explanation": "系统用例由主参与者发起，辅助参与者响应系统服务请求。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-292",
+    "chapter": 5,
+    "type": "judge",
+    "stem": "一个参与者可以关联多个用例，多个参与者也可关联一个用例。",
+    "topic": "参与者",
+    "source": "教材P169–172；讲义P11；判断1–6",
+    "explanation": "参与者和用例的关联没有此限制。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-293",
+    "chapter": 5,
+    "type": "judge",
+    "stem": "按教材表述，包含关系中的基用例需要包含用例才能完整。",
+    "topic": "包含扩展",
+    "source": "教材P174–176；讲义P11；判断7–11",
+    "explanation": "包含行为必需。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-294",
+    "chapter": 5,
+    "type": "judge",
+    "stem": "扩展关系中，基用例本身无法独立存在。",
+    "topic": "包含扩展",
+    "source": "教材P174–176；讲义P11；判断7–11",
+    "explanation": "基用例可独立存在，扩展是条件满足后附加行为。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-295",
+    "chapter": 5,
+    "type": "judge",
+    "stem": "泛化关系中空心三角形的箭头应指向一般用例。",
+    "topic": "包含扩展",
+    "source": "教材P174–176；讲义P11；判断7–11",
+    "explanation": "泛化箭头从特殊指向一般。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-296",
+    "chapter": 5,
+    "type": "judge",
+    "stem": "获取系统用例时应优先把全部功能合并为一个“系统管理”用例。",
+    "topic": "用例获取",
+    "source": "教材P177–178；讲义P12",
+    "explanation": "用例粒度不宜过大，应代表独立功能。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-297",
+    "chapter": 5,
+    "type": "judge",
+    "stem": "详述形式的用例规约只用一小段话描述成功场景。",
+    "topic": "规约形式",
+    "source": "教材P180–181；讲义P12",
+    "explanation": "这是摘要形式，详述覆盖步骤及变化。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-298",
+    "chapter": 5,
+    "type": "judge",
+    "stem": "前置和后置条件都应当能够由系统检测。",
+    "topic": "前置后置条件",
+    "source": "教材P181–182；讲义P12；判断12–13",
+    "explanation": "它们不是动作，而是条件/状态。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-299",
+    "chapter": 5,
+    "type": "judge",
+    "stem": "身份认证和授权主要体现安全性，而非可靠性。",
+    "topic": "非功能需求",
+    "source": "教材P183–184；讲义P13；判断14",
+    "explanation": "认证和授权用于控制访问。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-300",
+    "chapter": 5,
+    "type": "judge",
+    "stem": "逆向跟踪是从需求追查后续设计、代码和测试。",
+    "topic": "需求跟踪",
+    "source": "教材P184；讲义P13；填4–5",
+    "explanation": "这是正向跟踪，逆向由实现反查需求。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-301",
+    "chapter": 5,
+    "type": "judge",
+    "stem": "评估变更的收益和损失是需求变更控制的环节。",
+    "topic": "需求变更",
+    "source": "教材P185；讲义P13；填6",
+    "explanation": "收益超过损失且遵循规程才可允许变更。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-302",
+    "chapter": 6,
+    "type": "judge",
+    "stem": "面向对象分析先发现对象，然后归类，再定义类的属性、关系和方法。",
+    "topic": "OOA过程",
+    "source": "教材P191–192；讲义P14",
+    "explanation": "这是五步骤的顺序。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-303",
+    "chapter": 6,
+    "type": "judge",
+    "stem": "只要用例中出现动词，该动词就必然是系统实体对象。",
+    "topic": "发现对象",
+    "source": "教材P191–198；讲义P14",
+    "explanation": "动词往往是操作或职责，需结合业务需求筛选。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-304",
+    "chapter": 6,
+    "type": "judge",
+    "stem": "属于其他对象特征的候选项可归入其属性，而不一定作为独立对象。",
+    "topic": "对象筛选",
+    "source": "教材P191–198；讲义P14",
+    "explanation": "候选属性应按独立性和职责判断。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-305",
+    "chapter": 6,
+    "type": "judge",
+    "stem": "边界对象可以绕过控制对象直接与实体对象通信。",
+    "topic": "BCE原则",
+    "source": "教材P204；讲义P15",
+    "explanation": "边界只与参与者和控制对象交互。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-306",
+    "chapter": 6,
+    "type": "judge",
+    "stem": "控制对象可以与其他控制对象直接通信。",
+    "topic": "BCE原则",
+    "source": "教材P204；讲义P15",
+    "explanation": "控制可与边界、控制及实体交互，不应直接连接参与者。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-307",
+    "chapter": 6,
+    "type": "judge",
+    "stem": "实体对象直接向参与者发送消息符合BCE模型原则。",
+    "topic": "BCE原则",
+    "source": "教材P204；讲义P15",
+    "explanation": "实体只能直接与控制对象通信。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-308",
+    "chapter": 7,
+    "type": "judge",
+    "stem": "软件系统设计包含软件架构设计和软件详细设计。",
+    "topic": "系统设计",
+    "source": "教材P211；讲义P16",
+    "explanation": "架构负责总体结构，详细设计说明模块的具体实现。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-309",
+    "chapter": 7,
+    "type": "judge",
+    "stem": "4+1模型中的其他四个视图都应以用例视图为基础。",
+    "topic": "4+1视图",
+    "source": "教材P212–213；讲义P16",
+    "explanation": "用例视图体现功能与用户需求。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-310",
+    "chapter": 7,
+    "type": "judge",
+    "stem": "配置视图主要说明类怎样组织成软件模块，与物理节点毫无关系。",
+    "topic": "4+1视图",
+    "source": "教材P212–213；讲义P16",
+    "explanation": "模块组织属于实施视图，配置视图描述物理部署。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-311",
+    "chapter": 7,
+    "type": "judge",
+    "stem": "分层体系架构努力使同一层内部功能内聚，与下层形成较松散的耦合。",
+    "topic": "分层架构",
+    "source": "教材P213；讲义P17",
+    "explanation": "这是本教材分层的基本原则。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-312",
+    "chapter": 7,
+    "type": "judge",
+    "stem": "B/S架构的典型特点是业务功能集中到服务器，以浏览器为统一客户端。",
+    "topic": "C/S和B/S",
+    "source": "教材P213–214；讲义P17",
+    "explanation": "客户端无需安装专门的业务程序。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-313",
+    "chapter": 7,
+    "type": "judge",
+    "stem": "三层架构中的数据访问层主要负责绘制用户界面。",
+    "topic": "三层架构",
+    "source": "教材P214；讲义P17",
+    "explanation": "数据访问层负责访问数据库等数据源。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-314",
+    "chapter": 7,
+    "type": "judge",
+    "stem": "MVC中的View主要将模型数据呈现给用户。",
+    "topic": "MVC",
+    "source": "教材P214–215；讲义P17",
+    "explanation": "Model封装业务数据及逻辑，Controller协调处理。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-315",
+    "chapter": 7,
+    "type": "judge",
+    "stem": "内聚描述模块之间的依赖，而耦合只关心单个模块内部。",
+    "topic": "内聚耦合定义",
+    "source": "教材P225–226；讲义P18",
+    "explanation": "内聚是内部关联，耦合是模块间依赖。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-316",
+    "chapter": 7,
+    "type": "judge",
+    "stem": "本教材七种内聚的排序中，信息内聚强于功能内聚。",
+    "topic": "内聚排序",
+    "source": "教材P225；讲义P18",
+    "explanation": "应使用教材给定的七类和排序。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-317",
+    "chapter": 7,
+    "type": "judge",
+    "stem": "本教材所列七种内聚包含顺序内聚而不含时间内聚。",
+    "topic": "内聚排序",
+    "source": "教材P225；讲义P18",
+    "explanation": "七类有过程内聚、时间内聚，没有顺序内聚。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-318",
+    "chapter": 7,
+    "type": "judge",
+    "stem": "只传递必要的普通数据参数通常属于数据耦合。",
+    "topic": "数据耦合",
+    "source": "教材P225–226；讲义P18",
+    "explanation": "不传控制标志或冗余整个数据结构。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-319",
+    "chapter": 7,
+    "type": "judge",
+    "stem": "印记耦合也称特征耦合。",
+    "topic": "印记耦合",
+    "source": "教材P225–226；讲义P18",
+    "explanation": "传递一个完整数据结构但只使用其中部分字段。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-320",
+    "chapter": 7,
+    "type": "judge",
+    "stem": "公共耦合强度永远固定大于其他所有接口耦合，且与共享数据方式无关。",
+    "topic": "公共耦合",
+    "source": "教材P225–226；讲义P18",
+    "explanation": "其强度取决于共享数据方式和读写情况。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-321",
+    "chapter": 7,
+    "type": "judge",
+    "stem": "设计模式按目的可以分为创建型、结构型及行为型。",
+    "topic": "设计模式",
+    "source": "教材P237–238；讲义P19",
+    "explanation": "创建处理实例化，结构关注组合，行为关注职责和交互。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-322",
+    "chapter": 7,
+    "type": "judge",
+    "stem": "简单工厂模式通常在新增产品种类时需要调整原工厂中的条件分支。",
+    "topic": "简单工厂",
+    "source": "教材P238–240；讲义P19",
+    "explanation": "创建集中于一个工厂，扩展时常需修改工厂。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-323",
+    "chapter": 7,
+    "type": "judge",
+    "stem": "工厂方法模式将实际产品实例化推迟给具体工厂。",
+    "topic": "工厂方法",
+    "source": "教材P240–241；讲义P19",
+    "explanation": "具体工厂各自创建相应产品。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-324",
+    "chapter": 7,
+    "type": "judge",
+    "stem": "中介者模式使多个同事对象通过中介协调交互，有助于减少直接引用。",
+    "topic": "中介者",
+    "source": "教材P241–243；讲义P20",
+    "explanation": "集中协调降低对象间直接耦合。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-325",
+    "chapter": 7,
+    "type": "judge",
+    "stem": "观察者模式要求目标对象事先了解所有观察者的具体更新实现。",
+    "topic": "观察者",
+    "source": "教材P243–244；讲义P20",
+    "explanation": "目标通知注册观察者，无需知道其具体响应细节。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-326",
+    "chapter": 8,
+    "type": "judge",
+    "stem": "源代码是软件测试的唯一对象。",
+    "topic": "测试对象",
+    "source": "教材P272；讲义P21；判断3",
+    "explanation": "需求、分析、设计等阶段制品都应作为测试对象。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-327",
+    "chapter": 8,
+    "type": "judge",
+    "stem": "静态确认可以在不实际运行程序的情况下进行。",
+    "topic": "测试对象",
+    "source": "教材P272；讲义P21",
+    "explanation": "可采用人工分析及正确性证明。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-328",
+    "chapter": 8,
+    "type": "judge",
+    "stem": "验证关注各生命周期阶段及其间逻辑的协调性、完备性与正确性。",
+    "topic": "测试对象",
+    "source": "教材P272；讲义P21",
+    "explanation": "教材区别了确认与验证的侧重点。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-329",
+    "chapter": 8,
+    "type": "judge",
+    "stem": "测试过程的三类输入包括软件配置、测试配置及测试工具。",
+    "topic": "测试输入",
+    "source": "教材P272；讲义P21",
+    "explanation": "三者分别是被测制品、测试组织材料和测试实施工具。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-330",
+    "chapter": 8,
+    "type": "judge",
+    "stem": "黑盒测试主要以程序内部控制流结构为依据。",
+    "topic": "黑盒白盒",
+    "source": "教材P274；讲义P21",
+    "explanation": "黑盒依据功能规格，白盒依据内部结构。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-331",
+    "chapter": 8,
+    "type": "judge",
+    "stem": "条件覆盖要求每个判定的每个条件都至少出现过各种可能取值，但不必覆盖整个判定的所有结果。",
+    "topic": "逻辑覆盖",
+    "source": "教材P274–278；讲义P22",
+    "explanation": "条件与判定覆盖侧重点不同。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-332",
+    "chapter": 8,
+    "type": "judge",
+    "stem": "语句覆盖必然要求每个判定的真、假分支都经过。",
+    "topic": "逻辑覆盖",
+    "source": "教材P274–278；讲义P22",
+    "explanation": "每条可执行语句执行一次，并不必然使所有分支都被覆盖。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-333",
+    "chapter": 8,
+    "type": "judge",
+    "stem": "等价类划分既关注有效等价类，也应考虑无效等价类。",
+    "topic": "等价类",
+    "source": "教材P282–283；讲义P23",
+    "explanation": "有效、无效输入均需测试。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-334",
+    "chapter": 8,
+    "type": "judge",
+    "stem": "边界值分析只需选择远离边界的普通代表值。",
+    "topic": "边界值",
+    "source": "教材P283–285；讲义P23",
+    "explanation": "重点选择边界值及其附近的值。",
+    "difficulty": "基础",
+    "answer": false
+  },
+  {
+    "id": "s-335",
+    "chapter": 8,
+    "type": "judge",
+    "stem": "因果图可转换为判定表，并按表中各规则设计测试用例。",
+    "topic": "因果图",
+    "source": "教材P285；讲义P23",
+    "explanation": "这是因果图法的重要步骤。",
+    "difficulty": "基础",
+    "answer": true
+  },
+  {
+    "id": "s-336",
+    "chapter": 1,
+    "type": "short",
+    "stem": "简述 Scrum 的四个仪式及各自的作用。",
+    "topic": "Scrum",
+    "source": "教材P47、课件P172–186；讲义P3；简答12",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "Sprint计划会议：选择本轮任务，制定迭代计划。",
+        "points": 2
+      },
+      {
+        "text": "每日站会：交流昨天做了什么、今天做什么、遇到的障碍。",
+        "points": 2
+      },
+      {
+        "text": "Sprint评审会议：向负责人、客户或相关方展示本轮成果。",
+        "points": 2
+      },
+      {
+        "text": "Sprint回顾会议：团队总结过程并制定改进措施。",
+        "points": 2
+      }
+    ]
+  },
+  {
+    "id": "s-337",
+    "chapter": 1,
+    "type": "short",
+    "stem": "说明 Scrum 的三类角色及其职责。",
+    "topic": "Scrum",
+    "source": "教材P47、课件P172–186；讲义P3",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "产品负责人（PO）：负责产品需求与优先级。",
+        "points": 2
+      },
+      {
+        "text": "产品负责人验收交付成果。",
+        "points": 1
+      },
+      {
+        "text": "敏捷专家（SM）：协调、帮助团队排除障碍。",
+        "points": 2
+      },
+      {
+        "text": "开发团队：跨职能、自组织。",
+        "points": 1
+      },
+      {
+        "text": "开发团队完成迭代中计划的交付工作。",
+        "points": 2
+      }
+    ]
+  },
+  {
+    "id": "s-338",
+    "chapter": 1,
+    "type": "short",
+    "stem": "简述软件生命周期的三个时期及各时期所包含的阶段。",
+    "topic": "生命周期",
+    "source": "教材P22–23；讲义P1",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "软件定义时期：问题定义、可行性研究、需求。",
+        "points": 3
+      },
+      {
+        "text": "软件开发时期：分析、系统架构设计、详细设计、实现、测试。",
+        "points": 3
+      },
+      {
+        "text": "软件运行维护时期：维护、退役。",
+        "points": 2
+      }
+    ]
+  },
+  {
+    "id": "s-339",
+    "chapter": 2,
+    "type": "short",
+    "stem": "试写出 UML 中的七类结构事物，并简述这类事物的共同作用。",
+    "topic": "UML结构",
+    "source": "教材P67；讲义P4；简答3",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "类。",
+        "points": 1
+      },
+      {
+        "text": "接口。",
+        "points": 1
+      },
+      {
+        "text": "协作。",
+        "points": 1
+      },
+      {
+        "text": "用例。",
+        "points": 1
+      },
+      {
+        "text": "活动类。",
+        "points": 1
+      },
+      {
+        "text": "组件。",
+        "points": 1
+      },
+      {
+        "text": "节点。",
+        "points": 1
+      },
+      {
+        "text": "这些属于事物中的结构事物，用于表达模型静态成分。",
+        "points": 1
+      }
+    ]
+  },
+  {
+    "id": "s-340",
+    "chapter": 2,
+    "type": "short",
+    "stem": "简述系统用例包含、扩展两种关系的含义与箭头方向。",
+    "topic": "包含扩展",
+    "source": "教材P77–81、P174–176；讲义P6、11",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "包含：基础用例需要复用的必需行为。",
+        "points": 2
+      },
+      {
+        "text": "包含：虚线从基用例指向包含用例，标注include。",
+        "points": 2
+      },
+      {
+        "text": "扩展：满足条件时附加的可选行为，基用例仍可独立。",
+        "points": 2
+      },
+      {
+        "text": "扩展：虚线从扩展用例指向基用例，标注extend。",
+        "points": 2
+      }
+    ]
+  },
+  {
+    "id": "s-341",
+    "chapter": 4,
+    "type": "short",
+    "stem": "简述开放型、封闭型和混合型三种问卷回答方式，并说明混合型的特点。",
+    "topic": "问卷类型",
+    "source": "教材P151–152；讲义P10；4.2.2指定范围",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "开放型：不预设答案，受访者自由回答。",
+        "points": 2
+      },
+      {
+        "text": "封闭型：提供预设选项，受访者限定范围内作答。",
+        "points": 2
+      },
+      {
+        "text": "混合型：开放与封闭回答结合。",
+        "points": 2
+      },
+      {
+        "text": "既方便统计分析，又允许补充意见，兼顾两方面优点。",
+        "points": 2
+      }
+    ]
+  },
+  {
+    "id": "s-342",
+    "chapter": 5,
+    "type": "short",
+    "stem": "简述获取系统用例的三个方面。",
+    "topic": "用例获取",
+    "source": "教材P177–178；讲义P12",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "从系统参与者角度获取：逐个分析角色和目标、需要完成的任务。",
+        "points": 3
+      },
+      {
+        "text": "从系统功能角度获取：分析输入、功能需求和系统响应，检查各功能是否有对应的用例。",
+        "points": 3
+      },
+      {
+        "text": "从业务流程角度获取：捕获业务事件，分析系统对事件的支持，确定用例。",
+        "points": 2
+      }
+    ]
+  },
+  {
+    "id": "s-343",
+    "chapter": 6,
+    "type": "short",
+    "stem": "写出面向对象分析的五个主要步骤，并简述每步的基本任务。",
+    "topic": "OOA过程",
+    "source": "教材P191–192；讲义P14；简答1",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "发现对象：从需求中抽象系统需要的事物。",
+        "points": 2
+      },
+      {
+        "text": "对象分类：将相似对象归纳为类。",
+        "points": 1.5
+      },
+      {
+        "text": "定义类的属性：确定所需的特征。",
+        "points": 1.5
+      },
+      {
+        "text": "确定类之间的关系。",
+        "points": 1.5
+      },
+      {
+        "text": "定义类的方法：分析对象职责与交互。",
+        "points": 1.5
+      }
+    ]
+  },
+  {
+    "id": "s-344",
+    "chapter": 6,
+    "type": "short",
+    "stem": "发现候选对象后，应筛除哪五类不适合的候选项？简述如何处理。",
+    "topic": "对象筛选",
+    "source": "教材P191–198；讲义P14；简答2",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "冗余：合并同义名称，选择清晰准确的代表。",
+        "points": 2
+      },
+      {
+        "text": "无关：排除当前系统任务之外的对象。",
+        "points": 1.5
+      },
+      {
+        "text": "笼统：排除或用更具体的名称替换。",
+        "points": 1.5
+      },
+      {
+        "text": "属性：归入所描述对象的属性。",
+        "points": 1.5
+      },
+      {
+        "text": "操作：通常归为对象职责或方法，不机械作为对象。",
+        "points": 1.5
+      }
+    ]
+  },
+  {
+    "id": "s-345",
+    "chapter": 6,
+    "type": "short",
+    "stem": "发现对象时可从哪三个途径获得候选对象？简述操作方法。",
+    "topic": "发现对象",
+    "source": "教材P191–198；讲义P14；6.1指定范围",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "考虑系统边界：分析参与者的输入与系统的反馈，寻找界面和接口等边界对象。",
+        "points": 3
+      },
+      {
+        "text": "考虑系统责任：分析用例规约所述职责，为缺少承担者的职责寻找对象。",
+        "points": 3
+      },
+      {
+        "text": "扫描名词、代词及名词短语，提取候选，合并重复名。",
+        "points": 2
+      }
+    ]
+  },
+  {
+    "id": "s-346",
+    "chapter": 7,
+    "type": "short",
+    "stem": "简述分层体系架构的基本原则及其四项优势。",
+    "topic": "分层架构",
+    "source": "教材P213；讲义P17；7.1.2",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "组件按职责划层。",
+        "points": 1
+      },
+      {
+        "text": "层内功能内聚，层间松耦合。",
+        "points": 1
+      },
+      {
+        "text": "便于专业分工。",
+        "points": 1.5
+      },
+      {
+        "text": "接口一致即可替换实现。",
+        "points": 1.5
+      },
+      {
+        "text": "降低层间依赖。",
+        "points": 1.5
+      },
+      {
+        "text": "复用已有层或组件，缩短周期、提高质量。",
+        "points": 1.5
+      }
+    ]
+  },
+  {
+    "id": "s-347",
+    "chapter": 7,
+    "type": "short",
+    "stem": "简述 C/S、B/S 体系架构的主要优点。",
+    "topic": "C/S和B/S",
+    "source": "教材P213–214；讲义P17；7.1.2",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "C/S：客户端负责前台处理，服务器提供后台共享服务，分工协作。",
+        "points": 2
+      },
+      {
+        "text": "C/S：充分利用各端软硬件资源，在局域网环境中速度、安全有保障。",
+        "points": 2
+      },
+      {
+        "text": "B/S：统一浏览器客户端，服务器集中实现核心功能，方便维护。",
+        "points": 2
+      },
+      {
+        "text": "B/S：无需专用客户端，降低成本、易扩展，可异地访问。",
+        "points": 2
+      }
+    ]
+  },
+  {
+    "id": "s-348",
+    "chapter": 7,
+    "type": "short",
+    "stem": "写出软件三层架构的三层名称，并说明各层的主要职责。",
+    "topic": "三层架构",
+    "source": "教材P214；讲义P17；7.1.3",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "界面层：接收用户输入、呈现结果并与用户交互。",
+        "points": 2.5
+      },
+      {
+        "text": "业务逻辑层：业务规则和业务流程处理，衔接界面与数据访问。",
+        "points": 3
+      },
+      {
+        "text": "数据访问层：访问数据库或数据源，实现查询和持久化。",
+        "points": 2.5
+      }
+    ]
+  },
+  {
+    "id": "s-349",
+    "chapter": 7,
+    "type": "short",
+    "stem": "简述 MVC 模式中 M、V、C 各代表什么，以及各自职责。",
+    "topic": "MVC",
+    "source": "教材P214–215；讲义P17；7.1.3",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "M：Model（模型），封装业务数据与业务逻辑。",
+        "points": 3
+      },
+      {
+        "text": "V：View（视图），呈现模型数据。",
+        "points": 2.5
+      },
+      {
+        "text": "C：Controller（控制器），接收输入并协调模型处理与视图响应。",
+        "points": 2.5
+      }
+    ]
+  },
+  {
+    "id": "s-350",
+    "chapter": 8,
+    "type": "short",
+    "stem": "什么是白盒测试？列出教材介绍的两类白盒测试用例设计方法。",
+    "topic": "黑盒白盒",
+    "source": "教材P274–282；讲义P21–22；简答8",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "依据程序内部工作过程和逻辑结构。",
+        "points": 2
+      },
+      {
+        "text": "检查内部操作、逻辑路径及程序状态是否符合设计。",
+        "points": 2
+      },
+      {
+        "text": "逻辑覆盖法。",
+        "points": 2
+      },
+      {
+        "text": "基本路径测试法。",
+        "points": 2
+      }
+    ]
+  },
+  {
+    "id": "s-351",
+    "chapter": 8,
+    "type": "short",
+    "stem": "写出六种逻辑覆盖方法，分别说明要求。",
+    "topic": "逻辑覆盖",
+    "source": "教材P274–278；讲义P22；简答9",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "语句覆盖：每条可执行语句至少执行一次。",
+        "points": 1.5
+      },
+      {
+        "text": "判定覆盖：每个判定的真假分支至少各执行一次。",
+        "points": 1.5
+      },
+      {
+        "text": "条件覆盖：各条件所有可能取值至少出现一次。",
+        "points": 1.5
+      },
+      {
+        "text": "判定—条件覆盖：同时满足判定覆盖与条件覆盖。",
+        "points": 1.5
+      },
+      {
+        "text": "条件组合覆盖：所有可行的条件取值组合至少出现一次。",
+        "points": 1
+      },
+      {
+        "text": "路径覆盖：覆盖所有可能执行路径。",
+        "points": 1
+      }
+    ]
+  },
+  {
+    "id": "s-352",
+    "chapter": 8,
+    "type": "short",
+    "stem": "简述教材给出的四条等价类划分原则，写出各情况下的有效和无效等价类。",
+    "topic": "等价类",
+    "source": "教材P283；简答10；讲义P23为方法概述",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "按区间划分：一个有效区间，区间两侧两个无效等价类。",
+        "points": 2
+      },
+      {
+        "text": "按数值划分：各允许数值分别形成有效等价类，其他数值形成一个无效等价类。",
+        "points": 2
+      },
+      {
+        "text": "按数值集合划分：一个有效集合，一个无效集合。",
+        "points": 2
+      },
+      {
+        "text": "按限制条件或规则划分：一个有效等价类，以及若干违反限制或规则的无效等价类。",
+        "points": 2
+      }
+    ]
+  },
+  {
+    "id": "s-353",
+    "chapter": 8,
+    "type": "short",
+    "stem": "简述用因果图法设计测试用例的四个主要步骤。",
+    "topic": "因果图",
+    "source": "教材P285；讲义P23；简答11",
+    "explanation": "按评分要点给分；表达等价、术语准确即可。",
+    "difficulty": "适中",
+    "rubric": [
+      {
+        "text": "分析规格说明中的原因（输入）和结果（输出），分别给出标识。",
+        "points": 2
+      },
+      {
+        "text": "分析原因与结果、原因之间关系，画出因果图并标注限制条件。",
+        "points": 2
+      },
+      {
+        "text": "将因果图转换为判定表。",
+        "points": 2
+      },
+      {
+        "text": "依据判定表每列规则设计测试用例。",
+        "points": 2
+      }
+    ]
+  },
+  {
+    "id": "s-354",
+    "chapter": 2,
+    "type": "app",
+    "stem": "A. 用例图：火车票预订系统\n在火车票预订系统中，用户可以购买车票、退订车票、查询余票、查询列车时刻。查询列车时刻主要包括按车站查询和按车次查询两种方式。购买或退订车票都必须先登录系统；登录过程中忘记密码时，可使用找回密码功能。请画出系统用例图，包含系统边界、系统名称、参与者、用例及其关系。",
+    "topic": "A. 用例图",
+    "source": "实验指导书P2–4。；来自原实验任务",
+    "explanation": "参照原实验情景和参考图，根据评分点自评。每次模拟卷由四个固定实验任务中随机抽取两道，每道4分。",
+    "difficulty": "综合",
+    "rubric": [
+      {
+        "text": "系统边界、系统名称及用户参与者正确。",
+        "points": 1
+      },
+      {
+        "text": "购买、退订、查询余票、查询列车时刻四用例及用户关联。",
+        "points": 1
+      },
+      {
+        "text": "购买与退订分别通过include指向登录。",
+        "points": 1
+      },
+      {
+        "text": "找回密码extend指向登录。",
+        "points": 0.5
+      },
+      {
+        "text": "按车站查询和按车次查询泛化指向查询列车时刻。",
+        "points": 0.5
+      }
+    ],
+    "diagram": "guides/software-app-a.png"
+  },
+  {
+    "id": "s-355",
+    "chapter": 2,
+    "type": "app",
+    "stem": "B. 活动图：答辩会场工作流程\n学生提前拷贝PPT；评委就座后，并行开展上午答辩与秘书订餐、送饭；两项任务全部完成后进入午休就餐；午休就餐完成后，并行开展下午答辩、评委讨论；评委讨论完成后公布答辩结果。请画活动图，包含学生、评委、秘书三个泳道，使用同步横杠表达并行。",
+    "topic": "B. 活动图",
+    "source": "实验指导书P4–5。；来自原实验任务",
+    "explanation": "参照原实验情景和参考图，根据评分点自评。每次模拟卷由四个固定实验任务中随机抽取两道，每道4分。",
+    "difficulty": "综合",
+    "rubric": [
+      {
+        "text": "学生、评委、秘书三个泳道正确。",
+        "points": 1
+      },
+      {
+        "text": "开始、拷贝PPT、评委就座及结束。",
+        "points": 1
+      },
+      {
+        "text": "上午答辩、订餐与送饭并行，汇合后午休就餐。",
+        "points": 1
+      },
+      {
+        "text": "下午答辩、评委讨论并行，讨论后公布结果并合理结束。",
+        "points": 1
+      }
+    ],
+    "diagram": "guides/software-app-b.png"
+  },
+  {
+    "id": "s-356",
+    "chapter": 2,
+    "type": "app",
+    "stem": "C. 类图：学校人员管理系统\n人员Person包含属性id、name、age，方法showInfo()；学生Student继承Person，增加属性studentNo、major，方法study()；教师Teacher继承Person，增加属性teacherNo、salary，方法teach()。一名教师可以教授多门课程，一门课程可以由多名教师讲授；课程Course包含属性cid、cname、credit。请画类图，标明类名、属性、方法、泛化、关联、多重度。",
+    "topic": "C. 类图",
+    "source": "实验指导书P5–6。；来自原实验任务",
+    "explanation": "参照原实验情景和参考图，根据评分点自评。每次模拟卷由四个固定实验任务中随机抽取两道，每道4分。",
+    "difficulty": "综合",
+    "rubric": [
+      {
+        "text": "Person、Student、Teacher、Course四个类。",
+        "points": 0.5
+      },
+      {
+        "text": "各类属性正确。",
+        "points": 1
+      },
+      {
+        "text": "各类方法正确。",
+        "points": 0.5
+      },
+      {
+        "text": "Student和Teacher均使用泛化指向Person。",
+        "points": 1
+      },
+      {
+        "text": "Teacher和Course关联及两端1..*（按实验示例）；题干未指明类型或可见性时合理写法不扣分。",
+        "points": 1
+      }
+    ],
+    "diagram": "guides/software-app-c.png"
+  },
+  {
+    "id": "s-357",
+    "chapter": 2,
+    "type": "app",
+    "stem": "D. 顺序图：图书借阅\n（1）借阅者向图书管理员提交图书证和需要借阅的图书；（2）管理员将图书证编号和图书编号录入借书窗口界面；（3）窗口按图书编号向图书对象查询信息；（4）图书对象返回信息给窗口；（5）窗口将借阅者编号和图书信息传给借阅记录对象；（6）借阅记录对象添加本次借阅信息；（7）借阅记录对象向窗口返回借阅成功；（8）窗口向管理员显示借阅完成；（9）管理员把图书和图书证交还借阅者。请绘制相应顺序图。",
+    "topic": "D. 顺序图",
+    "source": "实验指导书P6–7。；来自原实验任务",
+    "explanation": "参照原实验情景和参考图，根据评分点自评。每次模拟卷由四个固定实验任务中随机抽取两道，每道4分。",
+    "difficulty": "综合",
+    "rubric": [
+      {
+        "text": "两参与者、三对象及生命线。",
+        "points": 1
+      },
+      {
+        "text": "消息1–5方向、含义和先后正确。",
+        "points": 1
+      },
+      {
+        "text": "消息6借阅记录自调用、消息7返回成功。",
+        "points": 1
+      },
+      {
+        "text": "消息8、9以及完整时序正确。",
+        "points": 1
+      }
+    ],
+    "diagram": "guides/software-app-d.png"
+  }
+]

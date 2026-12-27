@@ -1,0 +1,77 @@
+/* Knowledge library only. Preserve the existing app branding and navigation. */
+.chapter-content {container-type:inline-size;}
+.chapter-content .chapter-heading {margin-bottom:0}
+.note-legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:12px 14px;margin:16px 0 4px;background:#f6f8fc;border:1px solid #e1e8f0;border-radius:12px;font-size:13px;color:#536778;line-height:1.55}
+.note-legend small{flex-basis:100%;font-size:12px;color:#627487}
+.note-key{font-weight:750;color:#174a75}
+.note-fill{font-weight:800;color:#a52333;background:#fff0f0;border-radius:3px;padding:0 .1em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.note-legend-warning{color:#905516;font-weight:700}
+.chapter-section{padding:23px 0;border-bottom:1px solid #dce5ef}
+.chapter-section h3{font-size:19px;margin:0 0 13px;padding-left:11px;border-left:3px solid #25857d;line-height:1.45}
+.note-body{display:grid;gap:12px;color:#354b5e;min-width:0;overflow-wrap:anywhere;font-size:16px;line-height:1.75}
+.chapter-section .note-body p{margin:0;line-height:1.78;white-space:normal;font-size:16px;overflow-wrap:anywhere}
+.note-table-wrap{min-width:0;border:1px solid #dce6ef;border-radius:11px;overflow:hidden}
+.note-table{width:100%;table-layout:fixed;border-collapse:collapse;color:#354b5e;font-size:15px;line-height:1.65}
+.note-table th,.note-table td{padding:11px 13px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.note-table th{background:#eaf1f8;color:#254563;font-weight:750}
+.note-table td{border-top:1px solid #e1e9f0}
+.note-table td+td,.note-table th+th{border-left:1px solid #e1e9f0}
+.note-table tbody tr:nth-child(even){background:#f8fafc}
+.note-table td:first-child{font-weight:650}
+.note-paired{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.note-side{min-width:0;border:1px solid #dce6ef;border-radius:11px;padding:14px 15px;background:#f8fbfc}
+.note-side.second{background:#fbf9f7;border-color:#eadfd7}
+.note-side h4{font-size:16px;color:#17655e;margin-bottom:8px}
+.note-side.second h4{color:#885020}
+.note-side ul,.note-enumerated{padding:0;margin:0;list-style:none;display:grid;gap:10px}
+.note-side li+li{border-top:1px solid #dce6ef;padding-top:9px}
+.note-side li{font-size:15px}
+.note-enumerated li{display:grid;grid-template-columns:1.25em minmax(0,1fr);gap:6px}
+.note-number{color:#24726e;font-weight:750}
+.chapter-section .note-callout,.chapter-section .note-flow{padding:10px 13px;border-radius:8px}
+.chapter-section .note-callout.warning{background:#fff7ec;border-left:3px solid #c88232;color:#6a451a}
+.chapter-section .note-callout.memory{background:#eaf5f2;border-left:3px solid #25857d;color:#245b55}
+.chapter-section .note-callout.secondary{background:#f5f7fa;color:#566b7c;font-size:14px}
+.chapter-section .note-flow{background:#f0f5fa;color:#284b69;border-left:3px solid #8aafc9}
+.chapter-section .source{font-size:12px;line-height:1.55;margin-top:14px}
+@container (max-width:560px){
+ .note-table-wrap{border:0;overflow:visible;border-radius:0}
+ .note-table,.note-table tbody,.note-table tr,.note-table td{display:block;width:100%}
+ .note-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+ .note-table tbody{display:grid;gap:9px}
+ .note-table tbody tr{border:1px solid #dce6ef;background:white;border-radius:10px;overflow:hidden}
+ .note-table tbody tr:nth-child(even){background:white}
+ .note-table td,.note-table td+td{display:grid;grid-template-columns:minmax(74px,27%) minmax(0,1fr);gap:9px;border:0;border-top:1px solid #edf1f6;padding:9px 11px;font-size:15px;font-weight:400}
+ .note-table td::before{content:attr(data-label);font-size:13px;line-height:1.5;font-weight:650;color:#5c7085;overflow-wrap:anywhere}
+ .note-table td:first-child{border-top:0;background:#edf3f8;font-weight:750;color:#244967}
+ /* text and inline emphasizes must form one cell, not separate grid items */
+ .note-paired{grid-template-columns:1fr}
+ .note-side{padding:12px}
+ .chapter-section h3{font-size:18px}
+ .note-legend{gap:6px 12px;padding:10px 12px}
+}
+
+/* Desktop reading workspace. No changes to the <=850px mobile layout. */
+.chapter-list-label{display:none}
+@media screen and (min-width:851px){
+  body[data-view="notes"] .app-shell{max-width:1540px;padding:26px clamp(22px,2.1vw,32px) 52px;grid-template-columns:204px minmax(0,1fr);gap:20px}
+  body[data-view="notes"] .sidebar{top:92px;max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);overflow:auto;scrollbar-width:thin;padding:13px 10px;gap:18px}
+  body[data-view="notes"] .sidebar-tip{padding:11px 6px 0;font-size:12px}
+  body[data-view="notes"] .page-head{margin-bottom:20px}
+  body[data-view="notes"] .chapter-content{padding:26px clamp(20px,2.1vw,32px)}
+  body[data-view="notes"] .chapter-list{position:sticky;top:92px;align-self:start;max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);overflow:auto;scrollbar-width:thin;padding:11px;z-index:2;background:#fff}
+  .chapter-list-label{display:block;font-weight:750;font-size:14px;line-height:1.5;color:#425d75;padding:4px 9px 9px;border-bottom:1px solid #e5edf4;margin-bottom:3px}
+  body[data-view="notes"] .chapter-list button{font-size:14px;min-height:43px;padding:8px 7px;gap:8px}
+  body[data-view="notes"] .chapter-list button.active{border-left:0;box-shadow:inset 3px 0 #13887f}
+}
+@media screen and (min-width:1150px){
+  body[data-view="notes"] .knowledge-grid{grid-template-columns:196px minmax(0,1fr);gap:18px}
+  body[data-view="notes"] .chapter-list{grid-template-columns:minmax(0,1fr)}
+}
+@media screen and (min-width:851px) and (max-width:1149px){
+  body[data-view="notes"] .app-shell{grid-template-columns:190px minmax(0,1fr);gap:18px}
+  body[data-view="notes"] .knowledge-grid{grid-template-columns:minmax(0,1fr);gap:12px}
+  body[data-view="notes"] .chapter-list{display:flex;align-items:center;gap:6px;max-height:none;overflow-x:auto;overflow-y:hidden;padding:8px;top:82px;scrollbar-width:thin;box-shadow:0 5px 14px #1b32590d}
+  .chapter-list-label{flex:none;border-bottom:0;border-right:1px solid #e5edf4;padding:4px 11px 4px 6px;margin:0;white-space:nowrap}
+  body[data-view="notes"] .chapter-list button{flex:none;white-space:nowrap;padding:7px 10px;min-height:40px}
+}
