@@ -242,3 +242,7 @@ button,a{touch-action:manipulation}
 .study-chip{bottom:-37px;right:-8px}
 @media(max-width:850px){.study-chip{display:none}}
 @media(min-width:561px) and (max-width:700px){.hero-content{width:100%}.hero-visual{display:none}}
+
+.mcu-card .course-mark{background:#dcf5ef;color:#087267}
+@media(min-width:851px){.cards-grid .mcu-card{grid-column:1/-1}.mcu-card .card-actions{max-width:480px}}
+.study-sheet{height:auto}

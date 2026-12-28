@@ -1,0 +1,364 @@
+{
+  "chapters": [
+    {
+      "id": 1,
+      "title": "单片机基础与程序设计",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "scope": "录音 00:00–15:00 · 硬件、程序、串口与模数转换",
+      "sections": [
+        {
+          "title": "一块芯片为何能称为计算机",
+          "source": "录音 00:00 · 原课件第 12、20、161 页",
+          "text": "Uno R3 的主控是 ATmega328P，属于 8 位 AVR。课件第 20 页写作 ATmega328，后面的板卡结构页给出了带 P 的型号。位数描述处理器的数据处理宽度，与 ADC 位数分开记。\n单片机把 CPU、存储器、I/O 接口和系统总线集成在一块芯片上，还常有定时器、计数器和中断系统。CPU 负责执行指令，存储器留存程序和数据，接口与外部交换信号，总线连接各部件。\n",
+          "keyTerms": [
+            "8 位",
+            "analogRead",
+            "analogWrite",
+            "digitalWrite",
+            "digitalRead",
+            "millis()",
+            "loop()",
+            "占空比",
+            "1023",
+            "1024"
+          ],
+          "fillTerms": []
+        },
+        {
+          "title": "最小系统的五部分",
+          "source": "录音 01:45、09:00 · 原课件第 12、176 页",
+          "text": "按本课件作答，写全单片机芯片、时钟电路、复位电路、电源电路、程序加载口。芯片执行程序，时钟提供节拍，电源供电，加载口用于写入程序。\n按下 RESET 后，控制器重新开始执行已烧录的程序，setup() 会再运行一次。复位不会把已烧录的程序或 EEPROM 中的历史记录一并擦掉。\n",
+          "keyTerms": [
+            "复位",
+            "analogRead",
+            "analogWrite",
+            "digitalWrite",
+            "digitalRead",
+            "millis()",
+            "loop()",
+            "占空比",
+            "1023",
+            "1024"
+          ],
+          "fillTerms": []
+        },
+        {
+          "title": "断电后怎样保留一个数",
+          "source": "录音 03:15、14:30 · 原课件第 139–142 页",
+          "text": "EEPROM 是可多次擦写的非易失性存储器，适合存少量配置或开机次数。使用前加入 #include <EEPROM.h>。\nEEPROM.write(0, 88); 把一个字节 88 写到地址 0，无返回值。重新上电后用 byte n = EEPROM.read(0); 取回该字节。\n易错点：地址决定去哪里找，数据决定存什么。写入次数有限，别在 loop() 中无条件反复写同一个值。\n",
+          "keyTerms": [
+            "EEPROM",
+            "analogRead",
+            "analogWrite",
+            "digitalWrite",
+            "digitalRead",
+            "millis()",
+            "loop()",
+            "占空比",
+            "1023",
+            "1024"
+          ],
+          "fillTerms": [
+            "EEPROM"
+          ]
+        },
+        {
+          "title": "启动一次，循环多次",
+          "source": "录音 04:15 · 原课件第 53–54、193 页",
+          "text": "上电或复位 → setup() 执行一次 → loop() 反复执行\n在 setup() 中配置 pinMode(13, OUTPUT); 和 Serial.begin(9600);。把按键读取、判断和 LED 控制放入 loop()，每轮才会更新。\n读程序：若初始化时打印 A，每轮打印 B，前三轮结束时得到 ABBB。按复位键后会再次从 A 开始。Arduino 的函数名与常量区分大小写。\n",
+          "keyTerms": [
+            "setup()",
+            "analogRead",
+            "analogWrite",
+            "digitalWrite",
+            "digitalRead",
+            "millis()",
+            "loop()",
+            "占空比",
+            "1023",
+            "1024"
+          ],
+          "fillTerms": []
+        },
+        {
+          "title": "串口的速度和收发方向",
+          "source": "录音 06:30–09:45 · 原课件第 72–76、168、233–240 页",
+          "text": "Serial.begin(9600) 设置串口速率。按本课常用二进制串口，速率为 9600 bit/s，传 1 位约需 1/9600 秒，即 104.17 微秒。监视器速率应与程序一致，也可设置为 57600 或 115200。\n先用 Serial.available() > 0 判断有无待读字节，再用 Serial.read() 读取一个字节。Serial.print(12) 不换行，接着 Serial.println(3) 会得到 123，光标移至下一行。\n易错点：9600 是每秒传输的位数。若每帧有起始位 1 位、数据 8 位、停止位 1 位，传一帧约需 1.04 毫秒。\n",
+          "keyTerms": [
+            "9600",
+            "analogRead",
+            "analogWrite",
+            "digitalWrite",
+            "digitalRead",
+            "millis()",
+            "loop()",
+            "占空比",
+            "1023",
+            "1024"
+          ],
+          "fillTerms": []
+        },
+        {
+          "title": "暂停与计时怎么选",
+          "source": "录音 09:45 · 原课件第 193、295、337–340 页",
+          "text": "delay(1000) 让当前程序流程等待 1 秒。millis() 返回自启动以来经过的毫秒数，类型为 unsigned long，读取它不会主动等待。\n若需要边等边读按键，可保存上次动作时间 last。每轮读取 now = millis()，当 now - last >= 1000 时执行动作并更新 last = now。两个时间量都用 unsigned long。\n",
+          "keyTerms": [
+            "millis()",
+            "analogRead",
+            "analogWrite",
+            "digitalWrite",
+            "digitalRead",
+            "millis()",
+            "loop()",
+            "占空比",
+            "1023",
+            "1024"
+          ],
+          "fillTerms": [
+            "1000"
+          ]
+        },
+        {
+          "title": "10 位能表示多少个数",
+          "source": "录音 12:30 · 原课件第 172、209–211、279 页",
+          "text": "analogRead(A1) 把模拟电压转换成整数。10 位有 2 的 10 次方种组合，共 1024 级。从 0 开始编号，所以最大读数为 1023。\n求每级电压时，用参考电压除以量化级数。5 V ÷ 1024 ≈ 0.004883 V，即 4.88 mV。若参考电压改为 3.3 V，每级约 3.22 mV，级数不变。\n",
+          "keyTerms": [
+            "1024",
+            "analogRead",
+            "analogWrite",
+            "digitalWrite",
+            "digitalRead",
+            "millis()",
+            "loop()",
+            "占空比",
+            "1023",
+            "1024"
+          ],
+          "fillTerms": [
+            "1024"
+          ]
+        },
+        {
+          "title": "读数 275 对应多少伏",
+          "source": "录音 13:45、21:45 · 原课件第 209–211 页",
+          "text": "按课件第 211 页的端点换算法，估算电压 = 读数 × 参考电压 ÷ 1023。代入可得 275 × 5 ÷ 1023 ≈ 1.344 V。验算时看两端，读数 0 对应 0 V，1023 对应 5 V。\n反过来，若输入为 2 V，按同一比例估算，2 ÷ 5 × 1023 ≈ 409。若题目给出传感器在 0～100 ℃ 线性输出 0～5 V，则 1.6 V 对应 32 ℃。\n易错点：求量化步长用 1024，按课件由读数估电压用 1023。先看题目要求的是哪一个量。\n",
+          "keyTerms": [
+            "1023",
+            "analogRead",
+            "analogWrite",
+            "digitalWrite",
+            "digitalRead",
+            "millis()",
+            "loop()",
+            "占空比",
+            "1023",
+            "1024"
+          ],
+          "fillTerms": []
+        },
+        {
+          "title": "让输入范围匹配输出范围",
+          "source": "录音 11:30、17:30 · 原课件第 284–285、299 页",
+          "text": "map(值, 原下限, 原上限, 新下限, 新上限) 返回映射后的整数。要把 ADC 读数转成 PWM 参数，写 map(raw, 0, 1023, 0, 255)。\n例：raw 为 512 时，512 × 255 ÷ 1023 ≈ 127.62，整数运算舍去小数后为 127。要让旋钮方向相反，可把最后两个参数换成 255, 0。\n",
+          "keyTerms": [
+            "map",
+            "analogRead",
+            "analogWrite",
+            "digitalWrite",
+            "digitalRead",
+            "millis()",
+            "loop()",
+            "占空比",
+            "1023",
+            "1024"
+          ],
+          "fillTerms": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "引脚控制与外设应用",
+      "pages": [
+        4,
+        5,
+        6
+      ],
+      "scope": "录音 15:00–29:14 · 数字引脚、PWM、按键与电位器",
+      "sections": [
+        {
+          "title": "看懂 Uno R3 的板上标记",
+          "source": "录音 18:30 · 原课件第 167–168、191–193、280 页",
+          "text": "D0 是 RX，负责串口接收。D1 是 TX，负责串口发送。使用 USB 串口时，在这两个脚外接其他信号可能干扰通信。\n板载 L 灯对应 D13，程序可用 LED_BUILTIN 表示。A0 至 A5 用于模拟采样。带波浪线的 D3、D5、D6、D9、D10、D11 支持 PWM。\n易错点：A0 至 A5 的模拟功能是输入。Uno R3 上的 PWM 由指定数字脚输出。\n",
+          "keyTerms": [
+            "D13",
+            "analogRead",
+            "analogWrite",
+            "digitalWrite",
+            "digitalRead",
+            "millis()",
+            "loop()",
+            "占空比",
+            "1023",
+            "1024"
+          ],
+          "fillTerms": [
+            "13"
+          ]
+        },
+        {
+          "title": "配置、读取和写入",
+          "source": "录音 15:00 · 原课件第 188、193、246、250 页",
+          "text": "pinMode(pin, mode) 配置引脚，常用模式有 INPUT、OUTPUT、INPUT_PULLUP。digitalRead(pin) 返回 HIGH 或 LOW。digitalWrite(pin, value) 写入 HIGH 或 LOW。配置和写入均无返回值。\n例：先设 pinMode(13, OUTPUT); 再写 digitalWrite(13, HIGH); 可点亮板载灯。把 HIGH 改为 LOW 则熄灭。\n",
+          "keyTerms": [
+            "OUTPUT",
+            "analogRead",
+            "analogWrite",
+            "digitalWrite",
+            "digitalRead",
+            "millis()",
+            "loop()",
+            "占空比",
+            "1023",
+            "1024"
+          ],
+          "fillTerms": []
+        },
+        {
+          "title": "上拉、下拉与消抖",
+          "source": "录音 17:00、22:45、23:45 · 原课件第 253–261 页",
+          "text": "上拉使松开时默认读 HIGH，按键接地后按下读 LOW。下拉使松开时默认读 LOW，按键接电源后按下读 HIGH。电阻让断开时的输入有确定状态。\n用 pinMode(2, INPUT_PULLUP); 时把按钮接在 D2 和 GND 之间。检测到 LOW 后延时 10～15 毫秒再读，仍为 LOW 才确认按下。机械触点在按下和松开时都可能反复通断。\n易错点：消抖后长按仍可能被循环多次读到。若一次按下只加一，确认按下后还要等稳定松开才能再次计数。\n",
+          "keyTerms": [
+            "INPUT_PULLUP",
+            "analogRead",
+            "analogWrite",
+            "digitalWrite",
+            "digitalRead",
+            "millis()",
+            "loop()",
+            "占空比",
+            "1023",
+            "1024"
+          ],
+          "fillTerms": []
+        },
+        {
+          "title": "占空比看时间，平均电压看比例",
+          "source": "录音 22:15、23:00 · 原课件第 214–221 页",
+          "text": "PWM 全称 Pulse Width Modulation，中文为脉冲宽度调制。调整每个周期中高电平持续的时间，就能改变平均电压。占空比 D = 高电平时间 ÷ 周期。\n例：高电平持续 2 ms，低电平持续 6 ms。周期为 8 ms，占空比为 2 ÷ 8 = 25%。若高低电平分别为 5 V 和 0 V，平均电压为 5 × 25% = 1.25 V。\n易错点：当占空比为 50% 时，平均电压为 2.5 V。引脚实际仍在 0 V 和 5 V 之间切换。\n",
+          "keyTerms": [
+            "脉冲宽度调制",
+            "analogRead",
+            "analogWrite",
+            "digitalWrite",
+            "digitalRead",
+            "millis()",
+            "loop()",
+            "占空比",
+            "1023",
+            "1024"
+          ],
+          "fillTerms": []
+        },
+        {
+          "title": "从程序参数算占空比",
+          "source": "录音 18:00、21:15 · 原课件第 223–226、280 页",
+          "text": "analogWrite(pin, value) 在支持 PWM 的引脚设置输出，无返回值。课堂近似换算用 D = value ÷ 255。参数 0 对应 0%，255 对应 100%。\nanalogWrite(9, 153); 对应 153 ÷ 255 = 60%，平均电压约为 3 V。反过来要求 80%，则写入 255 × 0.8 = 204。逐渐增大再减小参数，就能做出呼吸灯。\n",
+          "keyTerms": [
+            "255",
+            "analogRead",
+            "analogWrite",
+            "digitalWrite",
+            "digitalRead",
+            "millis()",
+            "loop()",
+            "占空比",
+            "1023",
+            "1024"
+          ],
+          "fillTerms": [
+            "255"
+          ]
+        },
+        {
+          "title": "旋钮调光的三行核心代码",
+          "source": "录音 28:15 · 原课件第 274–280、284–289 页",
+          "text": "电位器两端接 5 V 和 GND，中间滑动端接 A0。旋转时两段电阻的比例改变，分压随之变化。设 D9 已配置为输出并连接限流电阻与 LED。\nint raw = analogRead(A0);  读取 0～1023 的采样值。\nint duty = map(raw, 0, 1023, 0, 255);  换算成输出参数。\nanalogWrite(9, duty);  更新 PWM。把三行放进 loop()，旋钮改变后灯才会跟着变。\n",
+          "keyTerms": [
+            "A0",
+            "analogRead",
+            "analogWrite",
+            "digitalWrite",
+            "digitalRead",
+            "millis()",
+            "loop()",
+            "占空比",
+            "1023",
+            "1024"
+          ],
+          "fillTerms": []
+        },
+        {
+          "title": "按下的是哪一个键",
+          "source": "录音 25:45 · 原课件第 266–269 页",
+          "text": "按课件的低电平扫描法，行线设为上拉输入，列线初始为高。每次只将当前一列拉低，读取所有行线，再恢复该列并切换到下一列。\n例：扫描第 3 列时，第 2 行由高变低，说明第 2 行第 3 列的开关闭合。延时后再次检查，状态稳定再确认。若按行从 1 开始给 4 列键盘编号，则键号为 (2 - 1) × 4 + 3 = 7。\n",
+          "keyTerms": [
+            "逐列扫描",
+            "analogRead",
+            "analogWrite",
+            "digitalWrite",
+            "digitalRead",
+            "millis()",
+            "loop()",
+            "占空比",
+            "1023",
+            "1024"
+          ],
+          "fillTerms": []
+        },
+        {
+          "title": "为什么矩阵能节省引脚",
+          "source": "录音 26:15 · 原课件第 267–269 页",
+          "text": "行列交点决定按键容量，行数乘列数得到键数。每一行和每一列各占一根信号线，行数加列数得到 I/O 数量。4 × 4 能接 16 键，只占 8 个 I/O。\n例：36 键用 4 × 9 要 13 根线，用 6 × 6 只需 12 根。若只有 11 根线，最均衡的 5 × 6 也只能放 30 键，因此最少需要 12 根。35 键可用 5 × 7。\n易错点：比较时要分清按钮端子与控制器 I/O。独立按钮共用地线时，每个按钮可只占一个信号引脚。\n",
+          "keyTerms": [
+            "行数加列数",
+            "analogRead",
+            "analogWrite",
+            "digitalWrite",
+            "digitalRead",
+            "millis()",
+            "loop()",
+            "占空比",
+            "1023",
+            "1024"
+          ],
+          "fillTerms": [
+            "8"
+          ]
+        },
+        {
+          "title": "合上讲义，试着口答",
+          "source": "录音 全段回顾 · 原课件第 12、54、168、209、261、269、280 页",
+          "text": "启动后谁只执行一次？setup()。谁反复执行？loop()。谁能断电保存？EEPROM。串口收发是哪两个脚？D0 收、D1 发。\n上拉按键松开读 HIGH，按下读 LOW。消抖要延时复读，防止长按连计还要判断松开。矩阵键盘逐列拉低、读行定位。\nADC 有 1024 级，最高码 1023。PWM 参数上限 255。求占空比先找完整周期，求平均电压再乘高电平电压。\n",
+          "keyTerms": [
+            "HIGH",
+            "analogRead",
+            "analogWrite",
+            "digitalWrite",
+            "digitalRead",
+            "millis()",
+            "loop()",
+            "占空比",
+            "1023",
+            "1024"
+          ],
+          "fillTerms": []
+        }
+      ]
+    }
+  ]
+}

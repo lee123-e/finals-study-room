@@ -1,0 +1,536 @@
+[
+  {
+    "id": "mcu-001",
+    "type": "choice",
+    "chapter": 1,
+    "topic": "一块芯片为何能称为计算机",
+    "stem": "Uno R3 主控的数据处理宽度是多少位？",
+    "source": "录音 00:00 · 原课件第 12、20、161 页",
+    "difficulty": "基础",
+    "explanation": "主控采用 8 位 AVR，10 位是 ADC 分辨率。",
+    "options": [
+      "32",
+      "16",
+      "8",
+      "10"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mcu-002",
+    "type": "choice",
+    "chapter": 1,
+    "topic": "最小系统的五部分",
+    "stem": "哪一部分为程序运行提供节拍？",
+    "source": "录音 01:45、09:00 · 原课件第 12、176 页",
+    "difficulty": "基础",
+    "explanation": "时钟产生有规律的脉冲。",
+    "options": [
+      "时钟电路",
+      "程序加载口",
+      "复位电路",
+      "存储器"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mcu-003",
+    "type": "fill",
+    "chapter": 1,
+    "topic": "断电后怎样保留一个数",
+    "stem": "要断电保留少量参数，可用 ____ 存储器（填写课上介绍的可擦写库名）。",
+    "source": "录音 03:15、14:30 · 原课件第 139–142 页",
+    "difficulty": "基础",
+    "explanation": "EEPROM 能在掉电后保存配置。",
+    "answer": [
+      "EEPROM"
+    ]
+  },
+  {
+    "id": "mcu-004",
+    "type": "judge",
+    "chapter": 1,
+    "topic": "最小系统的五部分",
+    "stem": "按下 RESET 会清除已烧录的程序。",
+    "source": "录音 01:45、09:00 · 原课件第 12、176 页",
+    "difficulty": "基础",
+    "explanation": "复位后会重新执行原程序。",
+    "answer": false
+  },
+  {
+    "id": "mcu-005",
+    "type": "judge",
+    "chapter": 1,
+    "topic": "断电后怎样保留一个数",
+    "stem": "EEPROM.write(0, 88) 中的 88 是存储地址。",
+    "source": "录音 03:15、14:30 · 原课件第 139–142 页",
+    "difficulty": "基础",
+    "explanation": "0 是地址，88 是写入的数据。",
+    "answer": false
+  },
+  {
+    "id": "mcu-006",
+    "type": "short",
+    "chapter": 1,
+    "topic": "最小系统的五部分",
+    "stem": "按课件列出最小系统的五个组成部分。",
+    "source": "录音 01:45、09:00 · 原课件第 12、176 页",
+    "difficulty": "基础",
+    "explanation": "单片机芯片、时钟电路、复位电路。电源电路、程序加载口",
+    "rubric": [
+      {
+        "text": "单片机芯片、时钟电路、复位电路",
+        "points": 4
+      },
+      {
+        "text": "电源电路、程序加载口",
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "mcu-007",
+    "type": "choice",
+    "chapter": 1,
+    "topic": "启动一次，循环多次",
+    "stem": "将串口初始化放在哪里最合适？",
+    "source": "录音 04:15 · 原课件第 53–54、193 页",
+    "difficulty": "基础",
+    "explanation": "初始化通常只需执行一次。",
+    "options": [
+      "delay() 的参数中",
+      "setup()",
+      "Serial.read() 内",
+      "loop() 的每轮末尾"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mcu-008",
+    "type": "choice",
+    "chapter": 1,
+    "topic": "串口的速度和收发方向",
+    "stem": "读取一个待收字节用哪个函数？",
+    "source": "录音 06:30–09:45 · 原课件第 72–76、168、233–240 页",
+    "difficulty": "基础",
+    "explanation": "available 查询可读字节数，read 取走一个字节。",
+    "options": [
+      "Serial.begin(9600)",
+      "Serial.available()",
+      "Serial.read()",
+      "Serial.print()"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mcu-009",
+    "type": "fill",
+    "chapter": 1,
+    "topic": "暂停与计时怎么选",
+    "stem": "delay(1000) 暂停 ____ 毫秒（填整数）。",
+    "source": "录音 09:45 · 原课件第 193、295、337–340 页",
+    "difficulty": "基础",
+    "explanation": "delay 的参数单位为毫秒。",
+    "answer": [
+      "1000"
+    ]
+  },
+  {
+    "id": "mcu-010",
+    "type": "judge",
+    "chapter": 1,
+    "topic": "串口的速度和收发方向",
+    "stem": "连续调用 print(1) 和 println(2) 会先显示 12 再换行。",
+    "source": "录音 06:30–09:45 · 原课件第 72–76、168、233–240 页",
+    "difficulty": "基础",
+    "explanation": "只有后一次调用会追加换行。",
+    "answer": true
+  },
+  {
+    "id": "mcu-011",
+    "type": "judge",
+    "chapter": 1,
+    "topic": "暂停与计时怎么选",
+    "stem": "每次调用 millis() 都会让程序等待一秒。",
+    "source": "录音 09:45 · 原课件第 193、295、337–340 页",
+    "difficulty": "基础",
+    "explanation": "它查询启动后的毫秒数。",
+    "answer": false
+  },
+  {
+    "id": "mcu-012",
+    "type": "short",
+    "chapter": 1,
+    "topic": "串口的速度和收发方向",
+    "stem": "9600 bit/s 下，传 1 位以及 10 位各需多久？",
+    "source": "录音 06:30–09:45 · 原课件第 72–76、168、233–240 页",
+    "difficulty": "基础",
+    "explanation": "1 位需 1/9600 秒，约 104.17 微秒。10 位约 1041.7 微秒，即 1.04 毫秒",
+    "rubric": [
+      {
+        "text": "1 位需 1/9600 秒，约 104.17 微秒",
+        "points": 4
+      },
+      {
+        "text": "10 位约 1041.7 微秒，即 1.04 毫秒",
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "mcu-013",
+    "type": "choice",
+    "chapter": 2,
+    "topic": "看懂 Uno R3 的板上标记",
+    "stem": "哪一对是 Uno 串口接收和发送引脚，按 RX、TX 排列？",
+    "source": "录音 18:30 · 原课件第 167–168、191–193、280 页",
+    "difficulty": "基础",
+    "explanation": "D0 接收，D1 发送。",
+    "options": [
+      "D9、D10",
+      "D2、D3",
+      "D0、D1",
+      "D1、D0"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mcu-014",
+    "type": "choice",
+    "chapter": 2,
+    "topic": "配置、读取和写入",
+    "stem": "读取按钮当前电平用哪个函数？",
+    "source": "录音 15:00 · 原课件第 188、193、246、250 页",
+    "difficulty": "基础",
+    "explanation": "读取数字电平得到 HIGH 或 LOW。",
+    "options": [
+      "pinMode",
+      "digitalRead",
+      "digitalWrite",
+      "analogWrite"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mcu-015",
+    "type": "fill",
+    "chapter": 2,
+    "topic": "看懂 Uno R3 的板上标记",
+    "stem": "Uno 板载 L 灯对应数字引脚 D____（填数字）。",
+    "source": "录音 18:30 · 原课件第 167–168、191–193、280 页",
+    "difficulty": "基础",
+    "explanation": "LED_BUILTIN 在 Uno 上对应 D13。",
+    "answer": [
+      "13"
+    ]
+  },
+  {
+    "id": "mcu-016",
+    "type": "judge",
+    "chapter": 2,
+    "topic": "上拉、下拉与消抖",
+    "stem": "使用内部上拉且按钮接地，按下读 LOW。",
+    "source": "录音 17:00、22:45、23:45 · 原课件第 253–261 页",
+    "difficulty": "基础",
+    "explanation": "松开被上拉，闭合后接地。",
+    "answer": true
+  },
+  {
+    "id": "mcu-017",
+    "type": "judge",
+    "chapter": 2,
+    "topic": "上拉、下拉与消抖",
+    "stem": "延时消抖后，长按一定只计数一次。",
+    "source": "录音 17:00、22:45、23:45 · 原课件第 253–261 页",
+    "difficulty": "基础",
+    "explanation": "若每轮检测到 LOW 都计数，长按仍会重复。",
+    "answer": false
+  },
+  {
+    "id": "mcu-018",
+    "type": "short",
+    "chapter": 2,
+    "topic": "上拉、下拉与消抖",
+    "stem": "上拉按钮接地，如何消抖并防止长按重复计数？",
+    "source": "录音 17:00、22:45、23:45 · 原课件第 253–261 页",
+    "difficulty": "基础",
+    "explanation": "首次读 LOW，延时 10～15 毫秒后复读，仍低才确认。计数一次后等待稳定松开，再允许下次触发",
+    "rubric": [
+      {
+        "text": "首次读 LOW，延时 10～15 毫秒后复读，仍低才确认",
+        "points": 4
+      },
+      {
+        "text": "计数一次后等待稳定松开，再允许下次触发",
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "mcu-019",
+    "type": "choice",
+    "chapter": 1,
+    "topic": "10 位能表示多少个数",
+    "stem": "10 位 ADC 的最大返回值是多少？",
+    "source": "录音 12:30 · 原课件第 172、209–211、279 页",
+    "difficulty": "基础",
+    "explanation": "从零开始编码，共 1024 个等级。",
+    "options": [
+      "1024",
+      "1023",
+      "512",
+      "255"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mcu-020",
+    "type": "choice",
+    "chapter": 1,
+    "topic": "让输入范围匹配输出范围",
+    "stem": "map(512,0,1023,0,255) 返回多少？",
+    "source": "录音 11:30、17:30 · 原课件第 284–285、299 页",
+    "difficulty": "基础",
+    "explanation": "512 乘 255 除以 1023，整数运算截去小数。",
+    "options": [
+      "512",
+      "127",
+      "255",
+      "128"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mcu-021",
+    "type": "fill",
+    "chapter": 1,
+    "topic": "10 位能表示多少个数",
+    "stem": "10 位 ADC 有 ____ 个量化等级。",
+    "source": "录音 12:30 · 原课件第 172、209–211、279 页",
+    "difficulty": "基础",
+    "explanation": "2 的 10 次方等于 1024。",
+    "answer": [
+      "1024"
+    ]
+  },
+  {
+    "id": "mcu-022",
+    "type": "judge",
+    "chapter": 1,
+    "topic": "读数 275 对应多少伏",
+    "stem": "按课件端点换算法，读数 1023 对应参考电压。",
+    "source": "录音 13:45、21:45 · 原课件第 209–211 页",
+    "difficulty": "基础",
+    "explanation": "读数与最大码之比为 1。",
+    "answer": true
+  },
+  {
+    "id": "mcu-023",
+    "type": "judge",
+    "chapter": 1,
+    "topic": "让输入范围匹配输出范围",
+    "stem": "可以把最大值为 1023 的采样范围直接视为 0～255。",
+    "source": "录音 11:30、17:30 · 原课件第 284–285、299 页",
+    "difficulty": "基础",
+    "explanation": "应先用 map 等方式换算。",
+    "answer": false
+  },
+  {
+    "id": "mcu-024",
+    "type": "short",
+    "chapter": 1,
+    "topic": "读数 275 对应多少伏",
+    "stem": "参考电压 5 V，求 10 位 ADC 的量化步长和读数 275 对应的电压。",
+    "source": "录音 13:45、21:45 · 原课件第 209–211 页",
+    "difficulty": "基础",
+    "explanation": "5 V 除以 1024，约 4.88 mV。按课件端点换算，275 乘 5 除以 1023，约 1.344 V",
+    "rubric": [
+      {
+        "text": "5 V 除以 1024，约 4.88 mV",
+        "points": 4
+      },
+      {
+        "text": "按课件端点换算，275 乘 5 除以 1023，约 1.344 V",
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "mcu-025",
+    "type": "choice",
+    "chapter": 2,
+    "topic": "从程序参数算占空比",
+    "stem": "哪一个 Uno 引脚支持 PWM？",
+    "source": "录音 18:00、21:15 · 原课件第 223–226、280 页",
+    "difficulty": "基础",
+    "explanation": "支持的脚为 3、5、6、9、10、11。",
+    "options": [
+      "D9",
+      "D4",
+      "D8",
+      "D7"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mcu-026",
+    "type": "choice",
+    "chapter": 2,
+    "topic": "占空比看时间，平均电压看比例",
+    "stem": "高电平 3 ms，低电平 9 ms，占空比是多少？",
+    "source": "录音 22:15、23:00 · 原课件第 214–221 页",
+    "difficulty": "基础",
+    "explanation": "周期为 12 ms，高电平占四分之一。",
+    "options": [
+      "50%",
+      "33%",
+      "75%",
+      "25%"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mcu-027",
+    "type": "fill",
+    "chapter": 2,
+    "topic": "从程序参数算占空比",
+    "stem": "analogWrite 的参数 value 最大为 ____（填整数）。",
+    "source": "录音 18:00、21:15 · 原课件第 223–226、280 页",
+    "difficulty": "基础",
+    "explanation": "8 位参数范围为 0～255。",
+    "answer": [
+      "255"
+    ]
+  },
+  {
+    "id": "mcu-028",
+    "type": "judge",
+    "chapter": 2,
+    "topic": "占空比看时间，平均电压看比例",
+    "stem": "理想 0～5 V PWM 在 50% 占空比时一直输出恒定 2.5 V。",
+    "source": "录音 22:15、23:00 · 原课件第 214–221 页",
+    "difficulty": "基础",
+    "explanation": "2.5 V 是时间平均值。",
+    "answer": false
+  },
+  {
+    "id": "mcu-029",
+    "type": "judge",
+    "chapter": 2,
+    "topic": "旋钮调光的三行核心代码",
+    "stem": "旋钮调光可将电位器滑动端接到 A0 采样。",
+    "source": "录音 28:15 · 原课件第 274–280、284–289 页",
+    "difficulty": "基础",
+    "explanation": "滑动端分压变化可由 analogRead 读取。",
+    "answer": true
+  },
+  {
+    "id": "mcu-030",
+    "type": "short",
+    "chapter": 2,
+    "topic": "从程序参数算占空比",
+    "stem": "求 analogWrite(9,153) 的占空比与平均电压，设高低电平为 5 V 和 0 V。",
+    "source": "录音 18:00、21:15 · 原课件第 223–226、280 页",
+    "difficulty": "基础",
+    "explanation": "153 除以 255 为 60%。平均电压为 5 乘 60%，即 3 V",
+    "rubric": [
+      {
+        "text": "153 除以 255 为 60%",
+        "points": 4
+      },
+      {
+        "text": "平均电压为 5 乘 60%，即 3 V",
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "mcu-031",
+    "type": "choice",
+    "chapter": 2,
+    "topic": "按下的是哪一个键",
+    "stem": "第 4 列拉低时读到第 2 行低，按键在哪里？",
+    "source": "录音 25:45 · 原课件第 266–269 页",
+    "difficulty": "基础",
+    "explanation": "当前扫描列与读低行的交点确定键位。",
+    "options": [
+      "第 2 行第 4 列",
+      "第 4 行第 4 列",
+      "第 4 行第 2 列",
+      "第 2 行第 2 列"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mcu-032",
+    "type": "choice",
+    "chapter": 2,
+    "topic": "为什么矩阵能节省引脚",
+    "stem": "12 根 I/O 线组成单层矩阵键盘，最多可接多少键？",
+    "source": "录音 26:15 · 原课件第 267–269 页",
+    "difficulty": "基础",
+    "explanation": "6 行 6 列时乘积最大。",
+    "options": [
+      "24",
+      "32",
+      "36",
+      "12"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mcu-033",
+    "type": "fill",
+    "chapter": 2,
+    "topic": "为什么矩阵能节省引脚",
+    "stem": "4 行 4 列的矩阵键盘需 ____ 根行列信号线。",
+    "source": "录音 26:15 · 原课件第 267–269 页",
+    "difficulty": "基础",
+    "explanation": "行线加列线为 4 加 4。",
+    "answer": [
+      "8"
+    ]
+  },
+  {
+    "id": "mcu-034",
+    "type": "judge",
+    "chapter": 2,
+    "topic": "按下的是哪一个键",
+    "stem": "逐列扫描时需结合当前列号和行电平定位。",
+    "source": "录音 25:45 · 原课件第 266–269 页",
+    "difficulty": "基础",
+    "explanation": "只看行电平无法区分同一行的多个键。",
+    "answer": true
+  },
+  {
+    "id": "mcu-035",
+    "type": "judge",
+    "chapter": 2,
+    "topic": "为什么矩阵能节省引脚",
+    "stem": "5 行 7 列的键盘需要 35 个 I/O。",
+    "source": "录音 26:15 · 原课件第 267–269 页",
+    "difficulty": "基础",
+    "explanation": "能容纳 35 键，只需 12 个 I/O。",
+    "answer": false
+  },
+  {
+    "id": "mcu-036",
+    "type": "short",
+    "chapter": 2,
+    "topic": "为什么矩阵能节省引脚",
+    "stem": "为什么 36 键矩阵至少需要 12 根行列线？",
+    "source": "录音 26:15 · 原课件第 267–269 页",
+    "difficulty": "基础",
+    "explanation": "6 行 6 列能容纳 36 键，用 12 根线。11 根线最多分为 5 行 6 列，容量仅 30 键",
+    "rubric": [
+      {
+        "text": "6 行 6 列能容纳 36 键，用 12 根线",
+        "points": 4
+      },
+      {
+        "text": "11 根线最多分为 5 行 6 列，容量仅 30 键",
+        "points": 4
+      }
+    ]
+  }
+]
