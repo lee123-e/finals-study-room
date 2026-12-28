@@ -1,0 +1,769 @@
+{
+  "chapters": [
+    {
+      "id": 1,
+      "title": "课时一｜Java Web 与 Spring Boot 基础",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "scope": "原PPT课时一 · 请求链、Servlet原生三组件、Spring Boot基础与配置",
+      "sections": [
+        {
+          "title": "一次请求的完整路径（老师 PPT 全景）",
+          "text": "浏览器发 GET /books/3 → Filter 统一过滤 → Controller 接收参数 → Service 处理业务 → Mapper / XML 执行 SQL → 数据库\n回程：Controller 返回对象 → JSON 响应体；或 Controller + Model + 视图名 → Thymeleaf 渲染 HTML → 浏览器。\n组件 ｜ 核心职责 ｜ 声明注解与场景\nServlet ｜ 接收并处理请求，生成响应；GET → doGet，POST → doPost ｜ @WebServlet；登录表单、查询结果\nFilter ｜ 请求到达目标前/响应返回前过滤；可放行或拦截 ｜ @WebFilter；统一编码、登录校验\nListener ｜ 监听应用、会话等对象事件或生命周期变化 ｜ @WebListener；应用初始化、在线人数\n三者是 Java Web 规范原生组件，不是 Spring 自带注解。内嵌容器使用原生注解注册时，启动类加 @ServletComponentScan；不是 @ComponentScan。",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时一；讲义P1",
+          "keyTerms": [
+            "@ServletComponentScan",
+            "doGet",
+            "doPost",
+            "Servlet",
+            "Filter",
+            "Listener",
+            "@ComponentScan",
+            "@WebServlet",
+            "@WebFilter",
+            "@WebListener",
+            "响应体"
+          ],
+          "fillTerms": [
+            "@ServletComponentScan",
+            "Service",
+            "@WebServlet",
+            "@WebFilter",
+            "@WebListener",
+            "doGet",
+            "doPost",
+            "Model"
+          ]
+        },
+        {
+          "title": "Servlet 方法与请求、响应对象（必写）",
+          "text": "```\n@WebServlet(\"/greet\")\npublic class GreetServlet extends HttpServlet {\n    @Override\n    protected void doGet(HttpServletRequest req,\n                         HttpServletResponse resp)\n            throws ServletException, IOException {\n        resp.setContentType(\"text/plain;charset=UTF-8\");\n        resp.getWriter().write(\"Hello Servlet\");\n    }\n    @Override\n    protected void doPost(HttpServletRequest req,\n                          HttpServletResponse resp)\n            throws ServletException, IOException {\n        String name = req.getParameter(\"name\");\n        resp.getWriter().write(\"Hello, \" + name);\n    }\n}\n```\nreq.getParameter(\"name\") 读取请求参数，返回字符串；resp.setContentType(...) 设置响应类型，resp.getWriter().write(...) 写响应内容。只重写 doGet，通常不能处理 POST（可能返回 405）。\nFilter 中 chain.doFilter(req, resp) 表示继续到下一环节；不放行时由过滤器自行处理响应。Listener 可在 contextInitialized(...) 中处理应用启动事件。",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时一；讲义P1",
+          "keyTerms": [
+            "doGet",
+            "doPost",
+            "getParameter",
+            "setContentType",
+            "getWriter",
+            "chain.doFilter",
+            "Servlet",
+            "Filter",
+            "Listener",
+            "@WebServlet"
+          ],
+          "fillTerms": [
+            "@WebServlet",
+            "doGet",
+            "doPost",
+            "chain.doFilter"
+          ]
+        },
+        {
+          "title": "启动与打包：五个默认值",
+          "text": "```\n@SpringBootApplication\n@ServletComponentScan\npublic class ShopApplication {\n    public static void main(String[] args) {\n        SpringApplication.run(ShopApplication.class, args);\n    }\n}\n```\n考法 ｜ 答案\n启动入口 ｜ main 方法；SpringApplication.run(启动类.class, args)\n默认端口 ｜ 8080；修改用 server.port\nWeb starter 内嵌容器 ｜ 默认 Tomcat（可替换）\n可执行 JAR ｜ java -jar app.jar，不必在 IDEA 中运行\n静态资源常用目录 ｜ classpath:/static/，即 resources/static/",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时一；讲义P2",
+          "keyTerms": [
+            "@ServletComponentScan",
+            "SpringApplication.run",
+            "classpath:/static/",
+            "8080",
+            "Tomcat",
+            "Servlet",
+            "@SpringBootApplication",
+            "server.port",
+            "java -jar"
+          ],
+          "fillTerms": [
+            "@ServletComponentScan",
+            "server.port",
+            "@SpringBootApplication",
+            "SpringApplication.run",
+            "8080",
+            "Tomcat",
+            "java -jar"
+          ]
+        },
+        {
+          "title": "properties 和 yml：同一个配置，两种写法",
+          "text": "```\n# application.properties\nserver.port=9000\nschool.name=Web\nspring.profiles.active=prod\nspring.datasource.url=jdbc:mysql://localhost:3306/shop\n```\n```\n# application.yml\nserver:\n  port: 9000\nschool:\n  name: Web\nspring:\n  profiles:\n    active: prod\n  datasource:\n    url: jdbc:mysql://localhost:3306/shop\n```\nproperties 使用键=值；yml 用冒号加空格和层级缩进，不能用 Tab，同层级须对齐。配置键本身未变。\n```\n@Value(\"${school.name}\")\nprivate String name;\n```\n@Value 读取单个配置项并注入 Bean；spring.profiles.active=prod 激活 prod 环境。改端口不是切换环境。",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时一；讲义P2",
+          "keyTerms": [
+            "properties",
+            "spring.profiles.active",
+            "@Value",
+            "server.port",
+            "不能用 Tab"
+          ],
+          "fillTerms": [
+            "server.port",
+            "spring.profiles.active",
+            "properties",
+            "@Value"
+          ]
+        },
+        {
+          "title": "容器三件套：声明、注册、注入（位置必背）",
+          "text": "注解 ｜ 位置 ｜ 作用\n@Configuration ｜ 类 ｜ 声明 Spring 配置类；启动时读取其中 Bean 定义\n@Bean ｜ 方法 ｜ 把该方法返回对象注册到容器，默认 Bean 名为方法名\n@Autowired ｜ 属性或构造器 ｜ 从容器注入所需类型的已有 Bean，而非自己 new\n```\n@Configuration\npublic class AppConfig {\n    @Bean\n    public Clock clock() {\n        return Clock.systemUTC();\n    }\n}\n@Service\nclass BookService {\n    @Autowired\n    private BookMapper bookMapper;\n}\n```\n辨析：@Bean 不读取配置文件；@Value 不注册对象；@Autowired 不声明配置类；三者都不能代替 @ServletComponentScan 扫描原生组件。",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时一；讲义P3",
+          "keyTerms": [
+            "@Autowired",
+            "@Service",
+            "@ServletComponentScan",
+            "Servlet",
+            "@Bean",
+            "@Value",
+            "@Configuration",
+            "方法返回对象"
+          ],
+          "fillTerms": [
+            "@ServletComponentScan",
+            "@Autowired",
+            "Service",
+            "@Configuration",
+            "@Bean",
+            "@Value"
+          ]
+        },
+        {
+          "title": "老师简答模板②（5 分）：起步依赖和自动配置",
+          "text": "采分点 ｜ 答题内容\n2分：起步依赖 ｜ 把某类开发任务的常用依赖组合起来，引入即可获得一组所需依赖，减少逐个选依赖的工作。\n2分：自动配置 ｜ 根据已引入依赖、已有 Bean 等条件为常见组件提供默认配置，开发者只需调整需要修改的部分。\n1分：好处 ｜ 简化搭建、减少重复配置、提高开发效率。\n例：spring-boot-starter-web 引入 Web 开发所需依赖，如 Spring MVC、JSON、内嵌 Tomcat；自动配置根据条件提供 DispatcherServlet 等默认配置。\n注意“所有业务配置都可以省略”是错的。“只能在 IDE 启动”也是错的。",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时一；讲义P3",
+          "keyTerms": [
+            "Tomcat",
+            "Servlet",
+            "起步依赖",
+            "自动配置"
+          ],
+          "fillTerms": [
+            "Tomcat"
+          ]
+        },
+        {
+          "title": "三大组件简答训练（写真正职责与应用场景）",
+          "text": "Servlet 处理请求并产生响应；Filter 在请求/响应前后做统一过滤，例如登录拦截；Listener 监听生命周期等事件，例如应用启动初始化。老师新照片未提供编号①简答模板页，此段为依据核心考点整理，不声称是原题。",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时一；讲义P3",
+          "keyTerms": [
+            "Servlet",
+            "Filter",
+            "Listener"
+          ],
+          "fillTerms": []
+        },
+        {
+          "title": "课时一闭卷自查（老师 8 条必背）",
+          "text": "三组件、原生扫描、GET/POST 方法、启动入口、默认值、两种配置、取值与环境、容器三件套。以上再加起步依赖和自动配置的 5 分简答。",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时一；讲义P3",
+          "keyTerms": [
+            "起步依赖",
+            "自动配置"
+          ],
+          "fillTerms": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "课时二｜Spring MVC 与 Thymeleaf",
+      "pages": [
+        4,
+        5
+      ],
+      "scope": "原PPT课时二 · Controller、请求映射、参数绑定和模板渲染",
+      "sections": [
+        {
+          "title": "类上管身份，方法上管路由",
+          "text": "注解 ｜ 位置 ｜ 用途\n@Controller ｜ 类 ｜ 方法返回字符串通常作逻辑视图名；需 @ResponseBody 才直接写响应体\n@RestController ｜ 类 ｜ 等于 @Controller + @ResponseBody，返回对象通常序列化成 JSON\n@RequestMapping ｜ 类/方法 ｜ 通用映射，可限制 method；类上可作路径前缀\n@GetMapping / @PostMapping ｜ 方法 ｜ GET 查询 / POST 新增\n@PutMapping / @DeleteMapping ｜ 方法 ｜ PUT 修改 / DELETE 删除",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时二；讲义P4",
+          "keyTerms": [
+            "@Controller",
+            "@ResponseBody",
+            "@RestController",
+            "@GetMapping",
+            "@PostMapping",
+            "@PutMapping",
+            "@DeleteMapping",
+            "@RequestMapping",
+            "@Delete",
+            "响应体",
+            "逻辑视图名"
+          ],
+          "fillTerms": [
+            "@RestController",
+            "@Controller",
+            "@ResponseBody",
+            "@RequestMapping",
+            "@GetMapping",
+            "@PostMapping",
+            "@DeleteMapping",
+            "@PutMapping",
+            "@Delete"
+          ]
+        },
+        {
+          "title": "三个取参数注解（老师重点辨析）",
+          "text": "注解 ｜ 属于 ｜ 参数从哪里来\n@PathVariable(\"id\") ｜ Spring MVC ｜ 路径占位符 /books/{id}，GET /books/3 得 id=3\n@RequestParam(\"name\") ｜ Spring MVC ｜ 查询串 ?name=Java 或表单字段\n@Param(\"id\") ｜ MyBatis ｜ Mapper 方法传来的值起名，XML 用 #{id} 取值\n@Param 不接收 HTTP 请求。若 Mapper 写 @Param(\"bookId\") Long id，则 XML 应使用 #{bookId}。@RequestParam(required=false) 允许缺失；可选整数使用 Integer 保留 null 与 0 的区别。",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时二；讲义P4",
+          "keyTerms": [
+            "@RequestParam",
+            "@Param",
+            "@PathVariable",
+            "required=false",
+            "Integer",
+            "#{id}"
+          ],
+          "fillTerms": [
+            "required=false",
+            "@PathVariable",
+            "@RequestParam",
+            "@Param",
+            "#{id}"
+          ]
+        },
+        {
+          "title": "返回 JSON 接口的四件套：注解 + 路径 + 参数 + 调用",
+          "text": "```\n@RestController\n@RequestMapping(\"/books\")\npublic class BookController {\n    @Autowired\n    private BookMapper bookMapper;\n    @GetMapping(\"/{id}\")\n    public Book find(@PathVariable(\"id\") Long id) {\n        return bookMapper.findById(id);\n    }\n    @GetMapping\n    public List<Book> list() {\n        return bookMapper.findAll();\n    }\n}\n```\nGET /books/3：类前缀 /books + 方法路径 /{id}；方法参数绑定得到 3；调用 Mapper 执行查询。类上已有前缀，方法上不要重复写 /books。考场简答至少写完整 @GetMapping(\"/books/{id}\")（无类前缀时）和 @PathVariable(\"id\") Long id。",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时二；讲义P4",
+          "keyTerms": [
+            "@Autowired",
+            "@RestController",
+            "@GetMapping",
+            "@RequestMapping",
+            "@PathVariable"
+          ],
+          "fillTerms": [
+            "@Autowired",
+            "@RestController",
+            "@RequestMapping",
+            "@GetMapping",
+            "@PathVariable"
+          ]
+        },
+        {
+          "title": "表达式：决定取什么值",
+          "text": "表达式 ｜ 名称及取值\n${book.title} ｜ 变量表达式；读取上下文 book 对象的 title 属性\n*{title} ｜ 选择表达式；配合 th:object，在选定对象内取值\n#{site.title} ｜ 消息表达式；读取国际化文本\n@{/books/detail(id=1)} ｜ 链接表达式；生成 URL，如 /books/detail?id=1",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时二；讲义P5",
+          "keyTerms": [
+            "th:object",
+            "变量表达式",
+            "选择表达式",
+            "消息表达式",
+            "链接表达式"
+          ],
+          "fillTerms": [
+            "*{title}",
+            "th:object"
+          ]
+        },
+        {
+          "title": "属性：决定放在哪里、如何显示",
+          "text": "属性 ｜ 作用\nth:text ｜ 替换标签文本，转义 HTML 特殊字符（默认首选）\nth:utext ｜ 替换文本但不转义，按 HTML 解析\nth:each ｜ 遍历集合或数组，生成重复元素\nth:href / th:src ｜ 动态链接地址 / 资源地址\nth:if / th:unless ｜ 条件成立才渲染 / 条件取反\nth:text=\"${book.title}\" 是属性与表达式配合，不是二选一。题目问“转义 HTML 特殊字符”选 th:text，不可信内容不应用 th:utext。",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时二；讲义P5",
+          "keyTerms": [
+            "th:src",
+            "th:if",
+            "th:text",
+            "th:utext",
+            "th:each",
+            "th:unless",
+            "th:href",
+            "转义 HTML 特殊字符",
+            "不转义"
+          ],
+          "fillTerms": [
+            "th:each",
+            "th:text",
+            "th:utext",
+            "th:href",
+            "th:src",
+            "th:if",
+            "th:unless"
+          ]
+        },
+        {
+          "title": "页面渲染：Model 送数据，模板接数据（必会）",
+          "text": "```\n@Controller\n@RequestMapping(\"/books\")\npublic class BookPageController {\n    @Autowired\n    private BookMapper bookMapper;\n    @GetMapping(\"/list\")\n    public String list(Model model) {\n        model.addAttribute(\"books\", bookMapper.findAll());\n        return \"book-list\";\n    }\n}\n```\n```\n<!-- resources/templates/book-list.html -->\n<table>\n  <tr th:each=\"book : ${books}\">\n    <td th:text=\"${book.id}\"></td>\n    <td th:text=\"${book.title}\"></td>\n  </tr>\n</table>\n```\nmodel.addAttribute 的 key \"books\" 必须与 ${books} 一致。视图名默认对应 classpath:/templates/book-list.html。若类上改成 @RestController，同样的字符串返回值就写入响应体，不渲染模板。",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时二；讲义P5",
+          "keyTerms": [
+            "@Autowired",
+            "classpath:/templates/",
+            "model.addAttribute",
+            "@Controller",
+            "@RestController",
+            "@GetMapping",
+            "@RequestMapping",
+            "响应体",
+            "th:text",
+            "th:each"
+          ],
+          "fillTerms": [
+            "@Autowired",
+            "@RestController",
+            "th:each",
+            "th:text",
+            "@Controller",
+            "@RequestMapping",
+            "@GetMapping",
+            "Model",
+            "model.addAttribute"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "课时三｜MyBatis 基础与结果映射",
+      "pages": [
+        6,
+        7,
+        8
+      ],
+      "scope": "原PPT课时三 · SSM、JDBC比较、核心对象、配置与结果映射",
+      "sections": [
+        {
+          "title": "简答模板③（5 分）：SSM 三个框架及职责",
+          "text": "框架 ｜ 老师采分点\nSpring（2分） ｜ 管理容器中的对象及其依赖关系，依靠依赖注入装配 Bean，并支持统一事务管理。\nSpring MVC（2分） ｜ 负责 Web 层，接收与分发请求、绑定请求参数、调用后端并返回数据或渲染视图。\nMyBatis（1分） ｜ 持久层框架，负责执行 SQL、设置输入参数和把数据库结果映射为 Java 对象。\n答题句式：SSM 指 Spring、Spring MVC 和 MyBatis。分别写名称和职责，三句话讲清楚，不把 MVC 写成 MyBatis。",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时三；讲义P6",
+          "keyTerms": [
+            "依赖注入",
+            "事务管理"
+          ],
+          "fillTerms": []
+        },
+        {
+          "title": "简答模板④（5 分）：MyBatis 相比传统 JDBC 的优势",
+          "text": "对比维度 ｜ 传统 JDBC ｜ MyBatis\nSQL 管理（2分） ｜ SQL 常写在 Java 字符串中，与业务混在一起 ｜ SQL 放在 XML 映射文件或注解中，便于与 Java 业务代码分离\n参数设置（1分） ｜ 手动 setXxx 设置占位参数 ｜ #{} 绑定参数，框架自动设置\n结果映射（1分） ｜ 遍历 ResultSet，手动封装对象 ｜ resultType / resultMap 自动映射为 Java 对象\n维护效率（1分） ｜ 重复代码多 ｜ 减少重复代码、便于维护\n考试可答：MyBatis 将 SQL 与 Java 业务代码分开管理；框架自动设置输入参数、映射查询结果；减少重复代码，提高维护效率。",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时三；讲义P6",
+          "keyTerms": [
+            "SQL 与 Java",
+            "JDBC",
+            "resultType",
+            "resultMap",
+            "#{}"
+          ],
+          "fillTerms": [
+            "resultMap",
+            "resultType",
+            "#{}"
+          ]
+        },
+        {
+          "title": "核心对象与执行流程（核心考点01）",
+          "text": "读取 mybatis-config.xml → SqlSessionFactoryBuilder.build() → SqlSessionFactory.openSession() → SqlSession\n对象或方法 ｜ 作用\nSqlSessionFactoryBuilder ｜ 构建 SqlSessionFactory\nSqlSessionFactory ｜ 工厂，创建 SqlSession 会话\nopenSession() ｜ 工厂方法，打开会话\nselectOne() / selectList() ｜ 查单条 / 查多条；单条查询遇多条结果会报错\ninsert() / update() / delete() ｜ 增、改、删，返回影响行数\ncommit() / rollback() ｜ 提交事务 / 撤销本次未提交修改\ngetMapper(接口.class) ｜ 取得 Mapper 接口的代理对象\nclose() ｜ 使用结束释放原生会话资源\n原生 MyBatis口诀：工厂开会话、会话查数据、改完要提交、用完必关闭。原生 openSession() 默认非自动提交。",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时三；讲义P6",
+          "keyTerms": [
+            "SqlSessionFactoryBuilder",
+            "SqlSessionFactory",
+            "SqlSession",
+            "selectOne",
+            "selectList",
+            "commit()",
+            "rollback()",
+            "close()",
+            "getMapper",
+            "openSession"
+          ],
+          "fillTerms": [
+            "openSession()",
+            "commit()",
+            "rollback()",
+            "close()",
+            "SqlSessionFactoryBuilder",
+            "SqlSessionFactory",
+            "SqlSession",
+            "selectOne()",
+            "selectList()",
+            "getMapper"
+          ]
+        },
+        {
+          "title": "全局配置文件：四个重点标签（核心考点02）",
+          "text": "```\n<configuration>\n  <properties resource=\"db.properties\"/>\n  <typeAliases>\n    <typeAlias alias=\"Book\" type=\"com.shop.domain.Book\"/>\n  </typeAliases>\n  <environments default=\"dev\">\n    <environment id=\"dev\">\n      <transactionManager type=\"JDBC\"/>\n      <dataSource type=\"POOLED\">\n        <property name=\"driver\" value=\"${driver}\"/>\n        <property name=\"url\" value=\"${url}\"/>\n        <!-- username、password 同理设置 -->\n      </dataSource>\n    </environment>\n  </environments>\n  <mappers>\n    <mapper resource=\"com/shop/mapper/BookMapper.xml\"/>\n  </mappers>\n</configuration>\n```\n四个填空点 ｜ 作用与关键词\nproperties ｜ 引入外部配置；resource 指向 db.properties；${...} 引用键值\ntypeAlias ｜ 给类型起别名；alias 为别名、type 为全限定类名；外层 typeAliases\ndataSource ｜ type=\"POOLED\" 表示连接池；另外 UNPOOLED、JNDI\nmappers ｜ 注册映射文件；mapper 的 resource 为 Mapper XML 的类路径\ntransactionManager type=\"JDBC\" 表示使用 JDBC 事务管理。核心配置根标签 <configuration>，映射文件根标签 <mapper>，不要写反。",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时三；讲义P7",
+          "keyTerms": [
+            "typeAlias",
+            "typeAliases",
+            "alias=",
+            "dataSource",
+            "transactionManager",
+            "properties",
+            "mappers",
+            "resource=",
+            "<configuration>",
+            "<mapper>",
+            "property",
+            "连接池",
+            "事务管理",
+            "JDBC",
+            "properties resource=",
+            "<mappers>",
+            "<typeAliases>",
+            "POOLED"
+          ],
+          "fillTerms": [
+            "properties",
+            "typeAlias",
+            "dataSource",
+            "POOLED",
+            "mappers"
+          ]
+        },
+        {
+          "title": "Mapper 注解与 XML 四类操作（核心考点03）",
+          "text": "操作 ｜ 接口方法上的注解 ｜ 映射 XML 元素\n查询 ｜ @Select ｜ <select>\n新增 ｜ @Insert ｜ <insert>\n修改 ｜ @Update ｜ <update>\n删除 ｜ @Delete ｜ <delete>\n```\n@Select(\"SELECT id,title FROM t_book WHERE id=#{id}\")\nBook findById(@Param(\"id\") Long id);\n@Insert(\"INSERT INTO t_book(title) VALUES(#{title})\")\nint insert(Book book);\n@Update(\"UPDATE t_book SET title=#{title} WHERE id=#{id}\")\nint update(Book book);\n@Delete(\"DELETE FROM t_book WHERE id=#{id}\")\nint deleteById(@Param(\"id\") Long id);\n```\nXML 写法的标签名全小写，id 与对应接口方法名一致。两种写法二选一，不对同一方法重复定义。",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时三；讲义P7",
+          "keyTerms": [
+            "@Param",
+            "WHERE",
+            "SET",
+            "UPDATE",
+            "@Select",
+            "@Insert",
+            "@Update",
+            "@Delete",
+            "#{id}"
+          ],
+          "fillTerms": [
+            "@Update",
+            "@Param",
+            "@Select",
+            "@Delete",
+            "@Insert",
+            "#{id}"
+          ]
+        },
+        {
+          "title": "结果映射三属性（核心考点04）",
+          "text": "属性 ｜ 作用\nparameterType ｜ 指定入参的 Java 类型，可省略\nresultType ｜ 指定单条结果对象类型，同名自动映射；返回 List<Book> 仍写 Book\nresultMap ｜ 引用自定义映射的 id，列与属性不同名时显式配置\n```\n<mapper namespace=\"com.shop.mapper.BookMapper\">\n  <resultMap id=\"bookMap\" type=\"com.shop.domain.Book\">\n    <id property=\"id\" column=\"book_id\"/>\n    <result property=\"title\" column=\"book_title\"/>\n  </resultMap>\n  <select id=\"findAll\" resultMap=\"bookMap\">\n    SELECT book_id, book_title FROM t_book\n  </select>\n  <select id=\"findById\" parameterType=\"long\" resultType=\"Book\">\n    SELECT book_id AS id, book_title AS title\n    FROM t_book WHERE book_id = #{id}\n  </select>\n</mapper>\n```\n此例数据库列为 book_id、book_title（与上一页示例不同）；Book 为已定义别名。property 是 Java 属性，column 是数据库列；resultMap 与 resultType 二选一。",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时三；讲义P8",
+          "keyTerms": [
+            "property",
+            "column",
+            "WHERE",
+            "namespace",
+            "parameterType",
+            "resultType",
+            "resultMap",
+            "#{id}"
+          ],
+          "fillTerms": [
+            "resultMap",
+            "namespace",
+            "parameterType",
+            "resultType",
+            "#{id}"
+          ]
+        },
+        {
+          "title": "#{} 与 ${}（核心考点05，老师强调编程题）",
+          "text": "写法 ｜ 原理 ｜ 用途\n#{id} ｜ 预编译参数占位?，PreparedStatement 绑定值 ｜ 传普通业务值，防止值被当成 SQL 语法\n${sortColumn} ｜ 直接把字符串拼到 SQL 文本，有注入风险 ｜ 必须动态表名、列名或排序字段时，先做白名单校验\n@Param(\"id\") Long id → XML 中 #{id}；XML 参数名与 @Param 名字一致。不要把 ${id} 写成普通参数占位。",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时三；讲义P8",
+          "keyTerms": [
+            "PreparedStatement",
+            "预编译参数占位",
+            "直接把字符串拼到 SQL 文本",
+            "@Param",
+            "#{id}"
+          ],
+          "fillTerms": [
+            "@Param",
+            "PreparedStatement",
+            "#{id}"
+          ]
+        },
+        {
+          "title": "简答模板⑤（5 分）：Mapper 接口与 XML 绑定规则",
+          "text": "分值 ｜ 采分点\n2分 ｜ XML 的 namespace 写对应 Mapper 接口的全限定名，如 com.shop.mapper.BookMapper。\n2分 ｜ SQL 元素的 id 必须等于接口方法名，如 findById。\n1分 ｜ MyBatis 自动生成接口的动态代理，不需要手写 Mapper 实现类。\n调用 Mapper 方法时，按接口全限定名 + 方法名找到对应 SQL。namespace 或 id 写错通常会在运行时找不到映射语句。",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时三；讲义P8",
+          "keyTerms": [
+            "动态代理",
+            "全限定名",
+            "namespace"
+          ],
+          "fillTerms": [
+            "namespace",
+            "动态代理"
+          ]
+        },
+        {
+          "title": "课时三闭卷自查：老师 8 个关键词",
+          "text": "定位、核心对象、查询方法、事务与资源、注解四件套、XML四元素、映射三属性、占位与配置。额外熟背以上三个 5 分简答模板。",
+          "source": "老师《Web应用开发（Java）期末复习》PPT 课时三；讲义P8",
+          "keyTerms": [],
+          "fillTerms": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "课时四｜动态 SQL、分层与编程实战",
+      "pages": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "scope": "原PPT课时四（第36–44页） · 动态SQL、简答与两种五空编程题",
+      "sections": [
+        {
+          "title": "动态 SQL 四件套",
+          "text": "老师期末复习 PPT 第37–43页：四个动态标签、三道简答模板、五空代码补全。动态 SQL 会按运行时参数生成不同 SQL，不是固定语句。\n标签 ｜ 考试必背作用\n<if test=\"条件\"> ｜ 判断条件；成立时才拼接内部 SQL\n<where> ｜ 有有效条件才补 WHERE，并去掉开头多余 AND / OR；无条件不输出 WHERE\n<set> ｜ 有更新字段才补 SET，去掉末尾多余逗号\n<foreach> ｜ 遍历集合，生成 IN(...) 或批量插入的多个值",
+          "source": "老师最终期末复习PPT 第37–43页；讲义P9",
+          "keyTerms": [
+            "test",
+            "WHERE",
+            "SET",
+            "<if",
+            "<where>",
+            "<set>",
+            "<foreach",
+            "test="
+          ],
+          "fillTerms": [
+            "test",
+            "<if",
+            "<where>",
+            "<set>",
+            "<foreach"
+          ]
+        },
+        {
+          "title": "if + where：条件可选查询",
+          "text": "```\n<select id=\"search\" resultType=\"com.shop.domain.Book\">\n  SELECT id, title FROM t_book\n  <where>\n    <if test=\"name != null and name != ''\">\n      AND title LIKE CONCAT('%', #{name}, '%')\n    </if>\n  </where>\n</select>\n```\ntest 是条件属性，后面跟 OGNL 表达式；字符串同时判 null 和空串。普通传值用 #{}。传 name=Java → WHERE title LIKE CONCAT('%', ?, '%')；未传或空串 → 无 WHERE，查询全部。数值0是合法值，不应当作空值。",
+          "source": "老师最终期末复习PPT 第37–43页；讲义P9",
+          "keyTerms": [
+            "test",
+            "WHERE",
+            "resultType",
+            "#{name}",
+            "#{}",
+            "<if",
+            "</if>",
+            "<where>",
+            "</where>",
+            "test=",
+            "无 WHERE"
+          ],
+          "fillTerms": [
+            "test",
+            "resultType",
+            "#{}",
+            "<if",
+            "<where>",
+            "OGNL"
+          ]
+        },
+        {
+          "title": "set 与 foreach：更新、批量",
+          "text": "```\nUPDATE t_book\n<set>\n  <if test=\"title != null\">title = #{title},</if>\n</set>\nWHERE id = #{id}\n```\nset 删除尾逗号；如果所有待更新字段都空，先拒绝执行，不能自动生成有效 SET。UPDATE / DELETE 必须确认筛选范围。\n```\nWHERE id IN\n<foreach collection=\"ids\" item=\"id\" open=\"(\"\n         separator=\",\" close=\")\">\n  #{id}\n</foreach>\n```\nids=[3,5] → WHERE id IN (?,?)。collection 是集合名，item 是当前元素，open/close 为首尾，separator 为分隔符。空集合先校验。\n补充识别：<choose> / <when> / <otherwise> 多分支选择（第一个成立的 when）；<sql> 定义复用片段、<include> 引入。不作为五空模板重点。",
+          "source": "老师最终期末复习PPT 第37–43页；讲义P9",
+          "keyTerms": [
+            "test",
+            "WHERE",
+            "SET",
+            "UPDATE",
+            "<sql>",
+            "<include>",
+            "#{id}",
+            "<if",
+            "</if>",
+            "<choose>",
+            "<when",
+            "<otherwise>",
+            "<set>",
+            "</set>",
+            "<foreach",
+            "</foreach>",
+            "test=",
+            "collection=",
+            "item=",
+            "open=",
+            "separator=",
+            "close=",
+            "第一个成立"
+          ],
+          "fillTerms": [
+            "test",
+            "separator=\",\"",
+            "#{id}",
+            "<if",
+            "<set>",
+            "<foreach",
+            "collection",
+            "separator"
+          ]
+        },
+        {
+          "title": "简答⑥：条件可选查询（if 与 where）",
+          "text": "情况 ｜ SQL 生成过程\n姓名有值 ｜ if 的 test 成立，拼接 AND title LIKE ...；where 去掉开头 AND 并补 WHERE\n未提供姓名 / 空串 ｜ if 条件不成立，不输出内部片段；where 无有效内容，不输出 WHERE，查全部\n答题模板：if 判断传入姓名是否为空，决定是否拼接筛选条件；where 在有条件时自动添加 WHERE 并删除开头多余 AND / OR，无条件时不输出，所以未传姓名便查全部。若只用 if 而没有正确构造 WHERE，有条件时可能缺 WHERE，无条件时固定 WHERE 可能悬空。",
+          "source": "老师最终期末复习PPT 第37–43页；讲义P10",
+          "keyTerms": [
+            "test",
+            "WHERE"
+          ],
+          "fillTerms": [
+            "test"
+          ]
+        },
+        {
+          "title": "简答⑦：三层架构，请求与结果回传",
+          "text": "客户端请求 → Controller（接收）→ Service（业务）→ Mapper（SQL）→ 数据库\n结果：数据库 → Mapper → Service → Controller → 客户端（响应体或视图）\n分值 ｜ 采分点\n2分 ｜ Controller 接收 HTTP 请求、绑定参数，调用 Service。\n2分 ｜ Service 做校验与业务处理、控制事务并调用 Mapper；Mapper 执行 SQL 访问数据库。\n1分 ｜ 处理结果沿调用链返回 Controller，由其响应客户端。\n新增图书：Mapper 执行 INSERT，可返回受影响的记录数；Service 返回业务结果，Controller 组织响应。常规三层架构不跳级；老师编程 A/B 题明确省略 Service，可以直接注入 Mapper，不要额外加层导致填空错误。",
+          "source": "老师最终期末复习PPT 第37–43页；讲义P10",
+          "keyTerms": [
+            "三层架构",
+            "响应体"
+          ],
+          "fillTerms": [
+            "Service"
+          ]
+        },
+        {
+          "title": "简答⑧：UPDATE 漏 WHERE 与事务",
+          "text": "场景：原意仅改变 id=3 的图书名称，却执行不带 WHERE 的 UPDATE。三步答题：\n分值 ｜ 采分点\n2分 ｜ 缺少 WHERE，更新条件未限定，所有记录均可能被修改。\n2分 ｜ 加主键条件 WHERE id = 3，只限定目标记录。\n1分 ｜ 原生 MyBatis 默认手动事务，成功后调用 sqlSession.commit()。\n```\nUPDATE t_book SET title = 'Java 编程'\nWHERE id = 3;\n```\n原生会话失败 rollback()，用完 close()。WHERE age >= 18 表示大于或等于18，包含18；> 不包含等于。Spring 管理事务与原生手动会话区分。",
+          "source": "老师最终期末复习PPT 第37–43页；讲义P10",
+          "keyTerms": [
+            "WHERE",
+            "SET",
+            "UPDATE",
+            "commit()",
+            "rollback()",
+            "close()",
+            "手动事务"
+          ],
+          "fillTerms": [
+            "commit()",
+            "rollback()",
+            "close()"
+          ]
+        },
+        {
+          "title": "五空编程实战 A：查询 + XML",
+          "text": "教师 PPT 第41页：GET /courses/{id} 按编号查课程并返回 JSON。题干已配置框架、数据源、Mapper 扫描及 XML；实体有 getter/setter。直接调用 Mapper，不必编写 Service。",
+          "source": "老师最终期末复习PPT 第41页（五空示例A）；讲义P11",
+          "keyTerms": [],
+          "fillTerms": [
+            "Service"
+          ]
+        },
+        {
+          "title": "完整参考代码（红色为关键字）",
+          "text": "```\n// CourseController.java\n@RestController\npublic class CourseController {\n    @Autowired\n    private CourseMapper courseMapper;\n\n    @GetMapping(\"/courses/{id}\")\n    public Course find(@PathVariable(\"id\") Long id) {\n        return courseMapper.findById(id);\n    }\n}\n\n// CourseMapper.java\npublic interface CourseMapper {\n    Course findById(@Param(\"id\") Long id);\n}\n```\n```\n<!-- CourseMapper.xml -->\n<mapper namespace=\"com.shop.mapper.CourseMapper\">\n  <select id=\"findById\" resultType=\"com.shop.domain.Course\">\n    SELECT id, name FROM t_course WHERE id = #{id}\n  </select>\n</mapper>\n```",
+          "source": "老师最终期末复习PPT 第41页（五空示例A）；讲义P11",
+          "keyTerms": [
+            "@Autowired",
+            "@Param",
+            "WHERE",
+            "@RestController",
+            "@GetMapping",
+            "@PathVariable",
+            "namespace",
+            "resultType",
+            "#{id}"
+          ],
+          "fillTerms": [
+            "@Autowired",
+            "@RestController",
+            "@GetMapping",
+            "@PathVariable",
+            "@Param",
+            "namespace",
+            "resultType",
+            "#{id}"
+          ]
+        },
+        {
+          "title": "五空采分点",
+          "text": "空 ｜ 填写内容 ｜ 为什么\n① ｜ @RestController ｜ 返回对象成为响应体（通常 JSON）\n② ｜ @GetMapping(\"/courses/{id}\") ｜ 只匹配 GET，路径含花括号\n③ ｜ @PathVariable(\"id\") ｜ 把路径中编号绑定到 Long id\n④ ｜ courseMapper.findById(id) ｜ 调用已声明的 Mapper 方法\n⑤ ｜ #{id} ｜ 与 @Param(\"id\") 对应，绑定 SQL 参数\n如果题干已有 return 和分号，第④空只写调用表达式；若类上已有 @RequestMapping(\"/courses\")，方法路径改写为 \"/{id}\"。不能把 @Param 当作 Controller 的取参注解。查无记录时题设返回 null。",
+          "source": "老师最终期末复习PPT 第41页（五空示例A）；讲义P11",
+          "keyTerms": [
+            "@Param",
+            "@RestController",
+            "@GetMapping",
+            "@RequestMapping",
+            "@PathVariable",
+            "响应体",
+            "#{id}"
+          ],
+          "fillTerms": [
+            "@RestController",
+            "@RequestMapping",
+            "@GetMapping",
+            "@PathVariable",
+            "@Param",
+            "#{id}"
+          ]
+        },
+        {
+          "title": "五空编程实战 B：删除 + 注解",
+          "text": "教师 PPT 第42页：DELETE /books/5 删除对应图书，并返回删除影响的行数。表 t_book 的 id 为主键。题目已配置事务等基础设施，直接调用 Mapper。\n```\n// BookController.java\n@RestController\npublic class BookController {\n    @Autowired\n    private BookMapper bookMapper;\n\n    @DeleteMapping(\"/books/{id}\")\n    public int remove(@PathVariable(\"id\") Long id) {\n        return bookMapper.deleteById(id);\n    }\n}\n\n// BookMapper.java\npublic interface BookMapper {\n    @Delete(\"DELETE FROM t_book WHERE id = #{id}\")\n    int deleteById(@Param(\"id\") Long id);\n}\n```",
+          "source": "老师最终期末复习PPT 第42页（五空示例B）；讲义P12",
+          "keyTerms": [
+            "@Autowired",
+            "@Param",
+            "WHERE",
+            "@RestController",
+            "@DeleteMapping",
+            "@PathVariable",
+            "@Delete",
+            "#{id}"
+          ],
+          "fillTerms": [
+            "@Autowired",
+            "@RestController",
+            "@DeleteMapping",
+            "@PathVariable",
+            "@Param",
+            "@Delete",
+            "#{id}"
+          ]
+        },
+        {
+          "title": "五空采分点（与 A 对照）",
+          "text": "空 ｜ 填写内容 ｜ 依据\n① ｜ @RestController ｜ 直接返回响应体\n② ｜ @DeleteMapping(\"/books/{id}\") ｜ 只匹配 DELETE 请求\n③ ｜ @PathVariable(\"id\") ｜ 显式绑定路径变量\n④ ｜ bookMapper.deleteById(id) ｜ 返回 Mapper 删除结果\n⑤ ｜ #{id} ｜ 预编译绑定，不能用 ${id}\n查询 A 与删除 B 的共同框架：控制器身份、请求映射、参数绑定、Mapper 调用、SQL 参数占位。两种 SQL 定义方式不同：A 在 XML（namespace / id 匹配），B 用方法注解 @Delete。删除影响行数 int；主键匹配时常为1，不存在时为0。",
+          "source": "老师最终期末复习PPT 第42页（五空示例B）；讲义P12",
+          "keyTerms": [
+            "@RestController",
+            "@DeleteMapping",
+            "@PathVariable",
+            "@Delete",
+            "路径变量",
+            "响应体",
+            "namespace",
+            "#{id}"
+          ],
+          "fillTerms": [
+            "@RestController",
+            "@DeleteMapping",
+            "@PathVariable",
+            "@Delete",
+            "namespace",
+            "#{id}"
+          ]
+        },
+        {
+          "title": "考前最后核对：课时四",
+          "text": "if 判断条件；where 补 WHERE 去首部 AND/OR；set 补 SET 去尾逗号；foreach 遍历集合；UPDATE/DELETE 确认 WHERE；原生会话 commit()；>= 包含等于；#{} 预编译绑定，${} 直接拼接；Mapper namespace 是接口全限定名，元素 id 是方法名，MyBatis 自动生成代理。\n来源：老师《Web应用开发(Java)期末复习》44页完整 PPT；课时四第36–44页。四课时均已按教师最终复习范围校准。讲义及原创题用于个人复习，不保证覆盖考试未划内容。",
+          "source": "老师最终期末复习PPT 第42页（五空示例B）；讲义P12",
+          "keyTerms": [
+            "全限定名",
+            "WHERE",
+            "SET",
+            "UPDATE",
+            "commit()",
+            "namespace",
+            "#{}",
+            "${}"
+          ],
+          "fillTerms": [
+            "commit()",
+            "namespace",
+            "#{}",
+            "${}"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -246,3 +246,20 @@ button,a{touch-action:manipulation}
 .mcu-card .course-mark{background:#dcf5ef;color:#087267}
 @media(min-width:851px){.cards-grid .mcu-card{grid-column:1/-1}.mcu-card .card-actions{max-width:480px}}
 .study-sheet{height:auto}
+
+/* 第四门课程：与网工、软工和单片机分别显示，PC 端恢复两列课程卡。 */
+.course-mark.web{background:#f2eafb;color:#70519b}
+.sheet-dot.web{background:#8967bc}
+.course-card.web-card{border-top:4px solid #8967bc}
+.web-card .eyebrow{color:#70519b}
+.web-card .btn.primary{background:#70519b;border-color:#70519b}
+.web-card .btn.primary:hover:not(:disabled){background:#5d4187;border-color:#5d4187}
+@media(min-width:851px){.cards-grid .mcu-card{grid-column:auto}.mcu-card .card-actions{max-width:none}.hero{min-height:330px}}
+@media(min-width:561px) and (max-width:750px){.course-switch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
+.code-answer-wrap{margin:12px 0;color:#304b68;font-size:15px;font-weight:650;max-width:100%;min-width:0}
+.answer-code{display:block;max-width:100%;margin:7px 0 12px;padding:14px 15px;border:1px solid #dbe4ee;border-left:3px solid #8967bc;border-radius:10px;background:#f6f8fc;color:#253b59;font:14px/1.65 ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;white-space:pre;overflow-x:auto;overscroll-behavior-x:contain;tab-size:2}
+.answer-code code{font:inherit;white-space:inherit}
+@media(max-width:560px){.answer-code{padding:12px;font-size:12.5px}}
+@media print{.note-code,.answer-code{white-space:pre-wrap;overflow-wrap:anywhere}}
+.question-text .starter-code{font-weight:400;margin:12px 0}
+.code-prompt{white-space:pre-wrap;overflow-wrap:anywhere}

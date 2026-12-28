@@ -38,6 +38,14 @@ function renderBody(section){
  for(let i=0;i<lines.length;){
   const line=lines[i].trim();
   if(!line){i++;continue;}
+  // Fenced examples remain code, including indentation and original line breaks.
+  // Never highlight or interpret markup inside the content.
+  if(/^```(?:[a-zA-Z0-9_+#. -]*)$/.test(line)){
+   const code=[];let j=i+1;
+   while(j<lines.length&&lines[j].trim()!=='```'){code.push(lines[j]);j++}
+   out.push('<pre class="note-code"><code>'+esc(code.join('\n'))+'</code></pre>');
+   i=Math.min(lines.length,j+1);continue;
+  }
   if(line.includes('｜')){
    const headers=splitPipe(line),rows=[];let j=i+1;
    while(j<lines.length&&lines[j].includes('｜')&&splitPipe(lines[j]).length===headers.length){rows.push(splitPipe(lines[j]));j++}

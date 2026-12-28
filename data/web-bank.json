@@ -1,0 +1,2027 @@
+[
+  {
+    "chapter": 1,
+    "type": "choice",
+    "topic": "容器三件套",
+    "stem": "希望让一个第三方 SDK 对象由 Spring 管理，适合作为配置类方法上的注解是？",
+    "source": "课时1 · 期末复习讲义P3",
+    "difficulty": "基础",
+    "explanation": "@Bean 注册方法返回对象；@Value 注入值。",
+    "options": [
+      "@Value",
+      "@Bean",
+      "@WebServlet",
+      "@PathVariable"
+    ],
+    "answer": 1,
+    "id": "web-001"
+  },
+  {
+    "chapter": 1,
+    "type": "choice",
+    "topic": "Servlet原生组件",
+    "stem": "请求进入业务处理前需要统一统计耗时，并在响应后记录日志，Java Web 原生组件宜选？",
+    "source": "课时1 · 期末复习讲义P1",
+    "difficulty": "基础",
+    "explanation": "Filter 可在调用过滤器链前后做处理。",
+    "options": [
+      "Listener",
+      "View",
+      "Filter",
+      "Mapper"
+    ],
+    "answer": 2,
+    "id": "web-002"
+  },
+  {
+    "chapter": 1,
+    "type": "choice",
+    "topic": "起步依赖和自动配置",
+    "stem": "Spring Boot 项目引入 web 场景起步依赖的主要目的是什么？",
+    "source": "课时1 · 期末复习讲义P3",
+    "difficulty": "基础",
+    "explanation": "Starter 管理同一场景依赖，业务逻辑仍需开发。",
+    "options": [
+      "集中引入典型 Web 开发依赖",
+      "自动创建所有业务表",
+      "自动实现业务方法",
+      "关闭内嵌容器"
+    ],
+    "answer": 0,
+    "id": "web-003"
+  },
+  {
+    "chapter": 1,
+    "type": "choice",
+    "topic": "Spring Boot启动和默认值",
+    "stem": "默认引入 Spring Boot Web 起步依赖、没有更换服务器时，内嵌容器是？",
+    "source": "课时1 · 期末复习讲义P2",
+    "difficulty": "基础",
+    "explanation": "默认内嵌 Tomcat，不需单独安装服务器。",
+    "options": [
+      "Redis",
+      "MyBatis",
+      "Tomcat",
+      "JDBC"
+    ],
+    "answer": 2,
+    "id": "web-004"
+  },
+  {
+    "chapter": 1,
+    "type": "choice",
+    "topic": "Servlet原生组件",
+    "stem": "监听应用上下文初始化与销毁事件，可以使用哪个原生组件？",
+    "source": "课时1 · 期末复习讲义P1",
+    "difficulty": "基础",
+    "explanation": "Listener 监听生命周期事件。",
+    "options": [
+      "JDBC",
+      "Listener",
+      "Filter",
+      "SqlSession"
+    ],
+    "answer": 1,
+    "id": "web-005"
+  },
+  {
+    "chapter": 1,
+    "type": "choice",
+    "topic": "Spring Boot启动和默认值",
+    "stem": "一个已正确打包的包含内嵌服务器的 Boot 可执行 JAR，正常运行命令是？",
+    "source": "课时1 · 期末复习讲义P2",
+    "difficulty": "基础",
+    "explanation": "java -jar 运行可执行 JAR。",
+    "options": [
+      "java app.jar",
+      "javac app.jar",
+      "java -jar app.jar",
+      "mvn app.jar"
+    ],
+    "answer": 2,
+    "id": "web-006"
+  },
+  {
+    "chapter": 1,
+    "type": "choice",
+    "topic": "Servlet请求处理方法",
+    "stem": "提交普通 POST 表单到 HttpServlet，主要对应哪个方法？",
+    "source": "课时1 · 期末复习讲义P1",
+    "difficulty": "基础",
+    "explanation": "Servlet 处理 POST 请求通常重写 doPost。",
+    "options": [
+      "doGet()",
+      "doPost()",
+      "doFilter()",
+      "getWriter()"
+    ],
+    "answer": 1,
+    "id": "web-007"
+  },
+  {
+    "chapter": 1,
+    "type": "choice",
+    "topic": "Spring Boot启动和默认值",
+    "stem": "服务器未自定义端口时，Spring Boot Web 常用默认监听端口是（ ）。",
+    "source": "课时1 · 期末复习讲义P2",
+    "difficulty": "基础",
+    "explanation": "默认端口8080，可用 server.port 覆盖。",
+    "options": [
+      "80",
+      "3306",
+      "8080",
+      "6379"
+    ],
+    "answer": 2,
+    "id": "web-008"
+  },
+  {
+    "chapter": 1,
+    "type": "choice",
+    "topic": "容器三件套",
+    "stem": "需要将某个类声明成 Java 配置类，应该在类上使用哪个注解？",
+    "source": "课时1 · 期末复习讲义P3",
+    "difficulty": "基础",
+    "explanation": "@Configuration 声明配置类；@Bean 注解配置方法。",
+    "options": [
+      "@Bean",
+      "@RequestParam",
+      "@Value",
+      "@Configuration"
+    ],
+    "answer": 3,
+    "id": "web-009"
+  },
+  {
+    "chapter": 1,
+    "type": "fill",
+    "topic": "Servlet原生组件",
+    "stem": "希望内嵌容器扫描带 @WebListener 的类，启动类上应添加完整注解 ______。",
+    "source": "课时1 · 期末复习讲义P1",
+    "difficulty": "基础",
+    "explanation": "原生三组件的自动扫描注册。",
+    "answer": [
+      "@ServletComponentScan"
+    ],
+    "id": "web-010"
+  },
+  {
+    "chapter": 1,
+    "type": "fill",
+    "topic": "Servlet请求处理方法",
+    "stem": "HttpServlet 接收 GET 请求时，通常重写 ______ 方法（含括号）。",
+    "source": "课时1 · 期末复习讲义P1",
+    "difficulty": "基础",
+    "explanation": "GET 对应 doGet；POST 对应 doPost。",
+    "answer": [
+      "doGet()"
+    ],
+    "id": "web-011"
+  },
+  {
+    "chapter": 1,
+    "type": "fill",
+    "topic": "外部配置",
+    "stem": "在 application.properties 中把 HTTP 端口配置为 8088：______=8088。",
+    "source": "课时1 · 期末复习讲义P2",
+    "difficulty": "基础",
+    "explanation": "完整键名。",
+    "answer": [
+      "server.port"
+    ],
+    "id": "web-012"
+  },
+  {
+    "chapter": 1,
+    "type": "fill",
+    "topic": "配置注入",
+    "stem": "读取自定义配置 campus.title 的值并注入成员变量，写完整注解 ______。",
+    "source": "课时1 · 期末复习讲义P2",
+    "difficulty": "基础",
+    "explanation": "配置占位符需要双引号。",
+    "answer": [
+      "@Value(\"${campus.title}\")"
+    ],
+    "id": "web-013"
+  },
+  {
+    "chapter": 1,
+    "type": "fill",
+    "topic": "Spring Boot启动和默认值",
+    "stem": "启动 Boot 主程序通常调用 SpringApplication 的 ______ 方法。",
+    "source": "课时1 · 期末复习讲义P2",
+    "difficulty": "基础",
+    "explanation": "例如 SpringApplication.run(App.class,args)。",
+    "answer": [
+      "run()"
+    ],
+    "id": "web-014"
+  },
+  {
+    "chapter": 1,
+    "type": "fill",
+    "topic": "Servlet原生组件",
+    "stem": "过滤器中将请求和响应交给过滤器链的常用语句是 chain.______（只填方法名及空括号，不写实参）。",
+    "source": "课时1 · 期末复习讲义P1",
+    "difficulty": "基础",
+    "explanation": "实际调用 chain.doFilter(request,response)。",
+    "answer": [
+      "doFilter()"
+    ],
+    "id": "web-015"
+  },
+  {
+    "chapter": 1,
+    "type": "fill",
+    "topic": "外部配置",
+    "stem": "设置 production 环境为当前激活环境，application.properties 中应写 ______=production。",
+    "source": "课时1 · 期末复习讲义P2",
+    "difficulty": "基础",
+    "explanation": "别和 server.port 混淆。",
+    "answer": [
+      "spring.profiles.active"
+    ],
+    "id": "web-016"
+  },
+  {
+    "chapter": 1,
+    "type": "fill",
+    "topic": "容器三件套",
+    "stem": "从 Spring 容器将已存在的 BookMapper Bean 注入属性，常用完整注解 ______。",
+    "source": "课时1 · 期末复习讲义P3",
+    "difficulty": "基础",
+    "explanation": "@Configuration 声明配置类，@Bean 注册对象，@Autowired 注入依赖。",
+    "answer": [
+      "@Autowired"
+    ],
+    "id": "web-017"
+  },
+  {
+    "chapter": 1,
+    "type": "fill",
+    "topic": "Servlet请求处理方法",
+    "stem": "读取名为 name 的请求参数，req.______ (\"name\") 中填写方法名（不含括号）。",
+    "source": "课时1 · 期末复习讲义P1",
+    "difficulty": "基础",
+    "explanation": "HttpServletRequest.getParameter() 获取请求参数。",
+    "answer": [
+      "getParameter"
+    ],
+    "id": "web-018"
+  },
+  {
+    "chapter": 1,
+    "type": "fill",
+    "topic": "Spring Boot启动和默认值",
+    "stem": "典型 Boot 应用使用 ______ 注解标识主启动类（填写带 @ 的完整注解名）。",
+    "source": "课时1 · 期末复习讲义P2",
+    "difficulty": "基础",
+    "explanation": "常见启动类标注 @SpringBootApplication。",
+    "answer": [
+      "@SpringBootApplication"
+    ],
+    "id": "web-019"
+  },
+  {
+    "chapter": 1,
+    "type": "judge",
+    "topic": "起步依赖和自动配置",
+    "stem": "在默认 Boot 项目中，开发者依然可以通过外部配置覆盖自动配置的默认值。",
+    "source": "课时1 · 期末复习讲义P3",
+    "difficulty": "基础",
+    "explanation": "自动配置不是不可修改。",
+    "answer": true,
+    "id": "web-020"
+  },
+  {
+    "chapter": 1,
+    "type": "judge",
+    "topic": "外部配置",
+    "stem": "若使用 application.yml，层级结构必须用 Tab 缩进。",
+    "source": "课时1 · 期末复习讲义P2",
+    "difficulty": "基础",
+    "explanation": "应使用空格，不用 Tab。",
+    "answer": false,
+    "id": "web-021"
+  },
+  {
+    "chapter": 1,
+    "type": "judge",
+    "topic": "Spring Boot启动和默认值",
+    "stem": "默认静态资源可以放在 classpath:/static/，正常配置下可直接通过浏览器访问。",
+    "source": "课时1 · 期末复习讲义P2",
+    "difficulty": "基础",
+    "explanation": "对应 src/main/resources/static/。",
+    "answer": true,
+    "id": "web-022"
+  },
+  {
+    "chapter": 1,
+    "type": "judge",
+    "topic": "Servlet原生组件",
+    "stem": "普通 @ComponentScan 可以无条件代替 @ServletComponentScan 来扫描注册所有 Servlet 原生组件。",
+    "source": "课时1 · 期末复习讲义P1",
+    "difficulty": "基础",
+    "explanation": "两者扫描对象和注册机制不同。",
+    "answer": false,
+    "id": "web-023"
+  },
+  {
+    "chapter": 1,
+    "type": "judge",
+    "topic": "Servlet原生组件",
+    "stem": "Servlet、Filter、Listener 是 Java Web 规范提供的原生组件。",
+    "source": "课时1 · 期末复习讲义P1",
+    "difficulty": "基础",
+    "explanation": "原生组件与Spring容器注解是不同的机制。",
+    "answer": true,
+    "id": "web-024"
+  },
+  {
+    "chapter": 1,
+    "type": "judge",
+    "topic": "起步依赖和自动配置",
+    "stem": "Spring Boot 的自动配置可以替代所有业务逻辑及必要的定制配置。",
+    "source": "课时1 · 期末复习讲义P3",
+    "difficulty": "基础",
+    "explanation": "自动配置提供条件化组件与默认配置，不负责业务逻辑。",
+    "answer": false,
+    "id": "web-025"
+  },
+  {
+    "chapter": 1,
+    "type": "short",
+    "topic": "起步依赖和自动配置",
+    "stem": "Spring Boot 如何减少 Web 项目搭建阶段的依赖引入与配置工作？分别解释起步依赖、自动配置的作用和共同好处。",
+    "source": "课时1 · 期末复习讲义P3",
+    "difficulty": "适中",
+    "explanation": "按照老师简答模板②的2+2+1组织，不能只写“方便”。\n参考答案：起步依赖集中组合并引入某类开发所需常用依赖（2分）；自动配置根据依赖及当前条件提供默认组件和配置，按需覆盖（2分）；减少依赖选择和重复配置，提高开发效率（1分）。",
+    "rubric": [
+      {
+        "text": "起步依赖把一类开发常用依赖组合、集中引入。",
+        "points": 2
+      },
+      {
+        "text": "自动配置根据依赖和已有Bean等条件提供默认配置，可按需求覆盖。",
+        "points": 2
+      },
+      {
+        "text": "简化搭建、减少重复配置并提高效率。",
+        "points": 1
+      }
+    ],
+    "id": "web-026"
+  },
+  {
+    "chapter": 1,
+    "type": "short",
+    "topic": "Servlet原生组件",
+    "stem": "简述 Servlet、Filter、Listener 三大原生组件的职责，并说明 Filter、Listener 各一个典型场景。",
+    "source": "课时1 · 期末复习讲义P1",
+    "difficulty": "适中",
+    "explanation": "三个职责与两个场景各1分；示例为依据核心考点自拟。\n参考答案：Servlet 接收处理请求、生成响应；Filter 在请求和响应前后进行过滤；Listener 监听应用、会话等生命周期事件；Filter 例：统一编码或登录校验；Listener 例：应用启动初始化或会话统计。",
+    "rubric": [
+      {
+        "text": "Servlet 接收和处理请求、产生响应。",
+        "points": 1
+      },
+      {
+        "text": "Filter 在请求/响应前后进行过滤。",
+        "points": 1
+      },
+      {
+        "text": "Listener 监听应用、会话等相关生命周期事件。",
+        "points": 1
+      },
+      {
+        "text": "Filter 例：统一编码或登录校验。",
+        "points": 1
+      },
+      {
+        "text": "Listener 例：应用启动初始化或会话统计。",
+        "points": 1
+      }
+    ],
+    "id": "web-027"
+  },
+  {
+    "chapter": 1,
+    "type": "short",
+    "topic": "外部配置",
+    "stem": "简述 Spring Boot 中 application.properties 和 application.yml 的主要区别，并以端口 9000 给出两种配置写法。",
+    "source": "课时1 · 期末复习讲义P2",
+    "difficulty": "适中",
+    "explanation": "两种文件都用于外部配置，同一配置键的含义相同。",
+    "rubric": [
+      {
+        "text": "properties 使用键=值，例如 server.port=9000。",
+        "points": 2
+      },
+      {
+        "text": "YAML 表达层次结构，server: 下一行空格缩进 port: 9000。",
+        "points": 2
+      },
+      {
+        "text": "YAML 使用空格缩进而非 Tab。",
+        "points": 1
+      }
+    ],
+    "id": "web-028"
+  },
+  {
+    "chapter": 2,
+    "type": "choice",
+    "topic": "HTTP映射注解",
+    "stem": "只希望 DELETE /items/{id} 由删除方法接收，应标注？",
+    "source": "课时2 · 期末复习讲义P4",
+    "difficulty": "基础",
+    "explanation": "专用请求映射与 HTTP 方法一一对应。",
+    "options": [
+      "@GetMapping",
+      "@PostMapping",
+      "@PutMapping",
+      "@DeleteMapping"
+    ],
+    "answer": 3,
+    "id": "web-029"
+  },
+  {
+    "chapter": 2,
+    "type": "choice",
+    "topic": "参数绑定",
+    "stem": "GET /students?grade=2 中的 grade 应优先使用哪个参数注解？",
+    "source": "课时2 · 期末复习讲义P4",
+    "difficulty": "基础",
+    "explanation": "问号后的查询参数。",
+    "options": [
+      "@PathVariable",
+      "@RequestParam",
+      "@RequestBody",
+      "@Bean"
+    ],
+    "answer": 1,
+    "id": "web-030"
+  },
+  {
+    "chapter": 2,
+    "type": "choice",
+    "topic": "HTTP映射注解",
+    "stem": "控制器类上已有 @RequestMapping(\"/items\")，方法用 @GetMapping(\"/{id}\")。请求路径应为？",
+    "source": "课时2 · 期末复习讲义P4",
+    "difficulty": "基础",
+    "explanation": "类级前缀与方法路径拼接，花括号为占位符。",
+    "options": [
+      "/items/items/7",
+      "/7",
+      "/items/7",
+      "/items?id=7"
+    ],
+    "answer": 2,
+    "id": "web-031"
+  },
+  {
+    "chapter": 2,
+    "type": "choice",
+    "topic": "Controller与响应",
+    "stem": "普通 @Controller 方法返回逻辑视图名 \"books\"，未加 @ResponseBody，通常由什么处理？",
+    "source": "课时2 · 期末复习讲义P4",
+    "difficulty": "基础",
+    "explanation": "HTML模板路径是视图流程。",
+    "options": [
+      "SqlSession",
+      "Filter 链强制返回 JSON",
+      "视图解析及渲染",
+      "Redis"
+    ],
+    "answer": 2,
+    "id": "web-032"
+  },
+  {
+    "chapter": 2,
+    "type": "choice",
+    "topic": "Thymeleaf属性",
+    "stem": "Thymeleaf 中希望按条件不成立才显示一个标签，宜使用？",
+    "source": "课时2 · 期末复习讲义P5",
+    "difficulty": "基础",
+    "explanation": "unless 与 if 的布尔判断相反。",
+    "options": [
+      "th:href",
+      "th:case",
+      "th:object",
+      "th:unless"
+    ],
+    "answer": 3,
+    "id": "web-033"
+  },
+  {
+    "chapter": 2,
+    "type": "choice",
+    "topic": "Thymeleaf表达式",
+    "stem": "读取 Model 中 student 的 name 属性，使用哪个标准表达式？",
+    "source": "课时2 · 期末复习讲义P5",
+    "difficulty": "基础",
+    "explanation": "变量表达式读取上下文对象属性。",
+    "options": [
+      "@{student.name}",
+      "${student.name}",
+      "~{student.name}",
+      "#{student.name}"
+    ],
+    "answer": 1,
+    "id": "web-034"
+  },
+  {
+    "chapter": 2,
+    "type": "choice",
+    "topic": "Thymeleaf属性",
+    "stem": "希望 Thymeleaf 动态生成跳转链接，应该使用哪个属性？",
+    "source": "课时2 · 期末复习讲义P5",
+    "difficulty": "基础",
+    "explanation": "th:href 设置链接地址；可配合 @{...} 生成 URL。",
+    "options": [
+      "th:href",
+      "th:each",
+      "th:utext",
+      "th:if"
+    ],
+    "answer": 0,
+    "id": "web-035"
+  },
+  {
+    "chapter": 2,
+    "type": "choice",
+    "topic": "参数绑定",
+    "stem": "现有 GET /books?status=0，希望 status 可缺失且能区分缺失与传 0。哪个签名最合适？",
+    "source": "课时2 · 期末复习讲义P4",
+    "difficulty": "适中",
+    "explanation": "可选查询参数用 @RequestParam(required=false)，Integer 可保存 null，0 为有效值。",
+    "options": [
+      "@RequestParam(\"status\") int status",
+      "@PathVariable(\"status\") Integer status",
+      "@RequestParam(value=\"status\", required=false) Integer status",
+      "@Param(\"status\") Long status"
+    ],
+    "answer": 2,
+    "id": "web-036"
+  },
+  {
+    "chapter": 2,
+    "type": "choice",
+    "topic": "Thymeleaf表达式",
+    "stem": "模板希望生成含查询参数 id=1 的 URL，正确的 Thymeleaf 链接表达式是（ ）。",
+    "source": "课时2 · 期末复习讲义P5",
+    "difficulty": "基础",
+    "explanation": "@{...} 是链接表达式。",
+    "options": [
+      "${/books/detail(id=1)}",
+      "*{/books/detail(id=1)}",
+      "#{/books/detail(id=1)}",
+      "@{/books/detail(id=1)}"
+    ],
+    "answer": 3,
+    "id": "web-037"
+  },
+  {
+    "chapter": 2,
+    "type": "fill",
+    "topic": "Controller与响应",
+    "stem": "让类中方法返回值直接写入响应体（对象通常序列化成 JSON），类上使用组合注解 ______。",
+    "source": "课时2 · 期末复习讲义P4",
+    "difficulty": "基础",
+    "explanation": "组合 Controller 和 ResponseBody。",
+    "answer": [
+      "@RestController"
+    ],
+    "id": "web-038"
+  },
+  {
+    "chapter": 2,
+    "type": "fill",
+    "topic": "参数绑定",
+    "stem": "Mapper 接口方法 find(@Param(\"courseId\") Long id) 中，XML 绑定该参数值的完整表达式为 ______。",
+    "source": "课时2 · 期末复习讲义P4",
+    "difficulty": "基础",
+    "explanation": "使用 @Param 指定的名称，而非一定使用 Java 形参名。",
+    "answer": [
+      "#{courseId}"
+    ],
+    "id": "web-039"
+  },
+  {
+    "chapter": 2,
+    "type": "fill",
+    "topic": "参数绑定",
+    "stem": "URL /orders/{orderNo} 的路径变量绑定至形参 String no，显式完整注解 ______。",
+    "source": "课时2 · 期末复习讲义P4",
+    "difficulty": "基础",
+    "explanation": "名称和占位符一致。",
+    "answer": [
+      "@PathVariable(\"orderNo\")"
+    ],
+    "id": "web-040"
+  },
+  {
+    "chapter": 2,
+    "type": "fill",
+    "topic": "参数绑定",
+    "stem": "要让 @RequestParam 的参数可以省略，应设置属性 ______。",
+    "source": "课时2 · 期末复习讲义P4",
+    "difficulty": "基础",
+    "explanation": "required 默认 true。",
+    "answer": [
+      "required=false"
+    ],
+    "id": "web-041"
+  },
+  {
+    "chapter": 2,
+    "type": "fill",
+    "topic": "Thymeleaf属性",
+    "stem": "要在模板里遍历 products 集合，写出对应属性名 ______。",
+    "source": "课时2 · 期末复习讲义P5",
+    "difficulty": "基础",
+    "explanation": "例如 th:each=\"p : ${products}\"。",
+    "answer": [
+      "th:each"
+    ],
+    "id": "web-042"
+  },
+  {
+    "chapter": 2,
+    "type": "fill",
+    "topic": "Thymeleaf属性",
+    "stem": "输出用户输入为普通文本并转义其中 HTML 特殊字符，写属性名 ______。",
+    "source": "课时2 · 期末复习讲义P5",
+    "difficulty": "基础",
+    "explanation": "有别于不转义的 th:utext。",
+    "answer": [
+      "th:text"
+    ],
+    "id": "web-043"
+  },
+  {
+    "chapter": 2,
+    "type": "fill",
+    "topic": "Thymeleaf表达式",
+    "stem": "已经通过 th:object=\"${book}\" 绑定对象，读取 title 的选择表达式 ______。",
+    "source": "课时2 · 期末复习讲义P5",
+    "difficulty": "基础",
+    "explanation": "星号代表绑定对象。",
+    "answer": [
+      "*{title}"
+    ],
+    "id": "web-044"
+  },
+  {
+    "chapter": 2,
+    "type": "fill",
+    "topic": "Model与模板渲染",
+    "stem": "使用默认 Thymeleaf 配置，逻辑视图名 \"book-list\" 对应 resources/______/book-list.html（只填目录名）。",
+    "source": "课时2 · 期末复习讲义P5",
+    "difficulty": "基础",
+    "explanation": "默认视图文件目录为 resources/templates/。",
+    "answer": [
+      "templates"
+    ],
+    "id": "web-045"
+  },
+  {
+    "chapter": 2,
+    "type": "fill",
+    "topic": "Controller与响应",
+    "stem": "只让普通 @Controller 的某个处理方法直接返回响应体，可以在该方法上添加完整注解 ______。",
+    "source": "课时2 · 期末复习讲义P4",
+    "difficulty": "基础",
+    "explanation": "@ResponseBody 将方法返回值写入 HTTP 响应体。",
+    "answer": [
+      "@ResponseBody"
+    ],
+    "id": "web-046"
+  },
+  {
+    "chapter": 2,
+    "type": "judge",
+    "topic": "Controller与响应",
+    "stem": "带 @RestController 的方法返回字符串时，一定会查找同名 HTML 模板。",
+    "source": "课时2 · 期末复习讲义P4",
+    "difficulty": "基础",
+    "explanation": "默认写入响应体。",
+    "answer": false,
+    "id": "web-047"
+  },
+  {
+    "chapter": 2,
+    "type": "judge",
+    "topic": "参数绑定",
+    "stem": "默认必填的 @RequestParam 所指定参数未提供，通常会产生 400 响应。",
+    "source": "课时2 · 期末复习讲义P4",
+    "difficulty": "基础",
+    "explanation": "缺少必填参数导致请求绑定失败。",
+    "answer": true,
+    "id": "web-048"
+  },
+  {
+    "chapter": 2,
+    "type": "judge",
+    "topic": "Thymeleaf表达式",
+    "stem": "Thymeleaf 中 #{welcome} 属于消息表达式，可从配置的消息资源读取国际化文本。",
+    "source": "课时2 · 期末复习讲义P5",
+    "difficulty": "基础",
+    "explanation": "消息表达式与 MyBatis 同形参数占位不同。",
+    "answer": true,
+    "id": "web-049"
+  },
+  {
+    "chapter": 2,
+    "type": "judge",
+    "topic": "Thymeleaf属性",
+    "stem": "用 th:utext 展示不可信用户输入会自动转义所有 HTML，所以与 th:text 一样安全。",
+    "source": "课时2 · 期末复习讲义P5",
+    "difficulty": "基础",
+    "explanation": "utext 不转义，可能形成 XSS。",
+    "answer": false,
+    "id": "web-050"
+  },
+  {
+    "chapter": 2,
+    "type": "judge",
+    "topic": "参数绑定",
+    "stem": "@Param 是 Spring MVC 的路径变量绑定注解，可直接从 HTTP 请求 URL 中取 id。",
+    "source": "课时2 · 期末复习讲义P4",
+    "difficulty": "基础",
+    "explanation": "@Param 用在 MyBatis Mapper 接口中给 SQL 参数命名；路径绑定用 @PathVariable。",
+    "answer": false,
+    "id": "web-051"
+  },
+  {
+    "chapter": 2,
+    "type": "judge",
+    "topic": "Model与模板渲染",
+    "stem": "控制器执行 model.addAttribute(\"books\", list) 后，模板通常用 ${books} 读取该集合。",
+    "source": "课时2 · 期末复习讲义P5",
+    "difficulty": "基础",
+    "explanation": "模型属性名必须与模板上下文引用一致。",
+    "answer": true,
+    "id": "web-052"
+  },
+  {
+    "chapter": 2,
+    "type": "short",
+    "topic": "HTTP映射与路径取参",
+    "stem": "浏览器访问 GET /courses/42。写一个控制器方法的映射注解、路径和形参，从 URL 取出 42；假设类上没有公共路径前缀、返回 Course。 假设 service.find(id) 已定义。",
+    "source": "课时2 · 期末复习讲义P4",
+    "difficulty": "适中",
+    "explanation": "注解 @、路径双引号、成对 {}、变量名一致、形参类型合理。\n参考答案：@GetMapping(\"/courses/{id}\")\npublic Course find(@PathVariable(\"id\") Long id) {\n    return service.find(id);\n}",
+    "rubric": [
+      {
+        "text": "@GetMapping(\"/courses/{id}\")，GET限定及完整路由。",
+        "points": 2
+      },
+      {
+        "text": "@PathVariable(\"id\") Long id，变量名正确。",
+        "points": 2
+      },
+      {
+        "text": "返回 service.find(id)；代码结构正确。",
+        "points": 1
+      }
+    ],
+    "id": "web-053"
+  },
+  {
+    "chapter": 2,
+    "type": "short",
+    "topic": "Model与模板渲染",
+    "stem": "某 Controller 需要返回 templates/course-list.html 并把 List<Course> courses 交给模板。写出类上注解、处理方法的核心代码和模板遍历片段（假设 service.list() 已实现）。",
+    "source": "课时2 · 期末复习讲义P5",
+    "difficulty": "适中",
+    "explanation": "使用 @Controller（类上，1分）、Model 参数及 addAttribute（1分）、逻辑视图名（1分）、th:each及同名集合（1分）、th:text（1分）。\n参考答案：@Controller // 类上注解；下面是方法\n@GetMapping(\"/courses/list\")\npublic String list(Model model) {\n    model.addAttribute(\"courses\", service.list());\n    return \"course-list\";\n}\n<tr th:each=\"c : ${courses}\">\n  <td th:text=\"${c.name}\"></td>\n</tr>",
+    "rubric": [
+      {
+        "text": "类上 @Controller。",
+        "points": 1
+      },
+      {
+        "text": "Model 参数，model.addAttribute(\"courses\", service.list())。",
+        "points": 1
+      },
+      {
+        "text": "返回逻辑视图名 \"course-list\"。",
+        "points": 1
+      },
+      {
+        "text": "模板 th:each=\"c : ${courses}\"。",
+        "points": 1
+      },
+      {
+        "text": "th:text=\"${c.name}\"，正确显示课程名称。",
+        "points": 1
+      }
+    ],
+    "id": "web-054"
+  },
+  {
+    "chapter": 2,
+    "type": "short",
+    "topic": "参数绑定",
+    "stem": "区分 @PathVariable、@RequestParam 和 @Param 的用途，并以参数名 id 为例。",
+    "source": "课时2 · 期末复习讲义P4",
+    "difficulty": "适中",
+    "explanation": "前两者属于Spring MVC，第三个属于MyBatis。",
+    "rubric": [
+      {
+        "text": "@PathVariable：绑定URL路径占位符，如 /books/{id}。",
+        "points": 2
+      },
+      {
+        "text": "@RequestParam：绑定查询串或表单参数，如 /books?id=3。",
+        "points": 2
+      },
+      {
+        "text": "@Param：为Mapper参数起名，用于SQL中的 #{id}，不负责HTTP。",
+        "points": 1
+      }
+    ],
+    "id": "web-055"
+  },
+  {
+    "chapter": 3,
+    "type": "choice",
+    "topic": "MyBatis核心对象",
+    "stem": "原生 MyBatis 中，构建 SqlSessionFactory 的对象是？",
+    "source": "课时3 · 期末复习讲义P6",
+    "difficulty": "基础",
+    "explanation": "Builder.build 生成工厂。",
+    "options": [
+      "SqlSession",
+      "HttpSession",
+      "SqlSessionFactoryBuilder",
+      "ResultSet"
+    ],
+    "answer": 2,
+    "id": "web-056"
+  },
+  {
+    "chapter": 3,
+    "type": "choice",
+    "topic": "MyBatis核心对象",
+    "stem": "需要执行已映射的单条查询语句（最多返回一条），宜调用 SqlSession 的？",
+    "source": "课时3 · 期末复习讲义P6",
+    "difficulty": "基础",
+    "explanation": "selectOne 返回单条对象。",
+    "options": [
+      "update()",
+      "selectOne()",
+      "selectList()",
+      "delete()"
+    ],
+    "answer": 1,
+    "id": "web-057"
+  },
+  {
+    "chapter": 3,
+    "type": "choice",
+    "topic": "MyBatis核心配置",
+    "stem": "在 <typeAliases> 中为 com.demo.Book 起别名 Book，具体子元素是什么？",
+    "source": "课时3 · 期末复习讲义P7",
+    "difficulty": "基础",
+    "explanation": "注意外层 typeAliases 复数，子元素 typeAlias 单数；alias 为别名，type 为全限定类名。",
+    "options": [
+      "<typeAlias>",
+      "<select>",
+      "<environment>",
+      "<settings>"
+    ],
+    "answer": 0,
+    "id": "web-058"
+  },
+  {
+    "chapter": 3,
+    "type": "choice",
+    "topic": "MyBatis核心配置",
+    "stem": "核心配置中，负责加载 Mapper XML 的父元素是？",
+    "source": "课时3 · 期末复习讲义P7",
+    "difficulty": "基础",
+    "explanation": "mappers 负责引入映射。",
+    "options": [
+      "<mappers>",
+      "<set>",
+      "<insert>",
+      "<resultMap>"
+    ],
+    "answer": 0,
+    "id": "web-059"
+  },
+  {
+    "chapter": 3,
+    "type": "choice",
+    "topic": "Mapper绑定规则",
+    "stem": "Mapper 接口和 XML 绑定时，XML 根元素的 namespace 通常为？",
+    "source": "课时3 · 期末复习讲义P8",
+    "difficulty": "基础",
+    "explanation": "与语句 id 联合定位。",
+    "options": [
+      "数据库名称",
+      "实体类简单名",
+      "Mapper 接口全限定名",
+      "SQL 语句的列名"
+    ],
+    "answer": 2,
+    "id": "web-060"
+  },
+  {
+    "chapter": 3,
+    "type": "choice",
+    "topic": "结果映射",
+    "stem": "select 返回 List<Employee>，用 resultType 时应指定？",
+    "source": "课时3 · 期末复习讲义P8",
+    "difficulty": "基础",
+    "explanation": "resultType 是列表中每条记录的对象类型。",
+    "options": [
+      "java.util.List",
+      "Employee 的全限定名或别名",
+      "int",
+      "JDBC"
+    ],
+    "answer": 1,
+    "id": "web-061"
+  },
+  {
+    "chapter": 3,
+    "type": "choice",
+    "topic": "MyBatis核心配置",
+    "stem": "下面哪个 XML 根元素属于 MyBatis 核心配置文件，而不是 Mapper 映射文件？",
+    "source": "课时3 · 期末复习讲义P7",
+    "difficulty": "基础",
+    "explanation": "核心配置根为 configuration，Mapper XML 根为 mapper。",
+    "options": [
+      "<mapper>",
+      "<configuration>",
+      "<select>",
+      "<typeAlias>"
+    ],
+    "answer": 1,
+    "id": "web-062"
+  },
+  {
+    "chapter": 3,
+    "type": "choice",
+    "topic": "SQL参数绑定",
+    "stem": "对普通用户输入绑定 SQL 参数时，推荐哪种写法？",
+    "source": "课时3 · 期末复习讲义P8",
+    "difficulty": "基础",
+    "explanation": "#{} 绑定为参数，避免直接拼接用户输入。",
+    "options": [
+      "#{name}",
+      "${name}",
+      "name",
+      "@name"
+    ],
+    "answer": 0,
+    "id": "web-063"
+  },
+  {
+    "chapter": 3,
+    "type": "choice",
+    "topic": "MyBatis核心对象",
+    "stem": "Mapper XML 中某查询可能返回多条记录，应使用哪个 SqlSession 方法？",
+    "source": "课时3 · 期末复习讲义P6",
+    "difficulty": "基础",
+    "explanation": "selectList() 返回查询集合。",
+    "options": [
+      "selectList()",
+      "selectOne()",
+      "close()",
+      "commit()"
+    ],
+    "answer": 0,
+    "id": "web-064"
+  },
+  {
+    "chapter": 3,
+    "type": "choice",
+    "topic": "结果映射",
+    "stem": "将数据库列 book_title 显式映射至 Java 属性 title，应写哪一项？",
+    "source": "课时3 · 期末复习讲义P8",
+    "difficulty": "适中",
+    "explanation": "property 是 Java 属性名，column 是数据库列名。",
+    "options": [
+      "<result property=\"book_title\" column=\"title\"/>",
+      "<result property=\"title\" column=\"book_title\"/>",
+      "<id resultType=\"book_title\"/>",
+      "<select property=\"title\" column=\"book_title\"/>"
+    ],
+    "answer": 1,
+    "id": "web-065"
+  },
+  {
+    "chapter": 3,
+    "type": "fill",
+    "topic": "MyBatis核心配置",
+    "stem": "<typeAlias alias=\"Book\" ______=\"com.shop.domain.Book\"/> 中空白处应填写哪个属性名？",
+    "source": "课时3 · 期末复习讲义P7",
+    "difficulty": "基础",
+    "explanation": "type 指全限定类名，alias 指别名。",
+    "answer": [
+      "type"
+    ],
+    "id": "web-066"
+  },
+  {
+    "chapter": 3,
+    "type": "fill",
+    "topic": "MyBatis核心对象",
+    "stem": "原生 MyBatis 中，工厂创建会话调用的方法名为 ______（含括号）。",
+    "source": "课时3 · 期末复习讲义P6",
+    "difficulty": "基础",
+    "explanation": "注意不是 SqlSession 自己创建会话。",
+    "answer": [
+      "openSession()"
+    ],
+    "id": "web-067"
+  },
+  {
+    "chapter": 3,
+    "type": "fill",
+    "topic": "事务与资源释放",
+    "stem": "手动管理事务且本次修改确认成功，要调用 SqlSession 的 ______。",
+    "source": "课时3 · 期末复习讲义P6",
+    "difficulty": "基础",
+    "explanation": "提交到数据库。",
+    "answer": [
+      "commit()"
+    ],
+    "id": "web-068"
+  },
+  {
+    "chapter": 3,
+    "type": "fill",
+    "topic": "事务与资源释放",
+    "stem": "原生 MyBatis 手动事务执行失败，撤销未提交的修改时应调用 ______（含括号）。",
+    "source": "课时3 · 期末复习讲义P6",
+    "difficulty": "基础",
+    "explanation": "rollback() 撤销当前未提交事务的修改。",
+    "answer": [
+      "rollback()"
+    ],
+    "id": "web-069"
+  },
+  {
+    "chapter": 3,
+    "type": "fill",
+    "topic": "事务与资源释放",
+    "stem": "原生 MyBatis 会话使用完毕，应调用 ______ 释放它的资源（含括号）。",
+    "source": "课时3 · 期末复习讲义P6",
+    "difficulty": "基础",
+    "explanation": "close() 关闭 SqlSession 会话。",
+    "answer": [
+      "close()"
+    ],
+    "id": "web-070"
+  },
+  {
+    "chapter": 3,
+    "type": "fill",
+    "topic": "Mapper操作注解",
+    "stem": "直接在 Mapper 方法上声明修改数据的 SQL，使用注解 ______。",
+    "source": "课时3 · 期末复习讲义P7",
+    "difficulty": "基础",
+    "explanation": "对应 SQL UPDATE。",
+    "answer": [
+      "@Update"
+    ],
+    "id": "web-071"
+  },
+  {
+    "chapter": 3,
+    "type": "fill",
+    "topic": "MyBatis核心配置",
+    "stem": "引入名为 config/db.properties 的外部配置，XML 为 <______ resource=\"config/db.properties\"/>。",
+    "source": "课时3 · 期末复习讲义P7",
+    "difficulty": "基础",
+    "explanation": "核心配置的属性加载元素。",
+    "answer": [
+      "properties"
+    ],
+    "id": "web-072"
+  },
+  {
+    "chapter": 3,
+    "type": "fill",
+    "topic": "MyBatis核心配置",
+    "stem": "<dataSource type=\"POOLED\"> 中 POOLED 表示使用数据库连接 ______。",
+    "source": "课时3 · 期末复习讲义P7",
+    "difficulty": "基础",
+    "explanation": "池化数据源可复用连接。",
+    "answer": [
+      "池",
+      "连接池"
+    ],
+    "id": "web-073"
+  },
+  {
+    "chapter": 3,
+    "type": "fill",
+    "topic": "结果映射",
+    "stem": "数据库列与 Java 属性不同且需显式指定映射，定义的 XML 元素名为 ______。",
+    "source": "课时3 · 期末复习讲义P8",
+    "difficulty": "基础",
+    "explanation": "注意 M 大写。",
+    "answer": [
+      "resultMap"
+    ],
+    "id": "web-074"
+  },
+  {
+    "chapter": 3,
+    "type": "fill",
+    "topic": "MyBatis核心配置",
+    "stem": "<transactionManager type=\"______\"/> 表示使用 JDBC 事务管理（填 type 值）。",
+    "source": "课时3 · 期末复习讲义P7",
+    "difficulty": "基础",
+    "explanation": "核心配置的 transactionManager 可以使用 JDBC 管理事务。",
+    "answer": [
+      "JDBC"
+    ],
+    "id": "web-075"
+  },
+  {
+    "chapter": 3,
+    "type": "fill",
+    "topic": "Mapper操作注解",
+    "stem": "在 Mapper 接口方法中用注解声明 INSERT 语句，应填写完整注解名 ______。",
+    "source": "课时3 · 期末复习讲义P7",
+    "difficulty": "基础",
+    "explanation": "@Insert 对应 INSERT，@Select/@Update/@Delete 对应其他操作。",
+    "answer": [
+      "@Insert"
+    ],
+    "id": "web-076"
+  },
+  {
+    "chapter": 3,
+    "type": "fill",
+    "topic": "SQL参数绑定",
+    "stem": "在常规业务值传参中，MyBatis 的 ______ 表达式会将 id 绑定成预编译参数（完整填写）。",
+    "source": "课时3 · 期末复习讲义P8",
+    "difficulty": "基础",
+    "explanation": "#{id} 由PreparedStatement绑定值，与 ${id} 文本替换不同。",
+    "answer": [
+      "#{id}"
+    ],
+    "id": "web-077"
+  },
+  {
+    "chapter": 3,
+    "type": "judge",
+    "topic": "MyBatis核心对象",
+    "stem": "原生 MyBatis 中，SqlSessionFactory 的 openSession() 方法用于建立新的 SqlSession 会话。",
+    "source": "课时3 · 期末复习讲义P6",
+    "difficulty": "基础",
+    "explanation": "工厂创建会话。",
+    "answer": true,
+    "id": "web-078"
+  },
+  {
+    "chapter": 3,
+    "type": "judge",
+    "topic": "Mapper绑定规则",
+    "stem": "使用 Mapper 接口绑定时，MyBatis 能提供动态代理，通常无需手写每个接口实现类。",
+    "source": "课时3 · 期末复习讲义P8",
+    "difficulty": "基础",
+    "explanation": "getMapper 获取代理。",
+    "answer": true,
+    "id": "web-079"
+  },
+  {
+    "chapter": 3,
+    "type": "judge",
+    "topic": "结果映射",
+    "stem": "同一个 select 标签可以同时使用 resultType 和 resultMap 指定返回方式。",
+    "source": "课时3 · 期末复习讲义P8",
+    "difficulty": "基础",
+    "explanation": "二者选其一。",
+    "answer": false,
+    "id": "web-080"
+  },
+  {
+    "chapter": 3,
+    "type": "judge",
+    "topic": "MyBatis定位",
+    "stem": "普通 MyBatis 使用之后，所有业务都无需编写 SQL。",
+    "source": "课时3 · 期末复习讲义P6",
+    "difficulty": "基础",
+    "explanation": "仍需定义业务 SQL；MyBatis 是映射框架。",
+    "answer": false,
+    "id": "web-081"
+  },
+  {
+    "chapter": 3,
+    "type": "judge",
+    "topic": "事务与资源释放",
+    "stem": "原生 MyBatis 的无参 SqlSessionFactory.openSession() 默认以自动提交方式创建会话。",
+    "source": "课时3 · 期末复习讲义P6",
+    "difficulty": "基础",
+    "explanation": "无参调用默认非自动提交，写操作成功后通常手动 commit()。",
+    "answer": false,
+    "id": "web-082"
+  },
+  {
+    "chapter": 3,
+    "type": "judge",
+    "topic": "SQL参数绑定",
+    "stem": "普通不可信用户输入可直接通过 MyBatis 的 ${name} 拼入 SQL，与 #{name} 同样安全。",
+    "source": "课时3 · 期末复习讲义P8",
+    "difficulty": "基础",
+    "explanation": "${} 是文本替换，未经校验存在 SQL 注入风险。",
+    "answer": false,
+    "id": "web-083"
+  },
+  {
+    "chapter": 3,
+    "type": "short",
+    "topic": "SSM分工",
+    "stem": "公司采用 SSM 框架开发图书管理系统。写出 SSM 三个框架的完整名称及各自职责。",
+    "source": "课时3 · 期末复习讲义P6",
+    "difficulty": "适中",
+    "explanation": "按老师简答模板③，2+2+1。\n参考答案：Spring：管理容器中的对象及依赖关系，通过依赖注入装配 Bean，支持事务（2分）；Spring MVC：处理 Web 请求、参数绑定与响应（2分）；MyBatis：持久层框架，执行 SQL、绑定参数、映射结果（1分）。",
+    "rubric": [
+      {
+        "text": "Spring：管理容器对象及依赖，依赖注入并支持事务。",
+        "points": 2
+      },
+      {
+        "text": "Spring MVC：Web层接收请求，绑定参数并响应。",
+        "points": 2
+      },
+      {
+        "text": "MyBatis：持久层执行SQL、参数绑定及结果映射。",
+        "points": 1
+      }
+    ],
+    "id": "web-084"
+  },
+  {
+    "chapter": 3,
+    "type": "short",
+    "topic": "MyBatis与JDBC",
+    "stem": "与直接使用 JDBC 相比，MyBatis 在 SQL 管理、参数设置和结果映射方面分别有什么优势？说明带来的开发好处。",
+    "source": "课时3 · 期末复习讲义P6",
+    "difficulty": "适中",
+    "explanation": "按老师简答模板④，2+1+1+1。\n参考答案：SQL 与 Java 业务代码分开管理（XML 或注解，2分）；框架自动绑定参数（1分）；按 resultType 或 resultMap 自动映射结果（1分）；减少重复代码、方便维护（1分）。",
+    "rubric": [
+      {
+        "text": "SQL 与业务代码分离，以XML或注解管理。",
+        "points": 2
+      },
+      {
+        "text": "自动设置输入参数。",
+        "points": 1
+      },
+      {
+        "text": "resultType/resultMap 自动映射查询结果。",
+        "points": 1
+      },
+      {
+        "text": "减少重复代码、提高维护效率。",
+        "points": 1
+      }
+    ],
+    "id": "web-085"
+  },
+  {
+    "chapter": 3,
+    "type": "short",
+    "topic": "Mapper绑定规则",
+    "stem": "简述 MyBatis Mapper 接口与 XML 的绑定规则，解释为什么一般不必手写接口实现类。",
+    "source": "课时3 · 期末复习讲义P8",
+    "difficulty": "适中",
+    "explanation": "按老师简答模板⑤，2+2+1；不要把 namespace 写成实体类名。\n参考答案：namespace 为对应 Mapper 接口的全限定名（2分）；SQL 元素 id 与接口方法名一致（2分）；MyBatis 生成动态代理，按接口名与方法名查找并执行 SQL（1分）。",
+    "rubric": [
+      {
+        "text": "namespace 是Mapper接口全限定类名。",
+        "points": 2
+      },
+      {
+        "text": "SQL元素id 与接口方法名一致。",
+        "points": 2
+      },
+      {
+        "text": "MyBatis提供动态代理，无需手写实现类。",
+        "points": 1
+      }
+    ],
+    "id": "web-086"
+  },
+  {
+    "chapter": 3,
+    "type": "short",
+    "topic": "MyBatis核心对象",
+    "stem": "简述原生 MyBatis 从读取核心配置到执行一条更新 SQL、提交并结束会话的主要过程。",
+    "source": "课时3 · 期末复习讲义P6",
+    "difficulty": "适中",
+    "explanation": "工厂开会话、会话执行SQL、改完要提交、用完关闭。",
+    "rubric": [
+      {
+        "text": "读取 mybatis-config.xml；SqlSessionFactoryBuilder.build() 创建工厂。",
+        "points": 1
+      },
+      {
+        "text": "SqlSessionFactory.openSession() 打开会话。",
+        "points": 1
+      },
+      {
+        "text": "通过 update() 或 getMapper() 获得代理并执行更新。",
+        "points": 1
+      },
+      {
+        "text": "成功后 commit()；失败 rollback()（手动事务）。",
+        "points": 1
+      },
+      {
+        "text": "会话结束调用 close() 释放资源。",
+        "points": 1
+      }
+    ],
+    "id": "web-087"
+  },
+  {
+    "chapter": 4,
+    "type": "choice",
+    "topic": "动态SQL标签",
+    "stem": "查询条件中只有 title 非空时才拼接该筛选片段，应选什么元素？",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT第36–44页",
+    "difficulty": "基础",
+    "explanation": "if 由 test 判断是否生成内部片段。",
+    "options": [
+      "<set>",
+      "<if>",
+      "<foreach>",
+      "<result>"
+    ],
+    "answer": 1,
+    "id": "web-088"
+  },
+  {
+    "chapter": 4,
+    "type": "choice",
+    "topic": "动态SQL标签",
+    "stem": "组合多个可选筛选条件，希望自动加 WHERE 并去掉开头 AND，应选？",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT第36–44页",
+    "difficulty": "基础",
+    "explanation": "where 仅在内部有有效条件时输出 WHERE。",
+    "options": [
+      "<where>",
+      "<set>",
+      "<sql>",
+      "<select>"
+    ],
+    "answer": 0,
+    "id": "web-089"
+  },
+  {
+    "chapter": 4,
+    "type": "choice",
+    "topic": "动态SQL标签",
+    "stem": "动态修改字段后需要自动删除末尾多余逗号，选哪个元素？",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT第36–44页",
+    "difficulty": "基础",
+    "explanation": "set 也会添加 SET。",
+    "options": [
+      "<where>",
+      "<include>",
+      "<set>",
+      "<mapper>"
+    ],
+    "answer": 2,
+    "id": "web-090"
+  },
+  {
+    "chapter": 4,
+    "type": "choice",
+    "topic": "动态SQL标签",
+    "stem": "把 List<Long> 中的元素逐个绑定为 IN 查询参数，应用哪个标签？",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT第36–44页",
+    "difficulty": "基础",
+    "explanation": "foreach 遍历集合生成参数序列。",
+    "options": [
+      "<otherwise>",
+      "<resultMap>",
+      "<if>",
+      "<foreach>"
+    ],
+    "answer": 3,
+    "id": "web-091"
+  },
+  {
+    "chapter": 4,
+    "type": "choice",
+    "topic": "动态SQL标签",
+    "stem": "按编号、名称、默认条件三者优先级只选其中一支，适合哪种结构？",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT第36–44页",
+    "difficulty": "基础",
+    "explanation": "choose 选第一个成立的分支；否则走 otherwise。教师 PPT 作为补充辨认。",
+    "options": [
+      "<choose> 配合 <when> 和 <otherwise>",
+      "独立 if",
+      "<set>",
+      "<include>"
+    ],
+    "answer": 0,
+    "id": "web-092"
+  },
+  {
+    "chapter": 4,
+    "type": "choice",
+    "topic": "SQL条件与事务",
+    "stem": "条件 WHERE score >= 60 选出哪些记录？",
+    "source": "课时4 · 期末复习讲义P10；教师期末复习PPT第36–44页",
+    "difficulty": "基础",
+    "explanation": ">= 包含等于。",
+    "options": [
+      "只大于60",
+      "大于或等于60",
+      "小于60",
+      "不等于60"
+    ],
+    "answer": 1,
+    "id": "web-093"
+  },
+  {
+    "chapter": 4,
+    "type": "choice",
+    "topic": "动态SQL标签",
+    "stem": "可选查询条件为 Integer status，要求传 0 时也拼接条件，最适合哪个 test 表达式？",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT第36–44页",
+    "difficulty": "适中",
+    "explanation": "只判 null 即可，0 是合法状态值。",
+    "options": [
+      "status != null and status != 0",
+      "status != null",
+      "status == null",
+      "status == 1"
+    ],
+    "answer": 1,
+    "id": "web-094"
+  },
+  {
+    "chapter": 4,
+    "type": "choice",
+    "topic": "foreach集合遍历",
+    "stem": "foreach 生成 id IN (?,?,?) 时，负责在相邻参数之间插入逗号的属性是（ ）。",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT第36–44页",
+    "difficulty": "基础",
+    "explanation": "separator 设置相邻元素间分隔符。",
+    "options": [
+      "collection",
+      "item",
+      "separator",
+      "close"
+    ],
+    "answer": 2,
+    "id": "web-095"
+  },
+  {
+    "chapter": 4,
+    "type": "fill",
+    "topic": "动态SQL标签",
+    "stem": "MyBatis <if> 标签中编写判断表达式的属性名是 ______。",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT第36–44页",
+    "difficulty": "基础",
+    "explanation": "例如 test=\"name != null\"。",
+    "answer": [
+      "test"
+    ],
+    "id": "web-096"
+  },
+  {
+    "chapter": 4,
+    "type": "fill",
+    "topic": "foreach集合遍历",
+    "stem": "Mapper 参数 @Param(\"codes\") List<Long> ids，遍历时 foreach 的 collection 属性应取值 ______。",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT第36–44页",
+    "difficulty": "基础",
+    "explanation": "collection 对应集合的显式参数名；item 是单个元素。",
+    "answer": [
+      "codes"
+    ],
+    "id": "web-097"
+  },
+  {
+    "chapter": 4,
+    "type": "fill",
+    "topic": "foreach集合遍历",
+    "stem": "foreach 需要用逗号分隔各项，其属性完整写法为 ______。",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT第36–44页",
+    "difficulty": "基础",
+    "explanation": "仅在相邻项之间生成分隔符。",
+    "answer": [
+      "separator=\",\""
+    ],
+    "id": "web-098"
+  },
+  {
+    "chapter": 4,
+    "type": "fill",
+    "topic": "SQL条件与事务",
+    "stem": "为了仅更新 id=9 的设备，UPDATE 语句中应使用 ______ id=9 限定目标。",
+    "source": "课时4 · 期末复习讲义P10；教师期末复习PPT第36–44页",
+    "difficulty": "基础",
+    "explanation": "WHERE 指定更新目标行，不可漏掉。",
+    "answer": [
+      "WHERE",
+      "where"
+    ],
+    "id": "web-099"
+  },
+  {
+    "chapter": 4,
+    "type": "fill",
+    "topic": "三层架构",
+    "stem": "在常见三层架构中，Controller 接收请求后，通常先调用 ______ 层进行业务处理。",
+    "source": "课时4 · 期末复习讲义P10；教师期末复习PPT第36–44页",
+    "difficulty": "基础",
+    "explanation": "Service 调用 Mapper 执行数据库操作。",
+    "answer": [
+      "Service",
+      "service",
+      "业务",
+      "业务逻辑"
+    ],
+    "id": "web-100"
+  },
+  {
+    "chapter": 4,
+    "type": "fill",
+    "topic": "动态SQL标签",
+    "stem": "MyBatis <if> 的 test 属性中使用的对象访问表达式语言简称 ______。",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT第36–44页",
+    "difficulty": "基础",
+    "explanation": "test 是 OGNL 表达式。",
+    "answer": [
+      "OGNL",
+      "ognl"
+    ],
+    "id": "web-101"
+  },
+  {
+    "chapter": 4,
+    "type": "fill",
+    "topic": "foreach集合遍历",
+    "stem": "<foreach collection=\"ids\" item=\"id\"> 中，item 属性表示集合中每次遍历的 ______ 的名称。",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT第36–44页",
+    "difficulty": "基础",
+    "explanation": "item 给当前遍历元素命名。",
+    "answer": [
+      "元素",
+      "当前元素",
+      "每个元素"
+    ],
+    "id": "web-102"
+  },
+  {
+    "chapter": 4,
+    "type": "judge",
+    "topic": "动态SQL标签",
+    "stem": "<where> 内部没有有效条件时，不会留下一个单独的 WHERE。",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT第36–44页",
+    "difficulty": "基础",
+    "explanation": "因此可选条件全未提供时可查询全部。",
+    "answer": true,
+    "id": "web-103"
+  },
+  {
+    "chapter": 4,
+    "type": "judge",
+    "topic": "动态SQL标签",
+    "stem": "<if test=\"status != null\"> 在 status 为0时不拼接内部 SQL。",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT第36–44页",
+    "difficulty": "基础",
+    "explanation": "0 是非 null 的合法值。",
+    "answer": false,
+    "id": "web-104"
+  },
+  {
+    "chapter": 4,
+    "type": "judge",
+    "topic": "SQL条件与事务",
+    "stem": "UPDATE 省略 WHERE 后只会更新第一条记录。",
+    "source": "课时4 · 期末复习讲义P10；教师期末复习PPT第36–44页",
+    "difficulty": "基础",
+    "explanation": "无其他限制时会作用于全部记录。",
+    "answer": false,
+    "id": "web-105"
+  },
+  {
+    "chapter": 4,
+    "type": "judge",
+    "topic": "三层架构",
+    "stem": "Mapper 负责执行 SQL 并访问数据库，而 Service 负责业务处理与事务。",
+    "source": "课时4 · 期末复习讲义P10；教师期末复习PPT第36–44页",
+    "difficulty": "基础",
+    "explanation": "符合老师三层架构；编程题若明确无 Service，则按题设。",
+    "answer": true,
+    "id": "web-106"
+  },
+  {
+    "chapter": 4,
+    "type": "judge",
+    "topic": "动态SQL标签",
+    "stem": "<set> 标签能去掉动态 UPDATE 字段列表末尾多余的逗号。",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT第36–44页",
+    "difficulty": "基础",
+    "explanation": "<set> 当有有效更新字段时补 SET，并去除尾逗号。",
+    "answer": true,
+    "id": "web-107"
+  },
+  {
+    "chapter": 4,
+    "type": "judge",
+    "topic": "动态SQL标签",
+    "stem": "当 XML 里的所有动态 UPDATE 字段均因条件不成立而未输出，<set> 依然保证 SQL 一定有效。",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT第36–44页",
+    "difficulty": "基础",
+    "explanation": "没有更新字段时会产生缺少SET的非法SQL，应提前拒绝这类请求。",
+    "answer": false,
+    "id": "web-108"
+  },
+  {
+    "chapter": 4,
+    "type": "judge",
+    "topic": "动态SQL标签",
+    "stem": "同一个 <choose> 里即使多个 <when> 条件满足，也只执行最先匹配的分支。",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT第36–44页",
+    "difficulty": "基础",
+    "explanation": "choose 是有优先级的多分支选择。",
+    "answer": true,
+    "id": "web-109"
+  },
+  {
+    "chapter": 4,
+    "type": "short",
+    "topic": "可选条件查询",
+    "stem": "课程列表提供可选教师姓名搜索，未输入姓名时显示全部课程。说明 <if> 与 <where> 的作用，并分别说明输入姓名和未输入姓名时最终 SQL 的变化。",
+    "source": "课时4 · 期末复习讲义P10；教师期末复习PPT第36–44页",
+    "difficulty": "适中",
+    "explanation": "对应老师简答模板⑥；必须分清有值、无值两条路径。\n参考答案：if 判断是否有值（2分）；有值时拼接教师姓名条件，where 补 WHERE 并去掉多余 AND 或 OR（2分）；未输入时 if 不输出内容，where 也不输出 WHERE，查全部（1分）。",
+    "rubric": [
+      {
+        "text": "if 根据参数是否有值决定是否拼接条件。",
+        "points": 2
+      },
+      {
+        "text": "有值时 where 补WHERE、去除开头多余 AND/OR，形成姓名过滤条件。",
+        "points": 2
+      },
+      {
+        "text": "无有效条件时不输出WHERE，查询全部。",
+        "points": 1
+      }
+    ],
+    "id": "web-110"
+  },
+  {
+    "chapter": 4,
+    "type": "short",
+    "topic": "三层架构",
+    "stem": "以新增实验室设备为例，按三层架构写出客户端请求到数据库的调用顺序、每层的职责和处理结果的回传顺序。",
+    "source": "课时4 · 期末复习讲义P10；教师期末复习PPT第36–44页",
+    "difficulty": "适中",
+    "explanation": "对应老师简答模板⑦。\n参考答案：Controller 接收、绑定参数并调用 Service（2分）；Service 校验业务、调用 Mapper，Mapper 执行 INSERT 访问数据库（2分）；结果由 Mapper 向 Service、Controller 逐层返回，再响应客户端（1分）。",
+    "rubric": [
+      {
+        "text": "客户端请求→Controller（接收请求和绑定参数）→Service。",
+        "points": 2
+      },
+      {
+        "text": "Service 处理业务、校验/事务→Mapper（执行INSERT）→数据库。",
+        "points": 2
+      },
+      {
+        "text": "数据库结果沿Mapper→Service→Controller→客户端返回。",
+        "points": 1
+      }
+    ],
+    "id": "web-111"
+  },
+  {
+    "chapter": 4,
+    "type": "short",
+    "topic": "SQL条件与事务",
+    "stem": "原意只修改编号9的设备名称，却执行 UPDATE t_device SET name='显微镜';。为什么所有名称都被修改？写出修正后的 SQL，并指出原生 MyBatis 手动会话中更新成功后还要做什么。",
+    "source": "课时4 · 期末复习讲义P10；教师期末复习PPT第36–44页",
+    "difficulty": "适中",
+    "explanation": "对应老师简答模板⑧；失败时应按事务规则回滚，使用完释放会话。\n参考答案：缺少 WHERE 导致全表更新（2分）；UPDATE t_device SET name='显微镜' WHERE id=9;（2分）；调用 sqlSession.commit()（1分）。",
+    "rubric": [
+      {
+        "text": "缺失 WHERE 导致未限定范围而更新所有记录。",
+        "points": 2
+      },
+      {
+        "text": "UPDATE t_device SET name='显微镜' WHERE id=9;",
+        "points": 2
+      },
+      {
+        "text": "原生手动事务成功后调用 sqlSession.commit()。",
+        "points": 1
+      }
+    ],
+    "id": "web-112"
+  },
+  {
+    "chapter": 4,
+    "type": "short",
+    "topic": "foreach集合遍历",
+    "stem": "说明 foreach 标签的 collection、item、open、separator、close 五个属性的用途。",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT第36–44页",
+    "difficulty": "适中",
+    "explanation": "foreach 常用于生成 IN 列表或批量语句。",
+    "rubric": [
+      {
+        "text": "collection：待遍历的集合名。",
+        "points": 1
+      },
+      {
+        "text": "item：当前元素的名称。",
+        "points": 1
+      },
+      {
+        "text": "open：循环生成片段的起始文本。",
+        "points": 1
+      },
+      {
+        "text": "separator：相邻元素间的分隔符。",
+        "points": 1
+      },
+      {
+        "text": "close：循环生成片段的结束文本。",
+        "points": 1
+      }
+    ],
+    "id": "web-113"
+  },
+  {
+    "chapter": 4,
+    "type": "code",
+    "topic": "五空编程实战：查询",
+    "stem": "综合大题 A｜按编号查询员工（XML）\n实现 GET /employees/7，路径中的7为示例编号。类上无统一路径前缀；数据源、组件扫描、Mapper 及相关配置已完成，直接调用 Mapper，无需写 Service。表 t_employee 的 id 为主键，实体 Employee 含 id、name 及 getter/setter，查不到返回 null；查询返回对象并以 JSON 响应。 省略导入、包名及其他业务代码。填写①至⑤，五空等分，已有分号处只填表达式。\n// EmployeeController.java\n① ____________________________\npublic class EmployeeController {\n    @Autowired private EmployeeMapper employeeMapper;\n    ② _______________________________________\n    public Employee find(③ __________________ Long id) {\n        return ④ ______________________________;\n    }\n}\n// EmployeeMapper.java\npublic interface EmployeeMapper {\n    Employee findById(@Param(\"id\") Long id);\n}\n<!-- EmployeeMapper.xml -->\n<mapper namespace=\"com.demo.mapper.EmployeeMapper\">\n  <select id=\"findById\" resultType=\"com.demo.domain.Employee\">\n    SELECT id, name FROM t_employee WHERE id = ⑤\n  </select>\n</mapper>\n请在五空中填写完整注解或表达式，路径含双引号与花括号，参数名显式指定。",
+    "source": "课时4 · 期末复习讲义P11；教师期末复习PPT第41页查询模板",
+    "difficulty": "综合",
+    "explanation": "参考答案：\n① @RestController\n② @GetMapping(\"/employees/{id}\")\n③ @PathVariable(\"id\")\n④ employeeMapper.findById(id)\n⑤ #{id}",
+    "rubric": [
+      {
+        "text": "①：@RestController",
+        "points": 2
+      },
+      {
+        "text": "②：@GetMapping(\"/employees/{id}\")",
+        "points": 2
+      },
+      {
+        "text": "③：@PathVariable(\"id\")",
+        "points": 2
+      },
+      {
+        "text": "④：employeeMapper.findById(id)",
+        "points": 2
+      },
+      {
+        "text": "⑤：#{id}",
+        "points": 2
+      }
+    ],
+    "codeAnswer": "// EmployeeController.java\n@RestController\npublic class EmployeeController {\n    @Autowired private EmployeeMapper employeeMapper;\n    @GetMapping(\"/employees/{id}\")\n    public Employee find(@PathVariable(\"id\") Long id) {\n        return employeeMapper.findById(id);\n    }\n}\n\n// EmployeeMapper.java\npublic interface EmployeeMapper {\n    Employee findById(@Param(\"id\") Long id);\n}\n\n<!-- EmployeeMapper.xml -->\n<mapper namespace=\"com.demo.mapper.EmployeeMapper\">\n  <select id=\"findById\" resultType=\"com.demo.domain.Employee\">\n    SELECT id, name FROM t_employee WHERE id = #{id}\n  </select>\n</mapper>",
+    "id": "web-114"
+  },
+  {
+    "chapter": 4,
+    "type": "code",
+    "topic": "五空编程实战：删除",
+    "stem": "综合大题 B｜按编号删除实验室记录（注解）\n实现 DELETE /labs/7，路径中的7为示例编号。类上无统一路径前缀；数据源、组件扫描、Mapper 及相关配置已完成，直接调用 Mapper，无需写 Service。表 t_lab 的 id 为主键，无需查询实体；删除返回受影响行数 int。 省略导入、包名及其他业务代码。填写①至⑤，五空等分，已有分号处只填表达式。\n// LabController.java\n① ____________________________\npublic class LabController {\n    @Autowired private LabMapper labMapper;\n    ② _______________________________________\n    public int remove(③ __________________ Long id) {\n        return ④ ______________________________;\n    }\n}\n// LabMapper.java\npublic interface LabMapper {\n    @Delete(\"DELETE FROM t_lab WHERE id = ⑤\")\n    int deleteById(@Param(\"id\") Long id);\n}\n请在五空中填写完整注解或表达式，路径含双引号与花括号，参数名显式指定。",
+    "source": "课时4 · 期末复习讲义P12；教师期末复习PPT第42页删除模板",
+    "difficulty": "综合",
+    "explanation": "参考答案：\n① @RestController\n② @DeleteMapping(\"/labs/{id}\")\n③ @PathVariable(\"id\")\n④ labMapper.deleteById(id)\n⑤ #{id}",
+    "rubric": [
+      {
+        "text": "①：@RestController",
+        "points": 2
+      },
+      {
+        "text": "②：@DeleteMapping(\"/labs/{id}\")",
+        "points": 2
+      },
+      {
+        "text": "③：@PathVariable(\"id\")",
+        "points": 2
+      },
+      {
+        "text": "④：labMapper.deleteById(id)",
+        "points": 2
+      },
+      {
+        "text": "⑤：#{id}",
+        "points": 2
+      }
+    ],
+    "codeAnswer": "// LabController.java\n@RestController\npublic class LabController {\n    @Autowired private LabMapper labMapper;\n    @DeleteMapping(\"/labs/{id}\")\n    public int remove(@PathVariable(\"id\") Long id) {\n        return labMapper.deleteById(id);\n    }\n}\n\n// LabMapper.java\npublic interface LabMapper {\n    @Delete(\"DELETE FROM t_lab WHERE id = #{id}\")\n    int deleteById(@Param(\"id\") Long id);\n}",
+    "id": "web-115"
+  },
+  {
+    "chapter": 4,
+    "type": "code",
+    "topic": "五空编程实战：查询",
+    "stem": "综合大题 C｜按编号查询设备（注解）\n实现 GET /devices/7，路径中的7为示例编号。类上无统一路径前缀；数据源、组件扫描、Mapper 及相关配置已完成，直接调用 Mapper，无需写 Service。表 t_device 的 id 为主键，实体 Device 含 id、name 及 getter/setter，查不到返回 null；查询返回对象并以 JSON 响应。 省略导入、包名及其他业务代码。填写①至⑤，五空等分，已有分号处只填表达式。\n// DeviceController.java\n① ____________________________\npublic class DeviceController {\n    @Autowired private DeviceMapper deviceMapper;\n    ② _______________________________________\n    public Device detail(③ __________________ Long id) {\n        return ④ ______________________________;\n    }\n}\n// DeviceMapper.java\npublic interface DeviceMapper {\n    @Select(\"SELECT id, name FROM t_device WHERE id = ⑤\")\n    Device getById(@Param(\"id\") Long id);\n}\n请在五空中填写完整注解或表达式，路径含双引号与花括号，参数名显式指定。",
+    "source": "课时4 · 期末复习讲义P11；教师期末复习PPT第41页查询模板",
+    "difficulty": "综合",
+    "explanation": "参考答案：\n① @RestController\n② @GetMapping(\"/devices/{id}\")\n③ @PathVariable(\"id\")\n④ deviceMapper.getById(id)\n⑤ #{id}",
+    "rubric": [
+      {
+        "text": "①：@RestController",
+        "points": 2
+      },
+      {
+        "text": "②：@GetMapping(\"/devices/{id}\")",
+        "points": 2
+      },
+      {
+        "text": "③：@PathVariable(\"id\")",
+        "points": 2
+      },
+      {
+        "text": "④：deviceMapper.getById(id)",
+        "points": 2
+      },
+      {
+        "text": "⑤：#{id}",
+        "points": 2
+      }
+    ],
+    "codeAnswer": "// DeviceController.java\n@RestController\npublic class DeviceController {\n    @Autowired private DeviceMapper deviceMapper;\n    @GetMapping(\"/devices/{id}\")\n    public Device detail(@PathVariable(\"id\") Long id) {\n        return deviceMapper.getById(id);\n    }\n}\n\n// DeviceMapper.java\npublic interface DeviceMapper {\n    @Select(\"SELECT id, name FROM t_device WHERE id = #{id}\")\n    Device getById(@Param(\"id\") Long id);\n}",
+    "id": "web-116"
+  },
+  {
+    "chapter": 4,
+    "type": "code",
+    "topic": "五空编程实战：删除",
+    "stem": "综合大题 D｜按编号删除项目（XML）\n实现 DELETE /projects/7，路径中的7为示例编号。类上无统一路径前缀；数据源、组件扫描、Mapper 及相关配置已完成，直接调用 Mapper，无需写 Service。表 t_project 的 id 为主键，无需查询实体；删除返回受影响行数 int。 省略导入、包名及其他业务代码。填写①至⑤，五空等分，已有分号处只填表达式。\n// ProjectController.java\n① ____________________________\npublic class ProjectController {\n    @Autowired private ProjectMapper projectMapper;\n    ② _______________________________________\n    public int remove(③ __________________ Long id) {\n        return ④ ______________________________;\n    }\n}\n// ProjectMapper.java\npublic interface ProjectMapper {\n    int removeById(@Param(\"id\") Long id);\n}\n<!-- ProjectMapper.xml -->\n<mapper namespace=\"com.demo.mapper.ProjectMapper\">\n  <delete id=\"removeById\">\n    DELETE FROM t_project WHERE id = ⑤\n  </delete>\n</mapper>\n请在五空中填写完整注解或表达式，路径含双引号与花括号，参数名显式指定。",
+    "source": "课时4 · 期末复习讲义P12；教师期末复习PPT第42页删除模板",
+    "difficulty": "综合",
+    "explanation": "参考答案：\n① @RestController\n② @DeleteMapping(\"/projects/{id}\")\n③ @PathVariable(\"id\")\n④ projectMapper.removeById(id)\n⑤ #{id}",
+    "rubric": [
+      {
+        "text": "①：@RestController",
+        "points": 2
+      },
+      {
+        "text": "②：@DeleteMapping(\"/projects/{id}\")",
+        "points": 2
+      },
+      {
+        "text": "③：@PathVariable(\"id\")",
+        "points": 2
+      },
+      {
+        "text": "④：projectMapper.removeById(id)",
+        "points": 2
+      },
+      {
+        "text": "⑤：#{id}",
+        "points": 2
+      }
+    ],
+    "codeAnswer": "// ProjectController.java\n@RestController\npublic class ProjectController {\n    @Autowired private ProjectMapper projectMapper;\n    @DeleteMapping(\"/projects/{id}\")\n    public int remove(@PathVariable(\"id\") Long id) {\n        return projectMapper.removeById(id);\n    }\n}\n\n// ProjectMapper.java\npublic interface ProjectMapper {\n    int removeById(@Param(\"id\") Long id);\n}\n\n<!-- ProjectMapper.xml -->\n<mapper namespace=\"com.demo.mapper.ProjectMapper\">\n  <delete id=\"removeById\">\n    DELETE FROM t_project WHERE id = #{id}\n  </delete>\n</mapper>",
+    "id": "web-117"
+  },
+  {
+    "chapter": 4,
+    "type": "code",
+    "topic": "动态SQL实战：可选查询",
+    "stem": "可选名称与状态查询（Controller + XML）\n实现 GET /books?name=Java&status=0。name 为可选字符串（null 或空串不筛选），status 为可选 Integer（null 不筛选，0 有效）。固定 SQL 拼接规则如下，假设扫描、Mapper 注入、实体 Book、数据库表 t_book 已配置。无参数时查询全部。填写五空，每空完整填写指定内容。\n\n// BookController.java（已标注 @RestController）\n@GetMapping(\"/books\")\npublic List<Book> search(\n    ① ______ String name,\n    @RequestParam(value=\"status\", required=false) Integer status) {\n    return bookMapper.search(name, status);\n}\n\n// BookMapper.java\nList<Book> search(@Param(\"name\") String name,\n                  @Param(\"status\") Integer status);\n\n<!-- BookMapper.xml，namespace 正确 -->\n<select id=\"search\" resultType=\"com.demo.Book\">\n  SELECT id, title, status FROM t_book\n  <② ______>\n    <if test=\"③ ______\">\n      AND title LIKE CONCAT('%', #{name}, '%')\n    </if>\n    <if test=\"④ ______\">\n      AND status = ⑤ ______\n    </if>\n  </where>\n</select>\n①填完整注解：显式命名且非必传；②填标签名；③④填 OGNL 条件；⑤填完整参数占位。",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT动态SQL范围（第36–44页）",
+    "difficulty": "综合",
+    "explanation": "参考答案：\n① @RequestParam(value=\"name\", required=false)\n② where\n③ name != null and name != ''\n④ status != null\n⑤ #{status}",
+    "rubric": [
+      {
+        "text": "①：@RequestParam(value=\"name\", required=false)",
+        "points": 2
+      },
+      {
+        "text": "②：where",
+        "points": 2
+      },
+      {
+        "text": "③：name != null and name != ''",
+        "points": 2
+      },
+      {
+        "text": "④：status != null",
+        "points": 2
+      },
+      {
+        "text": "⑤：#{status}",
+        "points": 2
+      }
+    ],
+    "codeAnswer": "@GetMapping(\"/books\")\npublic List<Book> search(\n    @RequestParam(value=\"name\", required=false) String name,\n    @RequestParam(value=\"status\", required=false) Integer status) {\n    return bookMapper.search(name, status);\n}\n\n<select id=\"search\" resultType=\"com.demo.Book\">\n  SELECT id, title, status FROM t_book\n  <where>\n    <if test=\"name != null and name != ''\">\n      AND title LIKE CONCAT('%', #{name}, '%')\n    </if>\n    <if test=\"status != null\">\n      AND status = #{status}\n    </if>\n  </where>\n</select>",
+    "id": "web-118"
+  },
+  {
+    "chapter": 4,
+    "type": "code",
+    "topic": "动态SQL实战：foreach",
+    "stem": "按编号集合批量查询（XML）\nMapper 接口给定 List<Book> findAll(@Param(\"ids\") List<Long> ids)；业务层保证 ids 非空。要求通过 IN 参数查询 t_book 表，不能拼接普通用户参数，填五空。\n\n<select id=\"findAll\" resultType=\"com.demo.Book\">\n  SELECT id, title FROM t_book WHERE id IN\n  <foreach collection=\"① ______\" item=\"② ______\"\n           open=\"③ ______\" separator=\"④ ______\" close=\")\">\n    ⑤ ______\n  </foreach>\n</select>\n①填集合名；②填当前元素名（规定为 id）；③④填对应符号；⑤填完整占位表达式。",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT动态SQL范围（第36–44页）",
+    "difficulty": "综合",
+    "explanation": "参考答案：\n① ids\n② id\n③ (\n④ ,\n⑤ #{id}",
+    "rubric": [
+      {
+        "text": "①：ids",
+        "points": 2
+      },
+      {
+        "text": "②：id",
+        "points": 2
+      },
+      {
+        "text": "③：(",
+        "points": 2
+      },
+      {
+        "text": "④：,",
+        "points": 2
+      },
+      {
+        "text": "⑤：#{id}",
+        "points": 2
+      }
+    ],
+    "codeAnswer": "<select id=\"findAll\" resultType=\"com.demo.Book\">\n  SELECT id, title FROM t_book WHERE id IN\n  <foreach collection=\"ids\" item=\"id\"\n           open=\"(\" separator=\",\" close=\")\">\n    #{id}\n  </foreach>\n</select>",
+    "id": "web-119"
+  },
+  {
+    "chapter": 4,
+    "type": "code",
+    "topic": "动态SQL实战：set",
+    "stem": "动态局部更新（XML）\nMapper 方法给定 int update(@Param(\"id\") Long id, @Param(\"title\") String title, @Param(\"status\") Integer status)。业务层保证 id 非空且 title/status 至少一项非 null；title 为空字符串时仍允许保存；status=0 有效。只更新传入的字段，主键条件必保留。填写五空。\n\n<update id=\"update\">\n  UPDATE t_book\n  <① ______>\n    <if test=\"② ______\"> title = #{title}, </if>\n    <if test=\"③ ______\"> status = ④ ______, </if>\n  </set>\n  WHERE id = ⑤ ______\n</update>\n①填标签名；②③填 OGNL 条件；④⑤填完整占位。",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT动态SQL范围（第36–44页）",
+    "difficulty": "综合",
+    "explanation": "参考答案：\n① set\n② title != null\n③ status != null\n④ #{status}\n⑤ #{id}",
+    "rubric": [
+      {
+        "text": "①：set",
+        "points": 2
+      },
+      {
+        "text": "②：title != null",
+        "points": 2
+      },
+      {
+        "text": "③：status != null",
+        "points": 2
+      },
+      {
+        "text": "④：#{status}",
+        "points": 2
+      },
+      {
+        "text": "⑤：#{id}",
+        "points": 2
+      }
+    ],
+    "codeAnswer": "<update id=\"update\">\n  UPDATE t_book\n  <set>\n    <if test=\"title != null\"> title = #{title}, </if>\n    <if test=\"status != null\"> status = #{status}, </if>\n  </set>\n  WHERE id = #{id}\n</update>",
+    "id": "web-120"
+  },
+  {
+    "chapter": 4,
+    "type": "code",
+    "topic": "动态SQL实战：choose",
+    "stem": "按优先级择一查询（XML）\nMapper 接口给定 List<Book> search(@Param(\"id\") Long id, @Param(\"title\") String title)。优先按非空 id 精确查询；id 为空且 title 非空、非空串时按书名精确查；否则只查上架记录（status=1）。这里只允许选一个分支。填写五空。\n\n<select id=\"search\" resultType=\"com.demo.Book\">\n  SELECT id, title, status FROM t_book\n  <where>\n    <① ______>\n      <when test=\"id != null\"> AND id = ② ______ </when>\n      <when test=\"③ ______\"> AND title = #{title} </when>\n      <④ ______> AND status = ⑤ ______ </otherwise>\n    </choose>\n  </where>\n</select>\n①④填标签名；②填参数占位；③填 OGNL 判断；⑤填 SQL 数字常量。",
+    "source": "课时4 · 期末复习讲义P9；教师期末复习PPT动态SQL范围（第36–44页）",
+    "difficulty": "综合",
+    "explanation": "参考答案：\n① choose\n② #{id}\n③ title != null and title != ''\n④ otherwise\n⑤ 1",
+    "rubric": [
+      {
+        "text": "①：choose",
+        "points": 2
+      },
+      {
+        "text": "②：#{id}",
+        "points": 2
+      },
+      {
+        "text": "③：title != null and title != ''",
+        "points": 2
+      },
+      {
+        "text": "④：otherwise",
+        "points": 2
+      },
+      {
+        "text": "⑤：1",
+        "points": 2
+      }
+    ],
+    "codeAnswer": "<select id=\"search\" resultType=\"com.demo.Book\">\n  SELECT id, title, status FROM t_book\n  <where>\n    <choose>\n      <when test=\"id != null\"> AND id = #{id} </when>\n      <when test=\"title != null and title != ''\"> AND title = #{title} </when>\n      <otherwise> AND status = 1 </otherwise>\n    </choose>\n  </where>\n</select>",
+    "id": "web-121"
+  }
+]

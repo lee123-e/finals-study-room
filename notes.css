@@ -75,3 +75,8 @@
   .chapter-list-label{flex:none;border-bottom:0;border-right:1px solid #e5edf4;padding:4px 11px 4px 6px;margin:0;white-space:nowrap}
   body[data-view="notes"] .chapter-list button{flex:none;white-space:nowrap;padding:7px 10px;min-height:40px}
 }
+
+/* Web 课时的代码模板；转义后按原缩进显示，长行在代码区内部滚动。 */
+.note-code{display:block;max-width:100%;margin:10px 0 14px;padding:14px 15px;border:1px solid #dbe4ee;border-left:3px solid #8660b3;border-radius:10px;background:#f5f7fb;color:#253b59;font:14px/1.65 ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;white-space:pre;overflow-x:auto;overscroll-behavior-x:contain;tab-size:2}
+.note-code code{font:inherit;white-space:inherit}
+@media(max-width:560px){.note-code{padding:12px;font-size:12.5px}}
