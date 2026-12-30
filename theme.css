@@ -263,3 +263,17 @@ button,a{touch-action:manipulation}
 @media print{.note-code,.answer-code{white-space:pre-wrap;overflow-wrap:anywhere}}
 .question-text .starter-code{font-weight:400;margin:12px 0}
 .code-prompt{white-space:pre-wrap;overflow-wrap:anywhere}
+
+/* 2026-12-30: separate textbook practice and concise short-answer review. */
+.textbook-card .lesson-actions { flex-wrap: wrap; }
+.textbook-card .lesson-actions .btn { min-height: 44px; }
+.textbook-study { margin-bottom: 14px; }
+.textbook-study h3 { margin: 8px 0; }
+.textbook-study li { margin: 5px 0; }
+.textbook-study ul { padding-left: 1.4em; margin-bottom: 12px; }
+.textbook-table { white-space: normal; font-weight: 500; font-size: 15px; margin: 10px 0; }
+.table-scroll { overflow-x: auto; max-width: 100%; }
+@media (max-width: 850px) {
+  .navpanel .textbook-qgroups .number-grid { grid-template-columns: repeat(5, 34px); }
+  .navpanel .textbook-qgroups .number-btn { min-height: 34px; }
+}

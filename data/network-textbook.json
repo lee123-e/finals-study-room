@@ -1,0 +1,2032 @@
+[
+  {
+    "id": "nt-1-choice-02",
+    "chapter": 1,
+    "type": "choice",
+    "originalNo": 2,
+    "stem": "在网络拓扑中，每个结点都通过通信线路与一个中心结点相连，这种拓扑是（ ）。",
+    "topic": "教材选择2",
+    "difficulty": "教材原题",
+    "explanation": "各结点分别连接一个中心结点，构成星型拓扑；中心设备故障会影响全网。",
+    "source": "教材P23 第1章选择2；讲义P1 · 03 五种网络拓扑",
+    "options": [
+      "总线型",
+      "星型",
+      "树型",
+      "网状型"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "nt-1-choice-03",
+    "chapter": 1,
+    "type": "choice",
+    "originalNo": 3,
+    "stem": "在网络拓扑中，结点之间的连接没有规律，存在冗余路径，这种拓扑是（ ）。",
+    "topic": "教材选择3",
+    "difficulty": "教材原题",
+    "explanation": "连接不规则、存在多条冗余路径是网状型拓扑的特征。",
+    "source": "教材P23 第1章选择3；讲义P1 · 03 五种网络拓扑",
+    "options": [
+      "总线型",
+      "星型",
+      "树型",
+      "网状型"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "nt-1-judge-02",
+    "chapter": 1,
+    "type": "judge",
+    "originalNo": 2,
+    "stem": "电路交换经过建立连接、通信和断开连接三个过程。",
+    "topic": "教材判断2",
+    "difficulty": "教材原题",
+    "explanation": "电路交换先建立连接、预留通信资源，再传送数据，最后释放连接。",
+    "source": "教材P23 第1章判断2；讲义P1 · 02 三种交换",
+    "answer": true
+  },
+  {
+    "id": "nt-1-judge-04",
+    "chapter": 1,
+    "type": "judge",
+    "originalNo": 4,
+    "stem": "分组交换能够保证分组发送顺序和接收顺序一样。",
+    "topic": "教材判断4",
+    "difficulty": "教材原题",
+    "explanation": "数据报式分组交换各分组可能独立选路、到达先后不定，因此不能保证顺序。",
+    "source": "教材P23 第1章判断4；讲义P1 · 02 三种交换",
+    "answer": false
+  },
+  {
+    "id": "nt-1-judge-10",
+    "chapter": 1,
+    "type": "judge",
+    "originalNo": 10,
+    "stem": "传播时延是指分组从主机进入线路所用的时间。",
+    "topic": "教材判断10",
+    "difficulty": "教材原题",
+    "explanation": "把分组从主机推送到线路上所用的是发送时延L/R；传播时延是比特沿链路移动所需的d/v。",
+    "source": "教材P24 第1章判断10；讲义P2 · 04 四类时延",
+    "answer": false
+  },
+  {
+    "id": "nt-1-judge-11",
+    "chapter": 1,
+    "type": "judge",
+    "originalNo": 11,
+    "stem": "发送时延是指分组从线路一端到达另一端的时间。",
+    "topic": "教材判断11",
+    "difficulty": "教材原题",
+    "explanation": "从线路一端到另一端是传播时延d/v，发送时延L/R是把所有比特送上线路的时间。",
+    "source": "教材P24 第1章判断11；讲义P2 · 04 四类时延",
+    "answer": false
+  },
+  {
+    "id": "nt-1-short-07",
+    "chapter": 1,
+    "type": "short",
+    "originalNo": 7,
+    "stem": "请简述计算机网络的拓扑结构。",
+    "topic": "教材简答7",
+    "difficulty": "教材原题",
+    "source": "教材P24 第1章简答7；讲义P1 · 03 五种网络拓扑",
+    "explanation": "总线型：各结点共享干线；星型：各结点与中心结点连接；环型：结点首尾相接成环；树型：分层分支连接；网状型：结点通过多条路径连接。",
+    "rubric": [
+      {
+        "text": "总线型：各节点共享一条公共干线。",
+        "points": 1
+      },
+      {
+        "text": "星型：各节点与中心节点连接。",
+        "points": 1
+      },
+      {
+        "text": "环型：节点首尾相接成闭环。",
+        "points": 1
+      },
+      {
+        "text": "树型：按层次、分支连接。",
+        "points": 1
+      },
+      {
+        "text": "网状型：节点之间有多条互连路径。",
+        "points": 1
+      }
+    ]
+  },
+  {
+    "id": "nt-1-calc-01",
+    "chapter": 1,
+    "type": "calc",
+    "originalNo": 1,
+    "stem": "收发两端之间的传输距离为10km，信号在媒体上传播速率为2×10^8m/s。试计算若数据块长度为1500bit，带宽为100Mb/s的情况下，它的传播时延和发送时延。",
+    "topic": "教材计算1",
+    "difficulty": "教材原题",
+    "source": "教材P24 第1章计算1；讲义P2 · 04 四类时延",
+    "explanation": "传播时延=10000/(2×10^8)=50μs；发送时延=1500/(100×10^6)=15μs。",
+    "rubric": [
+      {
+        "text": "换算10km=10000m、100Mb/s=10^8bit/s。",
+        "points": 1
+      },
+      {
+        "text": "传播时延d/v=50μs。",
+        "points": 1
+      },
+      {
+        "text": "发送时延L/R=15μs。",
+        "points": 1
+      }
+    ]
+  },
+  {
+    "id": "nt-2-fill-02",
+    "chapter": 2,
+    "type": "fill",
+    "originalNo": 2,
+    "stem": "TCP/IP体系结构中，最顶层的是（ ）。",
+    "topic": "教材填空2",
+    "difficulty": "教材原题",
+    "explanation": "TCP/IP四层自顶向下为应用、运输、互联网、网络接口；顶层是应用层。",
+    "source": "教材P38 第2章填空2；讲义P3 · 02 三套分层模型",
+    "answer": [
+      "应用层",
+      "应用"
+    ],
+    "displayAnswer": "应用层"
+  },
+  {
+    "id": "nt-2-fill-06",
+    "chapter": 2,
+    "type": "fill",
+    "originalNo": 6,
+    "stem": "网络体系结构中，相邻两层之间的信息交换是通过（ ）进行的。",
+    "topic": "教材填空6",
+    "difficulty": "教材原题",
+    "explanation": "相邻上下层通过接口交换信息并使用服务；SAP是接口上的服务访问点，本题具体问接口。",
+    "source": "教材P38 第2章填空6；讲义P3 · 01 协议三要素与层间服务",
+    "answer": [
+      "接口",
+      "层间接口"
+    ],
+    "displayAnswer": "接口"
+  },
+  {
+    "id": "nt-2-fill-07",
+    "chapter": 2,
+    "type": "fill",
+    "originalNo": 7,
+    "stem": "数据链路层的数据传输单元是（ ）。",
+    "topic": "教材填空7",
+    "difficulty": "教材原题",
+    "explanation": "数据链路层将数据组织为帧；网络层的单位为分组，物理层为比特，不可混淆。",
+    "source": "教材P38 第2章填空7；讲义P4 · 03 五层职责和数据传输单位",
+    "answer": [
+      "帧",
+      "数据帧"
+    ],
+    "displayAnswer": "帧"
+  },
+  {
+    "id": "nt-2-choice-01",
+    "chapter": 2,
+    "type": "choice",
+    "originalNo": 1,
+    "stem": "（ ）是距离传输介质最近的层。",
+    "topic": "教材选择1",
+    "difficulty": "教材原题",
+    "explanation": "物理层直接利用传输介质收发比特，因此离传输介质最近。",
+    "source": "教材P38 第2章选择1；讲义P4 · 03 五层职责和数据传输单位",
+    "options": [
+      "物理层",
+      "数据链路层",
+      "网络层",
+      "运输层"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "nt-2-choice-08",
+    "chapter": 2,
+    "type": "choice",
+    "originalNo": 8,
+    "stem": "哪个层次的主要作用是把分组送到目的地？（ ）",
+    "topic": "教材选择8",
+    "difficulty": "教材原题",
+    "explanation": "网络层依据目的地址选路和转发分组，将数据送达目的网络；运输层负责进程间通信。",
+    "source": "教材P39 第2章选择8；讲义P4 · 03 五层职责和数据传输单位",
+    "options": [
+      "运输层",
+      "网络层",
+      "会话层",
+      "物理层"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "nt-2-choice-09",
+    "chapter": 2,
+    "type": "choice",
+    "originalNo": 9,
+    "stem": "TCP/IP体系中IP协议实现的是（ ）的功能。",
+    "topic": "教材选择9",
+    "difficulty": "教材原题",
+    "explanation": "IP提供逻辑寻址、分组转发等网络层功能，在TCP/IP四层中属互联网层。",
+    "source": "教材P39 第2章选择9；讲义P3 · 02 三套分层模型；P4 · 03 五层职责和数据传输单位",
+    "options": [
+      "运输层",
+      "网络层",
+      "会话层",
+      "物理层"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "nt-2-choice-15",
+    "chapter": 2,
+    "type": "choice",
+    "originalNo": 15,
+    "stem": "在OSI参考模型中，同层对等实体间进行信息交换时必须遵守的规则称为（ ）。",
+    "topic": "教材选择15",
+    "difficulty": "教材原题",
+    "explanation": "对等层的实体共同遵守的规则称为协议；相邻层之间使用接口和服务。",
+    "source": "教材P39 第2章选择15；讲义P3 · 01 协议三要素与层间服务",
+    "options": [
+      "协议",
+      "接口",
+      "服务",
+      "调用"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "nt-2-choice-18",
+    "chapter": 2,
+    "type": "choice",
+    "originalNo": 18,
+    "stem": "将传输的数据划分为帧，应属于下列OSI参考模型的（ ）处理。",
+    "topic": "教材选择18",
+    "difficulty": "教材原题",
+    "explanation": "数据链路层负责成帧和相邻节点间传帧。",
+    "source": "教材P39 第2章选择18；讲义P4 · 03 五层职责和数据传输单位",
+    "options": [
+      "运输层",
+      "网络层",
+      "数据链路层",
+      "物理层"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "nt-2-choice-19",
+    "chapter": 2,
+    "type": "choice",
+    "originalNo": 19,
+    "stem": "网络层的数据传输单元是（ ）。",
+    "topic": "教材选择19",
+    "difficulty": "教材原题",
+    "explanation": "网络层的数据传输单位为分组（IP数据报），帧是数据链路层单位。",
+    "source": "教材P40 第2章选择19；讲义P4 · 03 五层职责和数据传输单位",
+    "options": [
+      "报文",
+      "段",
+      "分组",
+      "帧"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "nt-2-choice-20",
+    "chapter": 2,
+    "type": "choice",
+    "originalNo": 20,
+    "stem": "决定从发送端到达接收端的数据转发路径的是（ ）。",
+    "topic": "教材选择20",
+    "difficulty": "教材原题",
+    "explanation": "网络层依据目的地址选择转发路径；运输层不负责路由选择。",
+    "source": "教材P40 第2章选择20；讲义P4 · 03 五层职责和数据传输单位",
+    "options": [
+      "运输层",
+      "网络层",
+      "表示层",
+      "会话层"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "nt-2-choice-21",
+    "chapter": 2,
+    "type": "choice",
+    "originalNo": 21,
+    "stem": "正确描述封装过程的是（ ）。",
+    "topic": "教材选择21",
+    "difficulty": "教材原题",
+    "explanation": "发送端从应用层向下逐层封装：报文→段→分组→帧→比特流。",
+    "source": "教材P40 第2章选择21；讲义P4 · 03 五层职责和数据传输单位",
+    "options": [
+      "段→分组→帧→报文→比特流",
+      "比特流→段→分组→帧→报文",
+      "报文→分组→段→帧→比特流",
+      "报文→段→分组→帧→比特流"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "nt-2-judge-01",
+    "chapter": 2,
+    "type": "judge",
+    "originalNo": 1,
+    "stem": "TCP/IP参考模型中，运输层为应用层提供服务。",
+    "topic": "教材判断1",
+    "difficulty": "教材原题",
+    "explanation": "运输层位于应用层下方，向应用进程提供通信服务，符合下层服务上层的规则。",
+    "source": "教材P40 第2章判断1；讲义P3 · 01 协议三要素与层间服务",
+    "answer": true
+  },
+  {
+    "id": "nt-2-judge-03",
+    "chapter": 2,
+    "type": "judge",
+    "originalNo": 3,
+    "stem": "网络协议是在高层与低层之间实现的。",
+    "topic": "教材判断3",
+    "difficulty": "教材原题",
+    "explanation": "协议是同层对等实体之间的规则；高层与低层通过接口交换信息。",
+    "source": "教材P40 第2章判断3；讲义P3 · 01 协议三要素与层间服务",
+    "answer": false
+  },
+  {
+    "id": "nt-2-judge-04",
+    "chapter": 2,
+    "type": "judge",
+    "originalNo": 4,
+    "stem": "服务是水平的，协议是垂直的。",
+    "topic": "教材判断4",
+    "difficulty": "教材原题",
+    "explanation": "协议描述对等层的横向通信，服务描述上下层之间的纵向关系；原题说反。",
+    "source": "教材P40 第2章判断4；讲义P3 · 01 协议三要素与层间服务",
+    "answer": false
+  },
+  {
+    "id": "nt-2-judge-10",
+    "chapter": 2,
+    "type": "judge",
+    "originalNo": 10,
+    "stem": "应用层的信息传输单元称为段（Segment）。",
+    "topic": "教材判断10",
+    "difficulty": "教材原题",
+    "explanation": "应用层的数据单元是报文；段（Segment）是TCP运输层的传输单位。",
+    "source": "教材P40 第2章判断10；讲义P4 · 03 五层职责和数据传输单位",
+    "answer": false
+  },
+  {
+    "id": "nt-3-fill-03",
+    "chapter": 3,
+    "type": "fill",
+    "originalNo": 3,
+    "stem": "Web浏览器和Web服务器交互时要遵循的协议是（ ）。",
+    "topic": "教材填空3",
+    "difficulty": "教材原题",
+    "explanation": "浏览器向Web服务器发送请求，服务器按HTTP返回响应。HTTP即超文本传输协议。",
+    "source": "教材P95 第3章填空3；讲义P6 · 03 HTTP协议的基本结构",
+    "answer": [
+      "HTTP",
+      "HTTP协议",
+      "超文本传输协议"
+    ],
+    "displayAnswer": "HTTP"
+  },
+  {
+    "id": "nt-3-fill-04",
+    "chapter": 3,
+    "type": "fill",
+    "originalNo": 4,
+    "stem": "Web服务器默认的端口号是（ ）。",
+    "topic": "教材填空4",
+    "difficulty": "教材原题",
+    "explanation": "普通HTTP服务器默认TCP端口80；若URL明确指定其他端口，则以题目指定为准。",
+    "source": "教材P95 第3章填空4；讲义P6 · 03 HTTP协议的基本结构",
+    "answer": [
+      "80",
+      "80端口",
+      "TCP80",
+      "TCP 80"
+    ],
+    "displayAnswer": "80"
+  },
+  {
+    "id": "nt-3-fill-08",
+    "chapter": 3,
+    "type": "fill",
+    "originalNo": 8,
+    "stem": "域名服务器的默认服务端口是（ ）。",
+    "topic": "教材填空8",
+    "difficulty": "教材原题",
+    "explanation": "DNS默认端口53，通常使用UDP，也可以使用TCP。",
+    "source": "教材P96 第3章填空8；讲义P5 · 01 DNS的作用和特点",
+    "answer": [
+      "53",
+      "53端口",
+      "UDP53",
+      "TCP53",
+      "UDP 53",
+      "TCP 53"
+    ],
+    "displayAnswer": "53"
+  },
+  {
+    "id": "nt-3-fill-11",
+    "chapter": 3,
+    "type": "fill",
+    "originalNo": 11,
+    "stem": "域名服务器解释域名的方式一共有两种：（ ）和（ ）。",
+    "topic": "教材填空11",
+    "difficulty": "教材原题",
+    "explanation": "递归由被询问者负责查到最终结果；迭代由查询者根据下一站提示逐次发问。",
+    "source": "教材P96 第3章填空11；讲义P5 · 02 递归和迭代",
+    "answer": [
+      "递归、迭代"
+    ],
+    "answerGroups": [
+      [
+        "递归",
+        "递归查询",
+        "递归解析"
+      ],
+      [
+        "迭代",
+        "迭代查询",
+        "迭代解析"
+      ]
+    ],
+    "unorderedBlanks": true,
+    "displayAnswer": "递归、迭代"
+  },
+  {
+    "id": "nt-3-choice-05",
+    "chapter": 3,
+    "type": "choice",
+    "originalNo": 5,
+    "stem": "在运输层使用UDP协议的是（ ）。",
+    "topic": "教材选择5",
+    "difficulty": "教材原题",
+    "explanation": "按教材常规协议栈，DNS通常使用UDP 53；FTP、SMTP以及传统HTTP使用TCP。",
+    "source": "教材P96 第3章选择5；讲义P5 · 01 DNS的作用和特点；P6 · 03 HTTP协议的基本结构",
+    "options": [
+      "Web服务器",
+      "FTP服务器",
+      "DNS服务器",
+      "SMTP服务器"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "nt-3-choice-06",
+    "chapter": 3,
+    "type": "choice",
+    "originalNo": 6,
+    "stem": "当DHCP服务器收到DHCP Discover报文时，要回复（ ）报文。",
+    "topic": "教材选择6",
+    "difficulty": "教材原题",
+    "explanation": "Discover是客户端寻找服务器的报文，DHCP服务器收到后用Offer提供候选地址及配置。",
+    "source": "教材P96 第3章选择6；讲义P7 · 08 DHCP：首次申请地址的四步",
+    "options": [
+      "DHCP Release",
+      "DHCP Request",
+      "DHCP Offer",
+      "DHCP Ack"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "nt-3-choice-07",
+    "chapter": 3,
+    "type": "choice",
+    "originalNo": 7,
+    "stem": "当DHCP客户端收到服务器的DHCP Offer报文时，要回复（ ）报文。",
+    "topic": "教材选择7",
+    "difficulty": "教材原题",
+    "explanation": "客户端收到Offer后用Request表示自己选择了哪一份地址和配置。",
+    "source": "教材P96 第3章选择7；讲义P7 · 08 DHCP：首次申请地址的四步",
+    "options": [
+      "DHCP Release",
+      "DHCP Request",
+      "DHCP Offer",
+      "DHCP Ack"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "nt-3-choice-08",
+    "chapter": 3,
+    "type": "choice",
+    "originalNo": 8,
+    "stem": "（ ）报文是以广播的形式发送的。",
+    "topic": "教材选择8",
+    "difficulty": "教材原题",
+    "explanation": "客户端首次选择租约时广播Request，使被选服务器和未被选服务器都知道其选择；不同阶段的Request不一定都广播。",
+    "source": "教材P96 第3章选择8；讲义P7 · 08 DHCP：首次申请地址的四步",
+    "options": [
+      "DHCP Release",
+      "DHCP Request",
+      "DHCP Offer",
+      "DHCP Ack"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "nt-3-choice-11",
+    "chapter": 3,
+    "type": "choice",
+    "originalNo": 11,
+    "stem": "如果本地域名服务无缓存，当采用递归方法解析另一网络某主机域名时，用户主机和本地域名服务器发送的域名请求条数分别为（ ）。",
+    "topic": "教材选择11",
+    "difficulty": "教材原题",
+    "explanation": "按老师明确订正选B：主机向本地DNS发一条递归请求；本地无缓存则向根、顶级域、权威等服务器逐级发出多条查询。若题明确所有服务器都递归委托，本地才只发一条。",
+    "source": "教材P97 第3章选择11；讲义P5 · 02 递归和迭代",
+    "options": [
+      "1条，1条",
+      "1条，多条",
+      "多条，1条",
+      "多条，多条"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "nt-3-choice-12",
+    "chapter": 3,
+    "type": "choice",
+    "originalNo": 12,
+    "stem": "浏览WWW使用的地址称为URL。URL是指（ ）。",
+    "topic": "教材选择12",
+    "difficulty": "教材原题",
+    "explanation": "URL是统一资源定位符（题中称统一资源定位地址），用于完整定位网络资源；域名只是其中一部分。",
+    "source": "教材P97 第3章选择12；讲义P6 · 04 URL和缓存字段",
+    "options": [
+      "IP地址",
+      "主页",
+      "主机域名",
+      "统一资源定位地址"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "nt-3-choice-14",
+    "chapter": 3,
+    "type": "choice",
+    "originalNo": 14,
+    "stem": "客户端向Web服务器发送请求报文，默认情况下，源端口与目的端口正确的是（ ）。",
+    "topic": "教材选择14",
+    "difficulty": "教材原题",
+    "explanation": "HTTP客户端请求的目的端口默认80、源端口通常是客户端临时端口；在题给选项中只有（8080,80）符合，并非所有客户端固定8080。",
+    "source": "教材P97 第3章选择14；讲义P6 · 03 HTTP协议的基本结构",
+    "options": [
+      "(8080,80)",
+      "(80,8080)",
+      "(8080,53)",
+      "(53,8080)"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "nt-3-short-08",
+    "chapter": 3,
+    "type": "short",
+    "originalNo": 8,
+    "stem": "什么是DNS？它的作用是什么？",
+    "topic": "教材简答8",
+    "difficulty": "教材原题",
+    "source": "教材P98 第3章简答8；讲义P5 · 01 DNS的作用和特点",
+    "explanation": "DNS是分层、分布式域名系统，把域名解析为对应IP地址等资源记录，方便用户通过域名访问网络资源。",
+    "rubric": [
+      {
+        "text": "DNS是域名系统。",
+        "points": 1
+      },
+      {
+        "text": "层次化、分布式的命名系统。",
+        "points": 1
+      },
+      {
+        "text": "把域名解析为IP地址等资源记录，便于访问网络资源。",
+        "points": 1
+      }
+    ]
+  },
+  {
+    "id": "nt-3-short-09",
+    "chapter": 3,
+    "type": "short",
+    "originalNo": 9,
+    "stem": "简述DHCP的工作原理。",
+    "topic": "教材简答9",
+    "difficulty": "教材原题",
+    "source": "教材P98 第3章简答9；讲义P7 · 08 DHCP首次申请地址的四步",
+    "explanation": "Discover客户端广播发现服务器；Offer服务器提供候选地址；Request客户端请求租约；ACK服务器确认并分配地址配置。",
+    "rubric": [
+      {
+        "text": "DHCP自动为主机分配网络配置。",
+        "points": 1
+      },
+      {
+        "text": "Discover：客户端广播发现服务器。",
+        "points": 1
+      },
+      {
+        "text": "Offer：服务器提供候选地址与配置。",
+        "points": 1
+      },
+      {
+        "text": "Request：客户端选择并请求地址。",
+        "points": 1
+      },
+      {
+        "text": "ACK：服务器确认租约，客户端使用配置。",
+        "points": 1
+      }
+    ]
+  },
+  {
+    "id": "nt-4-fill-01",
+    "chapter": 4,
+    "type": "fill",
+    "originalNo": 1,
+    "stem": "运输层的主要功能有（ ）、（ ）、（ ）和（ ）。",
+    "topic": "教材填空1",
+    "difficulty": "教材原题",
+    "explanation": "按教材记住四项：应用进程寻址、提供数据可靠传送、流量控制、拥塞控制。UDP并不实现其中的全部功能。",
+    "source": "教材P134 第4章填空1；讲义P8 · 01 运输层的四项功能",
+    "answer": [
+      "应用进程寻址、提供数据可靠传送、流量控制、拥塞控制"
+    ],
+    "answerGroups": [
+      [
+        "应用进程寻址",
+        "应用进程的寻址",
+        "进程寻址",
+        "应用进程的编址"
+      ],
+      [
+        "提供数据可靠传送",
+        "可靠传送",
+        "数据可靠传送",
+        "可靠传输",
+        "提供可靠传送",
+        "提供可靠传输",
+        "提供数据的可靠传送"
+      ],
+      [
+        "流量控制"
+      ],
+      [
+        "拥塞控制"
+      ]
+    ],
+    "unorderedBlanks": true,
+    "displayAnswer": "应用进程寻址、提供数据可靠传送、流量控制、拥塞控制"
+  },
+  {
+    "id": "nt-4-fill-06",
+    "chapter": 4,
+    "type": "fill",
+    "originalNo": 6,
+    "stem": "TCP建立连接的过程称为（ ）。",
+    "topic": "教材填空6",
+    "difficulty": "教材原题",
+    "explanation": "TCP建连依次发送SYN、SYN+ACK、ACK三个报文段，即三次握手。",
+    "source": "教材P134 第4章填空6；讲义P9 · 05 三次握手",
+    "answer": [
+      "三次握手",
+      "TCP三次握手",
+      "3次握手"
+    ],
+    "displayAnswer": "三次握手"
+  },
+  {
+    "id": "nt-4-fill-07",
+    "chapter": 4,
+    "type": "fill",
+    "originalNo": 7,
+    "stem": "在运输层上，（ ）协议实现的是无连接的协议。",
+    "topic": "教材填空7",
+    "difficulty": "教材原题",
+    "explanation": "运输层UDP无需预先建立连接即可发数据报；TCP则面向连接。",
+    "source": "教材P134 第4章填空7；讲义P8 · 02 UDP与TCP对比",
+    "answer": [
+      "UDP",
+      "UDP协议",
+      "用户数据报协议"
+    ],
+    "displayAnswer": "UDP"
+  },
+  {
+    "id": "nt-4-choice-02",
+    "chapter": 4,
+    "type": "choice",
+    "originalNo": 2,
+    "stem": "有关TCP，论述错误的是（ ）。",
+    "topic": "教材选择2",
+    "difficulty": "教材原题",
+    "explanation": "TCP是面向连接且可靠的运输协议，具有流量和拥塞控制；A把连接性说反。",
+    "source": "教材P135 第4章选择2；讲义P8 · 02 UDP与TCP对比",
+    "options": [
+      "TCP是无连接的协议",
+      "TCP能提供流量控制的功能",
+      "TCP能保证数据的可靠性",
+      "TCP能提供拥塞控制的功能"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "nt-4-choice-03",
+    "chapter": 4,
+    "type": "choice",
+    "originalNo": 3,
+    "stem": "有关UDP，论述正确的是（ ）。",
+    "topic": "教材选择3",
+    "difficulty": "教材原题",
+    "explanation": "UDP是无连接的协议；传统HTTP使用TCP，UDP不保证可靠性，IPv4下UDP校验和不是必需项。",
+    "source": "教材P135 第4章选择3；讲义P8 · 02 UDP与TCP对比",
+    "options": [
+      "UDP是无连接的协议",
+      "UDP为HTTP协议提供服务",
+      "UDP报文中的校验是必需的",
+      "UDP能保证数据的可靠性"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "nt-4-choice-07",
+    "chapter": 4,
+    "type": "choice",
+    "originalNo": 7,
+    "stem": "TCP报文段中序号字段指的是（ ）。",
+    "topic": "教材选择7",
+    "difficulty": "教材原题",
+    "explanation": "TCP报文段序号字段标识数据部分第一个字节的序号，不是最后一个字节或首部位置。",
+    "source": "教材P135 第4章选择7；讲义P8 · 03 TCP首部核心字段；P9 · 04 序号和确认号怎么算",
+    "options": [
+      "数据部分第一个字节",
+      "数据部分最后一个字节",
+      "报文首部第一个字节",
+      "报文首部最后一个字节"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "nt-4-choice-08",
+    "chapter": 4,
+    "type": "choice",
+    "originalNo": 8,
+    "stem": "TCP报文段中的数据序号是35～150，如果正确到达，则接收方的确认序号可能是（ ）。",
+    "topic": "教材选择8",
+    "difficulty": "教材原题",
+    "explanation": "正确按序收到35～150后，下一个期望收到的字节是150+1=151。",
+    "source": "教材P135 第4章选择8；讲义P9 · 04 序号和确认号怎么算",
+    "options": [
+      "36",
+      "150",
+      "35",
+      "151"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "nt-4-choice-11",
+    "chapter": 4,
+    "type": "choice",
+    "originalNo": 11,
+    "stem": "TCP利用（ ）来进行流量控制。",
+    "topic": "教材选择11",
+    "difficulty": "教材原题",
+    "explanation": "TCP接收端通过首部窗口大小字段通告可接收数据量，发送端据此限制未确认数据量实现流量控制。",
+    "source": "教材P135 第4章选择11；讲义P10 · 08 流量控制：接收端通告的窗口",
+    "options": [
+      "三次握手",
+      "首部序号字段",
+      "首部窗口大小字段",
+      "MSS"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "nt-4-judge-02",
+    "chapter": 4,
+    "type": "judge",
+    "originalNo": 2,
+    "stem": "TCP是面向连接的协议。",
+    "topic": "教材判断2",
+    "difficulty": "教材原题",
+    "explanation": "TCP必须先建立连接，随后传送数据，是面向连接的协议。",
+    "source": "教材P136 第4章判断2；讲义P8 · 02 UDP与TCP对比",
+    "answer": true
+  },
+  {
+    "id": "nt-4-judge-03",
+    "chapter": 4,
+    "type": "judge",
+    "originalNo": 3,
+    "stem": "运输层为应用层提供端到端的逻辑通信。",
+    "topic": "教材判断3",
+    "difficulty": "教材原题",
+    "explanation": "运输层利用端口号为应用进程提供端到端逻辑通信；网络层负责跨网络寻址和转发。",
+    "source": "教材P136 第4章判断3；讲义P8 · 01 运输层的四项功能",
+    "answer": true
+  },
+  {
+    "id": "nt-4-judge-07",
+    "chapter": 4,
+    "type": "judge",
+    "originalNo": 7,
+    "stem": "TCP报文段中的确认号是期望收到的下一个字节的编号。",
+    "topic": "教材判断7",
+    "difficulty": "教材原题",
+    "explanation": "TCP累计确认号表示下一期望收到的字节序号；此前连续字节已收到。",
+    "source": "教材P136 第4章判断7；讲义P9 · 04 序号和确认号怎么算",
+    "answer": true
+  },
+  {
+    "id": "nt-4-judge-08",
+    "chapter": 4,
+    "type": "judge",
+    "originalNo": 8,
+    "stem": "TCP报文段中窗口字段的含义是要求接收方预留的接收缓冲区的大小。",
+    "topic": "教材判断8",
+    "difficulty": "教材原题",
+    "explanation": "窗口字段是接收方通告给发送方的当前接收能力，不是要求对方预留多少缓冲区。",
+    "source": "教材P136 第4章判断8；讲义P10 · 08 流量控制：接收端通告的窗口",
+    "answer": false
+  },
+  {
+    "id": "nt-4-short-01",
+    "chapter": 4,
+    "type": "short",
+    "originalNo": 1,
+    "stem": "简述TCP和UDP各自的特点。",
+    "topic": "教材简答1",
+    "difficulty": "教材原题",
+    "source": "教材P136 第4章简答1；讲义P8 · 02 UDP与TCP对比",
+    "explanation": "TCP面向连接、可靠有序、面向字节流、全双工、有流量和拥塞控制，首部至少20字节；UDP无连接、不保证可靠有序、面向报文、首部固定8字节，开销较小。",
+    "rubric": [
+      {
+        "text": "TCP面向连接，UDP无连接。",
+        "points": 1
+      },
+      {
+        "text": "TCP可靠、有序，UDP不保证。",
+        "points": 1
+      },
+      {
+        "text": "TCP面向字节流、UDP面向报文。",
+        "points": 1
+      },
+      {
+        "text": "TCP有流量与拥塞控制、UDP无内建控制。",
+        "points": 1
+      },
+      {
+        "text": "TCP基本首部20字节、UDP首部8字节。",
+        "points": 1
+      }
+    ]
+  },
+  {
+    "id": "nt-4-short-03",
+    "chapter": 4,
+    "type": "short",
+    "originalNo": 3,
+    "stem": "画图展示TCP建立和关闭连接的过程。",
+    "topic": "教材简答3",
+    "difficulty": "教材原题",
+    "source": "教材P136 第4章简答3；讲义P9–10 · 05 三次握手、06 TCP连接释放",
+    "explanation": "建立：A→B SYN(seq=x)，B→A SYN+ACK(seq=y,ack=x+1)，A→B ACK(seq=x+1,ack=y+1)。关闭：A→B FIN(seq=u)，B→A ACK(ack=u+1)，B→A FIN(seq=v)，A→B ACK(ack=v+1)，A等待2MSL。",
+    "rubric": [
+      {
+        "text": "建立：A→B SYN(seq=x)。",
+        "points": 1
+      },
+      {
+        "text": "B→A SYN+ACK(seq=y,ack=x+1)，A→B ACK(seq=x+1,ack=y+1)。",
+        "points": 1
+      },
+      {
+        "text": "关闭：A→B FIN，B→A ACK，A方向关闭。",
+        "points": 1
+      },
+      {
+        "text": "B发完后再发FIN；A发ACK确认，等待2MSL。",
+        "points": 1
+      }
+    ],
+    "diagram": "guides/network-tcp-connect.svg"
+  },
+  {
+    "id": "nt-4-short-05",
+    "chapter": 4,
+    "type": "short",
+    "originalNo": 5,
+    "stem": "TCP是如何保证数据的可靠性的？",
+    "topic": "教材简答5",
+    "difficulty": "教材原题",
+    "source": "教材P136 第4章简答5；讲义P10 · 07 TCP的可靠性",
+    "explanation": "校验和检错、字节序号排序并识别丢失重复、确认机制、超时/快速重传。口诀：校序确重。",
+    "rubric": [
+      {
+        "text": "校验和：检测报文段差错。",
+        "points": 1
+      },
+      {
+        "text": "序号：排序、识别丢失和重复。",
+        "points": 1
+      },
+      {
+        "text": "确认：ACK确认按序收到的字节。",
+        "points": 1
+      },
+      {
+        "text": "重传：超时或满足快速重传条件就重发未确认数据。",
+        "points": 1
+      }
+    ]
+  },
+  {
+    "id": "nt-4-short-08",
+    "chapter": 4,
+    "type": "short",
+    "originalNo": 8,
+    "stem": "在TCP建立连接的过程中，双方会交换哪些信息？",
+    "topic": "教材简答8",
+    "difficulty": "教材原题",
+    "source": "教材P137 第4章简答8；讲义P9 · 05 三次握手",
+    "explanation": "双方交换并确认初始序号、通告接收窗口、通过选项通告最大报文段长度MSS等参数。",
+    "rubric": [
+      {
+        "text": "双方交换自己的初始序号，并确认彼此序号。",
+        "points": 1
+      },
+      {
+        "text": "通告各自接收窗口大小。",
+        "points": 1
+      },
+      {
+        "text": "可通过选项通告MSS等参数。",
+        "points": 1
+      }
+    ]
+  },
+  {
+    "id": "nt-5-fill-02",
+    "chapter": 5,
+    "type": "fill",
+    "originalNo": 2,
+    "stem": "若利用划分子网的方法将一个B类IP地址块分为12个子网，则至少需要从主机号中借（ ）个比特来组成子网号。",
+    "topic": "教材填空2",
+    "difficulty": "教材原题",
+    "explanation": "B类默认/16，要分12个子网，借3位仅8个，借4位可达16个，因此至少4位。",
+    "source": "教材P191 第5章填空2；讲义P12 · 04 等长子网划分三步",
+    "answer": [
+      "4",
+      "4位",
+      "4个",
+      "4bit",
+      "四"
+    ],
+    "displayAnswer": "4"
+  },
+  {
+    "id": "nt-5-fill-05",
+    "chapter": 5,
+    "type": "fill",
+    "originalNo": 5,
+    "stem": "对一个A类网进行子网划分，如果要划分成31个子网，则子网掩码是（ ）。",
+    "topic": "教材填空5",
+    "difficulty": "教材原题",
+    "explanation": "A类默认/8，按现代计法借5位得到32个子网，新前缀/13，即255.248.0.0；若老师明确按排除全0、全1子网号的旧规则，则借6位为255.252.0.0。",
+    "source": "教材P191 第5章填空5；讲义P12 · 04 等长子网划分三步",
+    "answer": [
+      "255.248.0.0",
+      "/13",
+      "13",
+      "255.252.0.0",
+      "/14",
+      "14"
+    ],
+    "displayAnswer": "255.248.0.0"
+  },
+  {
+    "id": "nt-5-fill-06",
+    "chapter": 5,
+    "type": "fill",
+    "originalNo": 6,
+    "stem": "若一台计算机的IP地址为128.1.147.6，子网掩码为255.255.240.0，则此计算机所在子网的网络号为（ ）。",
+    "topic": "教材填空6",
+    "difficulty": "教材原题",
+    "explanation": "240的二进制为11110000，147与240按位与得144，主机位清零，因此网络号为128.1.144.0。",
+    "source": "教材P191 第5章填空6；讲义P12 · 03 子网掩码与常用前缀",
+    "answer": [
+      "128.1.144.0",
+      "128.1.144.0/20"
+    ],
+    "displayAnswer": "128.1.144.0"
+  },
+  {
+    "id": "nt-5-fill-07",
+    "chapter": 5,
+    "type": "fill",
+    "originalNo": 7,
+    "stem": "IP地址长度在IPv4中为（ ）比特。",
+    "topic": "教材填空7",
+    "difficulty": "教材原题",
+    "explanation": "IPv4地址共有32个二进制位，等于4字节。",
+    "source": "教材P191 第5章填空7；讲义P11 · 01 IPv4地址的格式与分类",
+    "answer": [
+      "32",
+      "32位",
+      "32比特",
+      "32bit"
+    ],
+    "displayAnswer": "32"
+  },
+  {
+    "id": "nt-5-fill-08",
+    "chapter": 5,
+    "type": "fill",
+    "originalNo": 8,
+    "stem": "IP地址由（ ）和（ ）两部分组成。",
+    "topic": "教材填空8",
+    "difficulty": "教材原题",
+    "explanation": "IP地址由网络号和主机号组成，分别标识所属网络与该网络内的主机。",
+    "source": "教材P191 第5章填空8；讲义P11 · 01 IPv4地址的格式与分类",
+    "answer": [
+      "网络号、主机号"
+    ],
+    "answerGroups": [
+      [
+        "网络号",
+        "网络地址",
+        "网络部分",
+        "网络标识"
+      ],
+      [
+        "主机号",
+        "主机部分",
+        "主机标识"
+      ]
+    ],
+    "unorderedBlanks": false,
+    "displayAnswer": "网络号、主机号"
+  },
+  {
+    "id": "nt-5-choice-06",
+    "chapter": 5,
+    "type": "choice",
+    "originalNo": 6,
+    "stem": "对一个IP地址而言，如果它的主机位全部为0，则这个IP地址指（ ）。",
+    "topic": "教材选择6",
+    "difficulty": "教材原题",
+    "explanation": "主机位全0表示该网络本身，即网络地址，而不是某台主机。",
+    "source": "教材P192 第5章选择6；讲义P11 · 02 特殊地址：哪些位不能给普通主机",
+    "options": [
+      "一个具体的主机",
+      "网络上的所有主机",
+      "广播地址",
+      "一个网络"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "nt-5-choice-07",
+    "chapter": 5,
+    "type": "choice",
+    "originalNo": 7,
+    "stem": "对一个IP地址而言，如果它的主机位全部为1，则这个IP地址指（ ）。",
+    "topic": "教材选择7",
+    "difficulty": "教材原题",
+    "explanation": "主机位全1表示向指定网络内所有主机广播的地址。",
+    "source": "教材P192 第5章选择7；讲义P11 · 02 特殊地址：哪些位不能给普通主机",
+    "options": [
+      "一个具体的主机",
+      "网络上的所有主机",
+      "广播地址",
+      "一个网络"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "nt-5-choice-08",
+    "chapter": 5,
+    "type": "choice",
+    "originalNo": 8,
+    "stem": "子网掩码的作用是（ ）。",
+    "topic": "教材选择8",
+    "difficulty": "教材原题",
+    "explanation": "子网掩码用连续的1标记网络位，用0标记主机位，IP与掩码按位与可得网络地址。",
+    "source": "教材P192 第5章选择8；讲义P12 · 03 子网掩码与常用前缀",
+    "options": [
+      "标记一个IP地址的网络位",
+      "区分一个IP地址的类型",
+      "标记一个IP地址的主机位",
+      "获得更多的可用的IP地址"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "nt-5-choice-09",
+    "chapter": 5,
+    "type": "choice",
+    "originalNo": 9,
+    "stem": "在IPv4中，IP首部中的源地址和目的地址的长度都是（ ）。",
+    "topic": "教材选择9",
+    "difficulty": "教材原题",
+    "explanation": "IPv4首部源IP、目的IP地址字段各32位（4字节），不要误选MAC地址的48位。",
+    "source": "教材P192 第5章选择9；讲义P11 · 01 IPv4地址的格式与分类；P13 · 06 路由与分片字段",
+    "options": [
+      "32比特",
+      "48比特",
+      "20比特",
+      "64比特"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "nt-5-choice-10",
+    "chapter": 5,
+    "type": "choice",
+    "originalNo": 10,
+    "stem": "若两台主机在同一子网中，则两台主机的IP地址分别与它们的子网掩码相“与”的结果一定（ ）。",
+    "topic": "教材选择10",
+    "difficulty": "教材原题",
+    "explanation": "同一子网内主机的网络号一致，IP地址分别与掩码按位与的结果相同。",
+    "source": "教材P192 第5章选择10；讲义P12 · 03 子网掩码与常用前缀",
+    "options": [
+      "为全0",
+      "为全1",
+      "相同",
+      "不同"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "nt-5-choice-11",
+    "chapter": 5,
+    "type": "choice",
+    "originalNo": 11,
+    "stem": "一个C类地址的网络，可容纳的主机数最多为（ ）。",
+    "topic": "教材选择11",
+    "difficulty": "教材原题",
+    "explanation": "C类地址默认/24，主机位8位；排除网络地址和广播地址，2^8−2=254台。",
+    "source": "教材P192 第5章选择11；讲义P11 · 01 IPv4地址的格式与分类、02 特殊地址",
+    "options": [
+      "254台",
+      "255台",
+      "256台",
+      "不确定"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "nt-5-choice-12",
+    "chapter": 5,
+    "type": "choice",
+    "originalNo": 12,
+    "stem": "计算机A的IP地址是202.37.62.55，该网络的掩码为255.255.255.224。则该网络最多可以划分（ ）个子网。",
+    "topic": "教材选择12",
+    "difficulty": "教材原题",
+    "explanation": "202开头属于C类，默认/24；掩码255.255.255.224是/27，借3位可划8个子网；若明确采用旧规则排除全0和全1子网号才为6。",
+    "source": "教材P192 第5章选择12；讲义P12 · 04 等长子网划分三步；P13 · 05 /27子网完整划分",
+    "options": [
+      "6",
+      "8",
+      "30",
+      "32"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "nt-5-choice-15",
+    "chapter": 5,
+    "type": "choice",
+    "originalNo": 15,
+    "stem": "路由器中的路由表（ ）。",
+    "topic": "教材选择15",
+    "difficulty": "教材原题",
+    "explanation": "路由表通常只记录到目的网络的下一跳或出口信息，不记录到所有主机的完整路径。",
+    "source": "教材P192 第5章选择15；讲义P13 · 06 路由与分片字段",
+    "options": [
+      "包含到达所有主机的完整路径信息",
+      "包含到达目的网络的完整路径信息",
+      "包含到达目的网络的下一步路径信息",
+      "包含到达所有主机的下一步路径信息"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "nt-5-choice-16",
+    "chapter": 5,
+    "type": "choice",
+    "originalNo": 16,
+    "stem": "如果ISP分配给一个公司的CIDR地址块为202.13.35.0/27，那么这个公司可以建立（ ）个C类网的子网。",
+    "topic": "教材选择16",
+    "difficulty": "教材原题",
+    "explanation": "一个/27地址块有2^5=32个地址，而传统C类/24有256个，故地址块占C类网络的1/8。",
+    "source": "教材P192–193 第5章选择16；讲义P12 · 03 子网掩码与常用前缀；P13 · 05 /27子网完整划分",
+    "options": [
+      "1/8",
+      "1/4",
+      "4",
+      "8"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "nt-5-choice-22",
+    "chapter": 5,
+    "type": "choice",
+    "originalNo": 22,
+    "stem": "在IP报文头的字段中，以下哪个内容和IP报文分片没有直接的关系？（ ）",
+    "topic": "教材选择22",
+    "difficulty": "教材原题",
+    "explanation": "标识、标志位、片偏移用于辨识及重组分片；目的地址用于投递，不直接描述分片。",
+    "source": "教材P193 第5章选择22；讲义P13 · 06 路由与分片字段",
+    "options": [
+      "目的地址",
+      "标识字段",
+      "标志字段",
+      "片偏移"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "nt-5-calc-01",
+    "chapter": 5,
+    "type": "calc",
+    "originalNo": 1,
+    "stem": "对于网络地址192.168.2.0，要求划分6个子网，试计算： (1)最少需要借几个主机位？子网掩码是多少？ (2)给出每个子网的网络号和每个子网的IP地址范围。",
+    "topic": "教材计算1",
+    "difficulty": "教材原题",
+    "source": "教材P194 第5章计算1；讲义P12–13 · 04 等长子网划分、05 /27子网完整划分",
+    "explanation": "借3位，/27=255.255.255.224，步长32，旧规则六块32、64、96、128、160、192，各块完整IP范围起点至起点+31（可用+1至+30，广播+31）。现代规则8块可任选6。",
+    "rubric": [
+      {
+        "text": "最少借3位，前缀/27，掩码255.255.255.224。",
+        "points": 1
+      },
+      {
+        "text": "每块地址数32，网络号按32递增。",
+        "points": 1
+      },
+      {
+        "text": "按题目要求列6个子网及完整IP地址范围；旧规则六块32至192。",
+        "points": 1
+      }
+    ]
+  },
+  {
+    "id": "nt-5-calc-03",
+    "chapter": 5,
+    "type": "calc",
+    "originalNo": 3,
+    "stem": "某路由器的路由表如表5-14所示。现在路由器收到3个数据分组，其目的IP地址分别为：(1)136.9.40.151；(2)136.9.12.130；(3)192.4.153.9。试分别计算其下一站。\n表5-14 某路由器的路由表",
+    "topic": "教材计算3",
+    "difficulty": "教材原题",
+    "source": "教材P194–195 第5章计算3；讲义P13 · 06 路由与分片字段",
+    "explanation": "R4、接口1、R3。将目的地址与各掩码按位与后匹配，选择最长前缀。",
+    "rubric": [
+      {
+        "text": "136.9.40.151不匹配具体条目，走默认R4。",
+        "points": 1
+      },
+      {
+        "text": "136.9.12.130命中136.9.12.128/25，接口1。",
+        "points": 1
+      },
+      {
+        "text": "192.4.153.9命中192.4.153.0/26，R3。",
+        "points": 1
+      }
+    ],
+    "promptTable": [
+      [
+        "目的网络",
+        "子网掩码",
+        "下一站"
+      ],
+      [
+        "136.9.11.0",
+        "255.255.255.0",
+        "接口0"
+      ],
+      [
+        "136.9.12.128",
+        "255.255.255.128",
+        "接口1"
+      ],
+      [
+        "136.9.40.0",
+        "255.255.255.128",
+        "R2"
+      ],
+      [
+        "192.4.153.0",
+        "255.255.255.192",
+        "R3"
+      ],
+      [
+        "*（默认）",
+        "-",
+        "R4"
+      ]
+    ]
+  },
+  {
+    "id": "nt-6-fill-01",
+    "chapter": 6,
+    "type": "fill",
+    "originalNo": 1,
+    "stem": "（ ）是数据链路层的传输单元。",
+    "topic": "教材填空1",
+    "difficulty": "教材原题",
+    "explanation": "链路层在相邻节点之间以帧为单位传输数据。",
+    "source": "教材P225 第6章填空1；讲义P14 · 01 数据链路和帧",
+    "answer": [
+      "帧",
+      "数据帧"
+    ],
+    "displayAnswer": "帧"
+  },
+  {
+    "id": "nt-6-fill-03",
+    "chapter": 6,
+    "type": "fill",
+    "originalNo": 3,
+    "stem": "数据链路层常用的检测帧错误的方法是（ ）。",
+    "topic": "教材填空3",
+    "difficulty": "教材原题",
+    "explanation": "CRC是检测帧传输中是否存在差错的方法；FCS是帧尾携带校验结果的字段。",
+    "source": "教材P225 第6章填空3；讲义P15 · 04 差错检测与纠错",
+    "answer": [
+      "CRC",
+      "循环冗余校验",
+      "循环冗余检验",
+      "循环冗余检测",
+      "循环冗余校验法",
+      "CRC校验"
+    ],
+    "displayAnswer": "循环冗余校验（CRC）"
+  },
+  {
+    "id": "nt-6-fill-09",
+    "chapter": 6,
+    "type": "fill",
+    "originalNo": 9,
+    "stem": "确认帧ACKn表示前面数据帧已经收到，现在期待接收第（ ）号帧。",
+    "topic": "教材填空9",
+    "difficulty": "教材原题",
+    "explanation": "本教材采用累计确认约定：ACK n表示n之前的帧已按序收到，下一期待帧为n。",
+    "source": "教材P225 第6章填空9；讲义P16 · 09 累计ACK：下一期待帧",
+    "answer": [
+      "n",
+      "n号",
+      "n号帧"
+    ],
+    "displayAnswer": "n"
+  },
+  {
+    "id": "nt-6-fill-10",
+    "chapter": 6,
+    "type": "fill",
+    "originalNo": 10,
+    "stem": "当接收方收到5号帧时，应该回复一个ACK，ACK的编号是（ ）。",
+    "topic": "教材填空10",
+    "difficulty": "教材原题",
+    "explanation": "按序收到5号帧后，下一期待帧为6，因此发ACK6。",
+    "source": "教材P225 第6章填空10；讲义P16 · 09 累计ACK：下一期待帧",
+    "answer": [
+      "6",
+      "ACK6",
+      "ACK 6",
+      "6号",
+      "6号帧"
+    ],
+    "displayAnswer": "6"
+  },
+  {
+    "id": "nt-6-choice-01",
+    "chapter": 6,
+    "type": "choice",
+    "originalNo": 1,
+    "stem": "下列不属于数据链路层功能的是（ ）。",
+    "topic": "教材选择1",
+    "difficulty": "教材原题",
+    "explanation": "链路层负责帧同步、差错控制及流量控制；链路管理属于链路层而电路管理不是。",
+    "source": "教材P225 第6章选择1；讲义P14 · 02 数据链路层的功能",
+    "options": [
+      "帧同步",
+      "电路管理",
+      "差错控制",
+      "流量控制"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "nt-6-choice-11",
+    "chapter": 6,
+    "type": "choice",
+    "originalNo": 11,
+    "stem": "在连续ARQ协议中，如果1、2、3号帧被正确接收，那么接收方可以发送一个编号为（ ）的确认帧给发送方。",
+    "topic": "教材选择11",
+    "difficulty": "教材原题",
+    "explanation": "连续ARQ可用累计确认；1、2、3均正确按序收到，下一期待4，发ACK4。",
+    "source": "教材P226 第6章选择11；讲义P16 · 08 三种ARQ的主要区别、09 累计ACK",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "nt-6-judge-16",
+    "chapter": 6,
+    "type": "judge",
+    "originalNo": 16,
+    "stem": "使用CRC校验不能绝对确保数据的正确校验。",
+    "topic": "教材判断16",
+    "difficulty": "教材原题",
+    "explanation": "CRC能检测多类错误，但仍可能漏检；余数为0只表示未检出差错，不能绝对保证正确。原题说不能保证，因此正确。",
+    "source": "教材P228 第6章判断16；讲义P15 · 04 差错检测与纠错、05 CRC计算四步",
+    "answer": true
+  },
+  {
+    "id": "nt-6-judge-17",
+    "chapter": 6,
+    "type": "judge",
+    "originalNo": 17,
+    "stem": "CRC校验码可以用来纠错。",
+    "topic": "教材判断17",
+    "difficulty": "教材原题",
+    "explanation": "CRC只检测差错，不具备定位并自动修复错误比特的能力。",
+    "source": "教材P228 第6章判断17；讲义P15 · 04 差错检测与纠错",
+    "answer": false
+  },
+  {
+    "id": "nt-6-judge-18",
+    "chapter": 6,
+    "type": "judge",
+    "originalNo": 18,
+    "stem": "数据链路层的传输单元称为分组。",
+    "topic": "教材判断18",
+    "difficulty": "教材原题",
+    "explanation": "数据链路层的数据单位叫帧，网络层的数据单位才叫分组。",
+    "source": "教材P228 第6章判断18；讲义P14 · 01 数据链路和帧",
+    "answer": false
+  },
+  {
+    "id": "nt-6-calc-01",
+    "chapter": 6,
+    "type": "calc",
+    "originalNo": 1,
+    "stem": "设生成多项式为11001，要发送的数据比特序列为1011001。请计算CRC校验码，写出含有CRC校验码的实际发送数据比特序列。",
+    "topic": "教材计算1",
+    "difficulty": "教材原题",
+    "source": "教材P229 第6章计算1；讲义P15 · 05 CRC计算四步",
+    "explanation": "生成序列11001，补4个0，模2除法余数（CRC）=1010，发送比特序列=10110011010。",
+    "rubric": [
+      {
+        "text": "11001有5位，补4个0。",
+        "points": 1
+      },
+      {
+        "text": "模2除法余数1010。",
+        "points": 1
+      },
+      {
+        "text": "发送码字10110011010。",
+        "points": 1
+      }
+    ]
+  },
+  {
+    "id": "nt-6-calc-02",
+    "chapter": 6,
+    "type": "calc",
+    "originalNo": 2,
+    "stem": "设生成多项式为110101，要发送的数据比特序列为101011010101。请计算CRC校验码，给出含有CRC校验码的发送端发送的实际比特序列。",
+    "topic": "教材计算2",
+    "difficulty": "教材原题",
+    "source": "教材P229 第6章计算2；讲义P15 · 05 CRC计算四步",
+    "explanation": "生成序列110101，补5个0，模2除法余数（CRC）=01101，发送比特序列=10101101010101101。",
+    "rubric": [
+      {
+        "text": "110101有6位，补5个0。",
+        "points": 1
+      },
+      {
+        "text": "模2除法余数01101。",
+        "points": 1
+      },
+      {
+        "text": "发送码字10101101010101101。",
+        "points": 1
+      }
+    ]
+  },
+  {
+    "id": "nt-7-fill-01",
+    "chapter": 7,
+    "type": "fill",
+    "originalNo": 1,
+    "stem": "数据分为（ ）和（ ），信号分为（ ）和（ ）。",
+    "topic": "教材填空1",
+    "difficulty": "教材原题",
+    "explanation": "数据是信息的表示，信号是数据传输的物理形式；两者均可分为模拟和数字两类。",
+    "source": "教材P255 第7章填空1；讲义P17 · 01 物理层功能与接口特性",
+    "answer": [
+      "模拟数据、数字数据、模拟信号、数字信号"
+    ],
+    "answerGroups": [
+      [
+        "模拟",
+        "模拟数据"
+      ],
+      [
+        "数字",
+        "数字数据"
+      ],
+      [
+        "模拟",
+        "模拟信号"
+      ],
+      [
+        "数字",
+        "数字信号"
+      ]
+    ],
+    "unorderedBlanks": false,
+    "displayAnswer": "模拟数据、数字数据、模拟信号、数字信号"
+  },
+  {
+    "id": "nt-7-fill-02",
+    "chapter": 7,
+    "type": "fill",
+    "originalNo": 2,
+    "stem": "信号要在（ ）中传送。",
+    "topic": "教材填空2",
+    "difficulty": "教材原题",
+    "explanation": "信号必须经过信道才能从发送设备传到接收设备，信道是信号传输的通路。",
+    "source": "教材P255 第7章填空2；讲义P17 · 02 数据通信系统",
+    "answer": [
+      "信道",
+      "通信信道"
+    ],
+    "displayAnswer": "信道"
+  },
+  {
+    "id": "nt-7-fill-06",
+    "chapter": 7,
+    "type": "fill",
+    "originalNo": 6,
+    "stem": "常见的有线传输介质有（ ）、（ ）和（ ）。",
+    "topic": "教材填空6",
+    "difficulty": "教材原题",
+    "explanation": "三种有线介质是双绞线、同轴电缆和光纤；光纤用光信号传输。",
+    "source": "教材P255 第7章填空6；讲义P19 · 07 四个传输维度与传输介质",
+    "answer": [
+      "双绞线、同轴电缆、光纤"
+    ],
+    "answerGroups": [
+      [
+        "双绞线"
+      ],
+      [
+        "同轴电缆",
+        "同轴"
+      ],
+      [
+        "光纤",
+        "光缆",
+        "光导纤维"
+      ]
+    ],
+    "unorderedBlanks": true,
+    "displayAnswer": "双绞线、同轴电缆、光纤"
+  },
+  {
+    "id": "nt-7-choice-01",
+    "chapter": 7,
+    "type": "choice",
+    "originalNo": 1,
+    "stem": "（ ）是距离传输介质最近的层。",
+    "topic": "教材选择1",
+    "difficulty": "教材原题",
+    "explanation": "物理层直接利用传输介质传输比特，是距离介质最近的层。",
+    "source": "教材P256 第7章选择1；讲义P17 · 01 物理层功能与接口特性",
+    "options": [
+      "物理层",
+      "数据链路层",
+      "网络层",
+      "运输层"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "nt-7-choice-02",
+    "chapter": 7,
+    "type": "choice",
+    "originalNo": 2,
+    "stem": "物理层关心物理介质上（ ）的传输。",
+    "topic": "教材选择2",
+    "difficulty": "教材原题",
+    "explanation": "物理层规定设备接口及如何在介质上传输原始比特，不是传输程序、对话或协议本身。",
+    "source": "教材P256 第7章选择2；讲义P17 · 01 物理层功能与接口特性",
+    "options": [
+      "程序",
+      "对话",
+      "协议",
+      "比特"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "nt-7-choice-03",
+    "chapter": 7,
+    "type": "choice",
+    "originalNo": 3,
+    "stem": "在（ ）传输中，比特是同时发送，在独立的线路上传输的。",
+    "topic": "教材选择3",
+    "difficulty": "教材原题",
+    "explanation": "并行传输在多条独立线路上同时发送多个比特，串行传输则逐个发送。",
+    "source": "教材P256 第7章选择3；讲义P19 · 07 四个传输维度与传输介质",
+    "options": [
+      "异步串行",
+      "同步串行",
+      "并行",
+      "A和B"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "nt-7-judge-02",
+    "chapter": 7,
+    "type": "judge",
+    "originalNo": 2,
+    "stem": "模拟信号和数字信号之间可以相互转换。",
+    "topic": "教材判断2",
+    "difficulty": "教材原题",
+    "explanation": "数字信号可通过调制转换为模拟信号，模拟信号也可经采样、量化、编码转为数字信号。",
+    "source": "教材P257 第7章判断2；讲义P19 · 06 四种信号转换；P17 · 01 物理层功能与接口特性",
+    "answer": true
+  },
+  {
+    "id": "nt-7-judge-03",
+    "chapter": 7,
+    "type": "judge",
+    "originalNo": 3,
+    "stem": "波特率是指每秒能够传输的比特数。",
+    "topic": "教材判断3",
+    "difficulty": "教材原题",
+    "explanation": "波特率为每秒传输的码元数，比特率才是每秒比特数；一个码元可能携带多个比特。",
+    "source": "教材P257 第7章判断3；讲义P18 · 03 三个量：带宽、码元率、比特率",
+    "answer": false
+  },
+  {
+    "id": "nt-7-judge-05",
+    "chapter": 7,
+    "type": "judge",
+    "originalNo": 5,
+    "stem": "物理层主要是指传输介质。",
+    "topic": "教材判断5",
+    "difficulty": "教材原题",
+    "explanation": "物理层规定接口和如何利用实体介质传输比特，物理层不是传输介质本身。",
+    "source": "教材P257 第7章判断5；讲义P17 · 01 物理层功能与接口特性",
+    "answer": false
+  },
+  {
+    "id": "nt-7-short-10",
+    "chapter": 7,
+    "type": "short",
+    "originalNo": 10,
+    "stem": "共有四个站进行码分多址CDMA通信。四个站的码片序列为：\nA=(-1,-1,-1,+1,+1,-1,+1,+1)\nB=(-1,-1,+1,-1,+1,+1,+1,-1)\nC=(-1,+1,-1,+1,+1,+1,-1,-1)\nD=(-1,+1,-1,-1,-1,-1,+1,-1)\n现收到这样的码序列：(-1,+1,-3,+1,-1,-3,+1,+1)。问哪个站发送数据了？发送数据的站发送的是0还是1？",
+    "topic": "教材简答10",
+    "difficulty": "教材原题",
+    "source": "教材P258 第7章简答10；讲义P19 · CDMA码分复用",
+    "explanation": "与各站序列逐项相乘求和，再除以8：A=+1（发1），B=-1（发0），C=0（未发），D=+1（发1）。",
+    "rubric": [
+      {
+        "text": "方法：与各站码片逐项相乘求和，再除以码片长度8。",
+        "points": 1
+      },
+      {
+        "text": "A：8/8=+1，发送1。",
+        "points": 1
+      },
+      {
+        "text": "B：−8/8=−1，发送0。",
+        "points": 1
+      },
+      {
+        "text": "C：0/8=0，未发送。",
+        "points": 1
+      },
+      {
+        "text": "D：8/8=+1，发送1。",
+        "points": 1
+      }
+    ]
+  },
+  {
+    "id": "nt-8-fill-01",
+    "chapter": 8,
+    "type": "fill",
+    "originalNo": 1,
+    "stem": "局域网中常见的拓扑结构有（ ）、（ ）和（ ）3种。",
+    "topic": "教材填空1",
+    "difficulty": "教材原题",
+    "explanation": "传统局域网的常见拓扑是总线型、星型和环型。",
+    "source": "教材P297 第8章填空1；讲义P20 · 01 局域网和MAC地址",
+    "answer": [
+      "总线型、星型、环型（顺序不限）"
+    ],
+    "answerGroups": [
+      [
+        "总线",
+        "总线型",
+        "总线拓扑"
+      ],
+      [
+        "星型",
+        "星形",
+        "星状",
+        "星型拓扑"
+      ],
+      [
+        "环型",
+        "环形",
+        "环状",
+        "环型拓扑"
+      ]
+    ],
+    "unorderedBlanks": true,
+    "displayAnswer": "总线型、星型、环型（顺序不限）"
+  },
+  {
+    "id": "nt-8-fill-03",
+    "chapter": 8,
+    "type": "fill",
+    "originalNo": 3,
+    "stem": "MAC地址共有（ ）比特。",
+    "topic": "教材填空3",
+    "difficulty": "教材原题",
+    "explanation": "以太网MAC地址为48位（6字节），不同于32位IPv4地址。",
+    "source": "教材P297 第8章填空3；讲义P20 · 01 局域网和MAC地址",
+    "answer": [
+      "48",
+      "48位",
+      "48bit",
+      "48比特"
+    ],
+    "displayAnswer": "48"
+  },
+  {
+    "id": "nt-8-fill-04",
+    "chapter": 8,
+    "type": "fill",
+    "originalNo": 4,
+    "stem": "以太网使用（ ）协议来解决总线使用权的问题。",
+    "topic": "教材填空4",
+    "difficulty": "教材原题",
+    "explanation": "共享总线式半双工以太网靠CSMA/CD（载波监听多点接入/碰撞检测）协调发送权。",
+    "source": "教材P297 第8章填空4；讲义P21 · 04 CSMA/CD四个步骤",
+    "answer": [
+      "CSMA/CD",
+      "CSMA-CD",
+      "CSMACD",
+      "载波监听多点接入碰撞检测",
+      "载波侦听多路访问/碰撞检测",
+      "载波监听多点接入/碰撞检测",
+      "载波监听多路访问/碰撞检测"
+    ],
+    "displayAnswer": "CSMA/CD"
+  },
+  {
+    "id": "nt-8-fill-09",
+    "chapter": 8,
+    "type": "fill",
+    "originalNo": 9,
+    "stem": "以太网交换机是按照（ ）地址进行转发的。",
+    "topic": "教材填空9",
+    "difficulty": "教材原题",
+    "explanation": "交换机读取当前帧的目的MAC地址并查表决定转发出口；源MAC用于学习入端口。",
+    "source": "教材P297 第8章填空9；讲义P22 · 06 集线器、交换机与VLAN",
+    "answer": [
+      "MAC",
+      "MAC地址",
+      "目的",
+      "目的MAC",
+      "目的MAC地址"
+    ],
+    "displayAnswer": "目的MAC（MAC亦可）"
+  },
+  {
+    "id": "nt-8-fill-10",
+    "chapter": 8,
+    "type": "fill",
+    "originalNo": 10,
+    "stem": "交换机在其转发表中一般登记三个信息：（ ）、端口号和时间。",
+    "topic": "教材填空10",
+    "difficulty": "教材原题",
+    "explanation": "交换机转发表记录MAC地址与端口号、时间的对应关系，用于学习与查表转发。",
+    "source": "教材P297 第8章填空10；讲义P22 · 06 集线器、交换机与VLAN",
+    "answer": [
+      "MAC",
+      "MAC地址",
+      "源MAC",
+      "源MAC地址",
+      "物理地址"
+    ],
+    "displayAnswer": "MAC地址"
+  },
+  {
+    "id": "nt-8-choice-01",
+    "chapter": 8,
+    "type": "choice",
+    "originalNo": 1,
+    "stem": "在以太网中，MAC帧中的源地址字段是（ ）。",
+    "topic": "教材选择1",
+    "difficulty": "教材原题",
+    "explanation": "以太网帧源MAC字段表示当前链路发送接口的物理地址。",
+    "source": "教材P297 第8章选择1；讲义P20 · 02 以太网帧结构",
+    "options": [
+      "发送方的物理地址",
+      "前一个站点的物理地址",
+      "下一个站点的物理地址",
+      "接收方的物理地址"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "nt-8-choice-02",
+    "chapter": 8,
+    "type": "choice",
+    "originalNo": 2,
+    "stem": "在以太网中，MAC帧中的目的地址字段是（ ）。",
+    "topic": "教材选择2",
+    "difficulty": "教材原题",
+    "explanation": "以太网帧目的MAC字段表示当前链路接收接口的物理地址。",
+    "source": "教材P297 第8章选择2；讲义P20 · 02 以太网帧结构",
+    "options": [
+      "发送方的物理地址",
+      "前一个站点的物理地址",
+      "下一个站点的物理地址",
+      "接收方的物理地址"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "nt-8-choice-05",
+    "chapter": 8,
+    "type": "choice",
+    "originalNo": 5,
+    "stem": "交换机通过将数据帧中的（ ）和自己地址表中的信息进行比较，实现数据帧的转发。",
+    "topic": "教材选择5",
+    "difficulty": "教材原题",
+    "explanation": "交换机以目的MAC查询转发表，查到对应出口便向该端口转发。",
+    "source": "教材P298 第8章选择5；讲义P22 · 06 集线器、交换机与VLAN",
+    "options": [
+      "目的MAC地址",
+      "源MAC地址",
+      "目的IP地址",
+      "源IP地址"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "nt-8-choice-08",
+    "chapter": 8,
+    "type": "choice",
+    "originalNo": 8,
+    "stem": "有关CSMA/CD协议正确的说法是（ ）。",
+    "topic": "教材选择8",
+    "difficulty": "教材原题",
+    "explanation": "共享式以太网争用期约为最大单程传播时延的两倍；正常运行时过争用期仍未检测到碰撞，后续不会再发生正常碰撞。A漏侦听，B应随机退避，D应边发送边检测。",
+    "source": "教材P298 第8章选择8；讲义P21 · 04 CSMA/CD四个步骤",
+    "options": [
+      "如果有数据要发送，那么主机就立刻发送",
+      "如果发生了碰撞，则碰撞双方等待一个固定的时间，再继续发送",
+      "如果过了争用期后都没有检测到碰撞，那么就肯定不会有碰撞了",
+      "站点在发送完帧之后再对冲突进行检测"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "nt-8-choice-13",
+    "chapter": 8,
+    "type": "choice",
+    "originalNo": 13,
+    "stem": "关于VLAN下面说法错误的是（ ）。",
+    "topic": "教材选择13",
+    "difficulty": "教材原题",
+    "explanation": "VLAN逻辑划分的是广播域，而不是冲突域，可以跨多个交换机。",
+    "source": "教材P298 第8章选择13；讲义P22 · 07 VLAN的含义及划分方式",
+    "options": [
+      "一个VLAN等于一个冲突域",
+      "一个VLAN等于一个广播域",
+      "将物理网段分成多个逻辑网段",
+      "VLAN能跨越多个交换机"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "nt-8-judge-04",
+    "chapter": 8,
+    "type": "judge",
+    "originalNo": 4,
+    "stem": "当在同一局域网的两个设备具有相同的MAC地址时，会导致它们不能正确通信。",
+    "topic": "教材判断4",
+    "difficulty": "教材原题",
+    "explanation": "同一二层网络内单播MAC地址应唯一；重复MAC会使交换机地址表反复变化，可能导致错误转发。",
+    "source": "教材P299 第8章判断4；讲义P20 · 01 局域网和MAC地址；P22 · 06 集线器、交换机与VLAN",
+    "answer": true
+  },
+  {
+    "id": "nt-8-judge-07",
+    "chapter": 8,
+    "type": "judge",
+    "originalNo": 7,
+    "stem": "ARP协议的作用范围仅限于一个局域网内部。",
+    "topic": "教材判断7",
+    "difficulty": "教材原题",
+    "explanation": "ARP请求是本地二层广播，路由器不转发此广播；跨网段应解析下一跳网关的MAC。",
+    "source": "教材P299 第8章判断7；讲义P21 · 05 ARP：IP到MAC地址的映射",
+    "answer": true
+  },
+  {
+    "id": "nt-8-judge-08",
+    "chapter": 8,
+    "type": "judge",
+    "originalNo": 8,
+    "stem": "在点对点的网络中，也需要使用ARP协议来完成IP地址和物理地址的映射。",
+    "topic": "教材判断8",
+    "difficulty": "教材原题",
+    "explanation": "普通点对点链路只有一个对端，不必通过ARP判断下一跳MAC（以太网点对点可能例外），故原题判断错。",
+    "source": "教材P299 第8章判断8；讲义P21 · 05 ARP：IP到MAC地址的映射",
+    "answer": false
+  },
+  {
+    "id": "nt-8-short-03",
+    "chapter": 8,
+    "type": "short",
+    "originalNo": 3,
+    "stem": "简述MAC地址的分类。",
+    "topic": "教材简答3",
+    "difficulty": "教材原题",
+    "source": "教材P300 第8章简答3；讲义P20 · 01 局域网和MAC地址",
+    "explanation": "单播地址：一个网络接口，首字节最低位0；组播地址：一组接口，首字节最低位1且非全1；广播地址：所有站，48位全1。",
+    "rubric": [
+      {
+        "text": "单播：标识一个接口，首字节最低位为0。",
+        "points": 1
+      },
+      {
+        "text": "组播：标识一组接口，首字节最低位为1且不全1。",
+        "points": 1
+      },
+      {
+        "text": "广播：所有站，48位全1。",
+        "points": 1
+      }
+    ]
+  },
+  {
+    "id": "nt-8-short-04",
+    "chapter": 8,
+    "type": "short",
+    "originalNo": 4,
+    "stem": "简述CSMA/CD协议的原理。",
+    "topic": "教材简答4",
+    "difficulty": "教材原题",
+    "source": "教材P300 第8章简答4；讲义P21 · 04 CSMA/CD四个步骤",
+    "explanation": "先侦听信道，忙则等待、闲则发送；边发边检测；碰撞停发并发送干扰信号；随机退避后重新侦听再发。",
+    "rubric": [
+      {
+        "text": "先侦听信道，忙等闲发。",
+        "points": 1
+      },
+      {
+        "text": "边发送边检测碰撞。",
+        "points": 1
+      },
+      {
+        "text": "碰撞立即停发并发干扰信号。",
+        "points": 1
+      },
+      {
+        "text": "随机退避后，重新侦听并尝试发送。",
+        "points": 1
+      }
+    ]
+  }
+]
