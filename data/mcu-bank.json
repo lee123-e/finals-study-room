@@ -870,29 +870,40 @@
     "type": "code",
     "chapter": 3,
     "topic": "LCD 自定义字符：createChar 与 write",
-    "stem": "已正确创建 lcd 对象，题目给定 byte bitmap[8]。写出初始化 LCD1602、将字模存到编号0、移动到第2行第3列、显示自定义字符的四条语句。",
+    "stem": "LCD1602 自定义字符。已知每行16列、共2行，题中给定 bitmap 点阵，要求将它存到0号字模并在第2行第3列显示。按①～⑤填写每处空缺（每空2分）。\n// 已知接线和字模数据如下\n#include <LiquidCrystal.h>\nLiquidCrystal lcd(12, 11, 5, 4, 3, 2);\nbyte bitmap[8] = {\n  B00000, B01010, B01010, B00000,\n  B10001, B01110, B00000, B00000\n};\nvoid setup() {\n  lcd.____①____(16, 2);\n  lcd.createChar(____②____, bitmap);\n  lcd.setCursor(____③____, 1);\n  lcd.____④____(____⑤____);\n}\nvoid loop() {\n}",
     "source": "12月31日复习录音 10:05–11:32 · LCD 自定义字符：createChar 与 write",
     "difficulty": "适中",
-    "explanation": "lcd.begin(16,2) 初始化显示；createChar(0,bitmap) 创建字模；setCursor(2,1) 设置位置；write((byte)0) 显示编号0字模",
+    "explanation": "按①～⑤逐空评分，函数名及常量注意大小写；等价且满足题意的答案可以给分。",
     "rubric": [
       {
-        "text": "lcd.begin(16,2) 初始化显示",
+        "text": "① begin：初始化 LCD1602 显示区域",
         "points": 2
       },
       {
-        "text": "createChar(0,bitmap) 创建字模",
-        "points": 3
-      },
-      {
-        "text": "setCursor(2,1) 设置位置",
+        "text": "② 0：创建编号0的字模",
         "points": 2
       },
       {
-        "text": "write((byte)0) 显示编号0字模",
-        "points": 3
+        "text": "③ 2：第3列的下标为2",
+        "points": 2
+      },
+      {
+        "text": "④ write：按编号显示自定义字符",
+        "points": 2
+      },
+      {
+        "text": "⑤ (byte)0：字节类型的0号字符；byte(0) 等等价强制转换也可",
+        "points": 2
       }
     ],
-    "codeAnswer": "lcd.begin(16, 2);\nlcd.createChar(0, bitmap);\nlcd.setCursor(2, 1);\nlcd.write((byte)0);"
+    "codeAnswer": "// 已知接线和字模数据如下\n#include <LiquidCrystal.h>\nLiquidCrystal lcd(12, 11, 5, 4, 3, 2);\nbyte bitmap[8] = {\n  B00000, B01010, B01010, B00000,\n  B10001, B01110, B00000, B00000\n};\nvoid setup() {\n  lcd.begin(16, 2);\n  lcd.createChar(0, bitmap);\n  lcd.setCursor(2, 1);\n  lcd.write((byte)0);\n}\nvoid loop() {\n}",
+    "blankAnswers": [
+      "begin",
+      "0",
+      "2",
+      "write",
+      "(byte)0"
+    ]
   },
   {
     "id": "mcu-060",
@@ -1274,29 +1285,40 @@
     "type": "code",
     "chapter": 4,
     "topic": "pulseIn 函数与超声波代码填空",
-    "stem": "已完成 Trig 触发且 echoPin 已配置。补两行代码：用 pulseIn 获取高电平时长 t（μs），再按340m/s计算距离 distance（cm）。不必重写 setup/loop。",
+    "stem": "HC-SR04 超声波测距。已知声速340m/s，Trig 接 D8，Echo 接 D9。请填写①～⑤，获取回波高电平时长并计算距离（cm）；第④空填以 cm/μs 为单位的声速，第⑤空填往返路程换算的除数（每空2分）。\n// 超声波测距：引脚及串口已给定\nconst int trigPin = 8;\nconst int echoPin = 9;\nvoid setup() {\n  pinMode(trigPin, OUTPUT);\n  pinMode(echoPin, INPUT);\n  Serial.begin(9600);\n}\nvoid loop() {\n  digitalWrite(trigPin, LOW);\n  delayMicroseconds(2);\n  digitalWrite(trigPin, ____①____);\n  delayMicroseconds(10);\n  digitalWrite(trigPin, LOW);\n  unsigned long t = ____②____(echoPin, ____③____);\n  float distance = t * ____④____ / ____⑤____;\n  Serial.println(distance);\n  delay(100);\n}",
     "source": "12月31日复习录音 17:17–18:04、20:43–21:30 · pulseIn 函数与超声波代码填空",
     "difficulty": "适中",
-    "explanation": "pulseIn 函数与 echoPin 参数正确；HIGH 参数正确；返回值存入 t 并按微秒换算；距离公式单位正确，乘0.034再除2（或乘0.017）",
+    "explanation": "按①～⑤逐空评分，函数名及常量注意大小写；等价且满足题意的答案可以给分。",
     "rubric": [
       {
-        "text": "pulseIn 函数与 echoPin 参数正确",
-        "points": 3
-      },
-      {
-        "text": "HIGH 参数正确",
+        "text": "① HIGH：发出触发用的高电平",
         "points": 2
       },
       {
-        "text": "返回值存入 t 并按微秒换算",
+        "text": "② pulseIn：测量脉冲宽度",
         "points": 2
       },
       {
-        "text": "距离公式单位正确，乘0.034再除2（或乘0.017）",
-        "points": 3
+        "text": "③ HIGH：测Echo高电平持续时间",
+        "points": 2
+      },
+      {
+        "text": "④ 0.034（或0.034f）：340m/s=0.034cm/μs",
+        "points": 2
+      },
+      {
+        "text": "⑤ 2（或2.0、2.0f）：往返路程除以2",
+        "points": 2
       }
     ],
-    "codeAnswer": "unsigned long t = pulseIn(echoPin, HIGH);\nfloat distance = t * 0.034f / 2.0f;"
+    "codeAnswer": "// 超声波测距：引脚及串口已给定\nconst int trigPin = 8;\nconst int echoPin = 9;\nvoid setup() {\n  pinMode(trigPin, OUTPUT);\n  pinMode(echoPin, INPUT);\n  Serial.begin(9600);\n}\nvoid loop() {\n  digitalWrite(trigPin, LOW);\n  delayMicroseconds(2);\n  digitalWrite(trigPin, HIGH);\n  delayMicroseconds(10);\n  digitalWrite(trigPin, LOW);\n  unsigned long t = pulseIn(echoPin, HIGH);\n  float distance = t * 0.034f / 2.0f;\n  Serial.println(distance);\n  delay(100);\n}",
+    "blankAnswers": [
+      "HIGH",
+      "pulseIn",
+      "HIGH",
+      "0.034f",
+      "2.0f"
+    ]
   },
   {
     "id": "mcu-085",
@@ -1448,53 +1470,79 @@
     "type": "code",
     "chapter": 4,
     "topic": "考前编程重点：LED、LCD、超声波",
-    "stem": "LED 阳极通过限流电阻接 D13、阴极接 GND。只补写两条关键语句：设置 D13 为输出，并点亮 LED。",
+    "stem": "LED 闪烁程序。LED 阳极经限流电阻接 D13，阴极接 GND，要求点亮1秒、熄灭1秒，反复执行。填出①～⑤（每空2分）。\n// LED 闪烁\nconst int ledPin = 13;\nvoid setup() {\n  ____①____(ledPin, ____②____);\n}\nvoid loop() {\n  ____③____(ledPin, ____④____);\n  delay(1000);\n  digitalWrite(ledPin, ____⑤____);\n  delay(1000);\n}",
     "source": "12月31日复习录音 20:43–21:30 · 考前编程重点：LED、LCD、超声波",
     "difficulty": "适中",
-    "explanation": "pinMode函数与引脚13正确；OUTPUT 大写常量正确；digitalWrite函数与引脚13正确；HIGH 大写常量正确",
+    "explanation": "按①～⑤逐空评分，函数名及常量注意大小写；等价且满足题意的答案可以给分。",
     "rubric": [
       {
-        "text": "pinMode函数与引脚13正确",
+        "text": "① pinMode：配置引脚模式",
         "points": 2
       },
       {
-        "text": "OUTPUT 大写常量正确",
-        "points": 3
-      },
-      {
-        "text": "digitalWrite函数与引脚13正确",
+        "text": "② OUTPUT：输出模式",
         "points": 2
       },
       {
-        "text": "HIGH 大写常量正确",
-        "points": 3
+        "text": "③ digitalWrite：设置输出数字电平",
+        "points": 2
+      },
+      {
+        "text": "④ HIGH：点亮 LED（本题接法）",
+        "points": 2
+      },
+      {
+        "text": "⑤ LOW：熄灭 LED",
+        "points": 2
       }
     ],
-    "codeAnswer": "pinMode(13, OUTPUT);\ndigitalWrite(13, HIGH);"
+    "codeAnswer": "// LED 闪烁\nconst int ledPin = 13;\nvoid setup() {\n  pinMode(ledPin, OUTPUT);\n}\nvoid loop() {\n  digitalWrite(ledPin, HIGH);\n  delay(1000);\n  digitalWrite(ledPin, LOW);\n  delay(1000);\n}",
+    "blankAnswers": [
+      "pinMode",
+      "OUTPUT",
+      "digitalWrite",
+      "HIGH",
+      "LOW"
+    ]
   },
   {
     "id": "mcu-095",
     "type": "code",
     "chapter": 4,
     "topic": "考前编程重点：LED、LCD、超声波",
-    "stem": "电位器滑动端接 A0，LED 正确接至 D9 PWM 输出。已配置引脚，补写三条核心语句：读取旋钮、映射到PWM范围、输出至D9。",
+    "stem": "电位器控制 LED 亮度。旋钮滑动端接 A0，LED 接 D9（PWM）。要求读取模拟量、将全部 ADC 读数范围映射到 PWM 范围、控制亮度，填出①～⑤（每空2分）。\n// 电位器调光\nconst int sensorPin = A0;\nconst int ledPin = 9;\nvoid setup() {\n  pinMode(ledPin, OUTPUT);\n}\nvoid loop() {\n  int raw = ____①____(sensorPin);\n  int duty = map(raw, 0, ____②____, 0, ____③____);\n  ____④____(____⑤____, duty);\n}",
     "source": "12月31日复习录音 20:43–21:30 · 考前编程重点：LED、LCD、超声波",
     "difficulty": "适中",
-    "explanation": "analogRead(A0) 读取原始值；map 的 5 个参数、范围0~1023映射0~255正确；analogWrite(9,duty) 输出PWM",
+    "explanation": "按①～⑤逐空评分，函数名及常量注意大小写；等价且满足题意的答案可以给分。",
     "rubric": [
       {
-        "text": "analogRead(A0) 读取原始值",
-        "points": 3
+        "text": "① analogRead：读取A0模拟量",
+        "points": 2
       },
       {
-        "text": "map 的 5 个参数、范围0~1023映射0~255正确",
-        "points": 4
+        "text": "② 1023：10位ADC最大读数",
+        "points": 2
       },
       {
-        "text": "analogWrite(9,duty) 输出PWM",
-        "points": 3
+        "text": "③ 255：PWM输出参数上限",
+        "points": 2
+      },
+      {
+        "text": "④ analogWrite：输出PWM",
+        "points": 2
+      },
+      {
+        "text": "⑤ ledPin（或9）：D9输出引脚",
+        "points": 2
       }
     ],
-    "codeAnswer": "int raw = analogRead(A0);\nint duty = map(raw, 0, 1023, 0, 255);\nanalogWrite(9, duty);"
+    "codeAnswer": "// 电位器调光\nconst int sensorPin = A0;\nconst int ledPin = 9;\nvoid setup() {\n  pinMode(ledPin, OUTPUT);\n}\nvoid loop() {\n  int raw = analogRead(sensorPin);\n  int duty = map(raw, 0, 1023, 0, 255);\n  analogWrite(ledPin, duty);\n}",
+    "blankAnswers": [
+      "analogRead",
+      "1023",
+      "255",
+      "analogWrite",
+      "ledPin"
+    ]
   }
 ]
