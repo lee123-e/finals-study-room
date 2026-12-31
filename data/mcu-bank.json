@@ -1544,5 +1544,596 @@
       "analogWrite",
       "ledPin"
     ]
+  },
+  {
+    "id": "mcu-096",
+    "type": "choice",
+    "chapter": 1,
+    "topic": "断电后怎样保留一个数",
+    "stem": "执行 EEPROM.write(12, 90) 后，再执行 EEPROM.read(12)。两个函数的第一个参数12均表示什么？",
+    "source": "录音 03:15、14:30 · 原课件第 139–142 页 · 断电后怎样保留一个数 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "EEPROM.write(address,value) 写入一个字节，EEPROM.read(address) 读取指定地址；12是存储地址，90是数据。",
+    "parameterFocus": true,
+    "answer": 2,
+    "options": [
+      "要保存的数据",
+      "从启动到现在的时间",
+      "EEPROM存储地址",
+      "Arduino引脚号"
+    ]
+  },
+  {
+    "id": "mcu-097",
+    "type": "fill",
+    "chapter": 1,
+    "topic": "断电后怎样保留一个数",
+    "stem": "已将 byte 型数据 47 写入 EEPROM 地址 6。调用 EEPROM.read(6) 返回的数值为____。（填整数）",
+    "source": "录音 03:15、14:30 · 原课件第 139–142 页 · 断电后怎样保留一个数 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "read的参数6是地址，返回该地址存储的字节47。",
+    "parameterFocus": true,
+    "answer": [
+      "47"
+    ]
+  },
+  {
+    "id": "mcu-098",
+    "type": "choice",
+    "chapter": 1,
+    "topic": "串口的速度和收发方向",
+    "stem": "Serial.begin(115200) 中的115200表示什么？",
+    "source": "录音 06:30–09:45 · 原课件第 72–76、168、233–240 页 · 串口的速度和收发方向 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "begin的参数是通信速率，串口监视器的设置必须与之匹配。",
+    "parameterFocus": true,
+    "answer": 1,
+    "options": [
+      "串口接收缓存容量",
+      "串口通信波特率",
+      "串口引脚编号",
+      "每次发送的字节数"
+    ]
+  },
+  {
+    "id": "mcu-099",
+    "type": "choice",
+    "chapter": 1,
+    "topic": "串口的速度和收发方向",
+    "stem": "Serial.available() 不带参数，通常返回什么？",
+    "source": "录音 06:30–09:45 · 原课件第 72–76、168、233–240 页 · 串口的速度和收发方向 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "available检查可读取的字节数；read读取下一个字节。",
+    "parameterFocus": true,
+    "answer": 3,
+    "options": [
+      "指定引脚当前电平",
+      "读到的第一个字节",
+      "上次发送的字节数",
+      "接收缓冲区中可读取的字节数"
+    ]
+  },
+  {
+    "id": "mcu-100",
+    "type": "fill",
+    "chapter": 1,
+    "topic": "暂停与计时怎么选",
+    "stem": "delay(250) 的参数250表示等待250____。（填单位）",
+    "source": "录音 09:45 · 原课件第 193、295、337–340 页 · 暂停与计时怎么选 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "delay的参数单位为毫秒；250毫秒=0.25秒。",
+    "parameterFocus": true,
+    "answer": [
+      "毫秒",
+      "ms"
+    ]
+  },
+  {
+    "id": "mcu-101",
+    "type": "judge",
+    "chapter": 1,
+    "topic": "暂停与计时怎么选",
+    "stem": "millis() 的参数用于设置延时时间。",
+    "source": "录音 09:45 · 原课件第 193、295、337–340 页 · 暂停与计时怎么选 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "millis() 无参数，返回自启动以来经过的毫秒数，不是延时函数。",
+    "parameterFocus": true,
+    "answer": false
+  },
+  {
+    "id": "mcu-102",
+    "type": "choice",
+    "chapter": 1,
+    "topic": "让输入范围匹配输出范围",
+    "stem": "map(raw, 0, 1023, 0, 255) 中的第二、第三个参数表示什么？",
+    "source": "录音 11:30、17:30 · 原课件第 284–285、299 页 · 让输入范围匹配输出范围 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "map(value,fromLow,fromHigh,toLow,toHigh)：第2、3个参数为原范围。",
+    "parameterFocus": true,
+    "answer": 0,
+    "options": [
+      "输入范围的下限、上限",
+      "输出范围的下限、上限",
+      "引脚号和参考电压",
+      "目标值和输出引脚"
+    ]
+  },
+  {
+    "id": "mcu-103",
+    "type": "choice",
+    "chapter": 1,
+    "topic": "让输入范围匹配输出范围",
+    "stem": "map(raw, 0, 1023, 255, 0) 与 map(raw, 0, 1023, 0, 255) 相比，输出有什么区别？",
+    "source": "录音 11:30、17:30 · 原课件第 284–285、299 页 · 让输入范围匹配输出范围 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "第4、5个参数是目标范围；把255和0换序会反向映射。",
+    "parameterFocus": true,
+    "answer": 2,
+    "options": [
+      "原输入范围变成0～255",
+      "输入raw不再变化",
+      "输出范围方向反转，raw越大，映射值越小",
+      "输出恒为255"
+    ]
+  },
+  {
+    "id": "mcu-104",
+    "type": "fill",
+    "chapter": 1,
+    "topic": "让输入范围匹配输出范围",
+    "stem": "map(x, 10, 50, 0, 100) 中第五个参数100是目标范围的____。（填上限或下限）",
+    "source": "录音 11:30、17:30 · 原课件第 284–285、299 页 · 让输入范围匹配输出范围 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "第4个参数toLow为目标下限，第5个toHigh为目标上限。",
+    "parameterFocus": true,
+    "answer": [
+      "上限",
+      "上界",
+      "最大值",
+      "最大"
+    ]
+  },
+  {
+    "id": "mcu-105",
+    "type": "choice",
+    "chapter": 2,
+    "topic": "配置、读取和写入",
+    "stem": "pinMode(7, INPUT_PULLUP) 中第二个参数的作用是什么？",
+    "source": "录音 15:00 · 原课件第 188、193、246、250 页 · 配置、读取和写入 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "pinMode(pin,mode) 配置引脚模式，INPUT_PULLUP为内部上拉输入。",
+    "parameterFocus": true,
+    "answer": 3,
+    "options": [
+      "读取D7上的模拟电压",
+      "输出PWM占空比",
+      "给D7写入低电平",
+      "将D7配置为启用内部上拉的输入"
+    ]
+  },
+  {
+    "id": "mcu-106",
+    "type": "choice",
+    "chapter": 2,
+    "topic": "配置、读取和写入",
+    "stem": "digitalWrite(5, LOW) 中参数5和LOW依次表示什么？",
+    "source": "录音 15:00 · 原课件第 188、193、246、250 页 · 配置、读取和写入 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "digitalWrite(pin,value)：第一项引脚，第二项HIGH或LOW。",
+    "parameterFocus": true,
+    "answer": 0,
+    "options": [
+      "数字引脚号、输出电平",
+      "引脚模式、输出电平",
+      "PWM参数、ADC读数",
+      "输出电平、数字引脚号"
+    ]
+  },
+  {
+    "id": "mcu-107",
+    "type": "fill",
+    "chapter": 2,
+    "topic": "配置、读取和写入",
+    "stem": "analogRead(A2) 的参数A2表示所读取的____。（填中文概念）",
+    "source": "录音 15:00 · 原课件第 188、193、246、250 页 · 配置、读取和写入 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "A2是模拟输入引脚标识，返回ADC整数读数。",
+    "parameterFocus": true,
+    "answer": [
+      "模拟输入引脚",
+      "模拟引脚",
+      "引脚",
+      "输入引脚",
+      "模拟端口"
+    ]
+  },
+  {
+    "id": "mcu-108",
+    "type": "choice",
+    "chapter": 2,
+    "topic": "从程序参数算占空比",
+    "stem": "analogWrite(10, 64) 中的64代表什么？",
+    "source": "录音 18:00、21:15 · 原课件第 223–226、280 页 · 从程序参数算占空比 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "第一个参数为PWM输出引脚，第二个参数为0～255的占空比控制值。",
+    "parameterFocus": true,
+    "answer": 2,
+    "options": [
+      "模拟输入电压64V",
+      "PWM周期64ms",
+      "PWM输出参数，是0～255范围中的数值",
+      "D64引脚号"
+    ]
+  },
+  {
+    "id": "mcu-109",
+    "type": "judge",
+    "chapter": 2,
+    "topic": "从程序参数算占空比",
+    "stem": "analogWrite(pin, value) 的第二个参数是一个以伏特为单位的实际模拟电压值。",
+    "source": "录音 18:00、21:15 · 原课件第 223–226、280 页 · 从程序参数算占空比 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "Uno的analogWrite是PWM控制，value是0～255的数值，非伏特单位。",
+    "parameterFocus": true,
+    "answer": false
+  },
+  {
+    "id": "mcu-110",
+    "type": "choice",
+    "chapter": 3,
+    "topic": "蜂鸣器：有源和无源",
+    "stem": "需要让D6上的无源蜂鸣器发出600 Hz的声音并持续2秒，应该使用哪条语句？",
+    "source": "12月31日复习录音 06:08–06:55 · 蜂鸣器：有源和无源 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "tone(pin,frequency,duration) 的参数为引脚、Hz、ms，2秒为2000ms。",
+    "parameterFocus": true,
+    "answer": 3,
+    "options": [
+      "tone(6,2000,600);",
+      "tone(600,6,2000);",
+      "tone(6,600,2);",
+      "tone(6,600,2000);"
+    ]
+  },
+  {
+    "id": "mcu-111",
+    "type": "fill",
+    "chapter": 3,
+    "topic": "蜂鸣器：有源和无源",
+    "stem": "tone(9, 1200, 500) 的第二个参数1200的单位为____。",
+    "source": "12月31日复习录音 06:08–06:55 · 蜂鸣器：有源和无源 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "第二个参数为频率（Hz），第三个为持续时间（ms）。",
+    "parameterFocus": true,
+    "answer": [
+      "Hz",
+      "赫兹"
+    ]
+  },
+  {
+    "id": "mcu-112",
+    "type": "choice",
+    "chapter": 3,
+    "topic": "LCD1602：规格、初始化与光标",
+    "stem": "LCD1602 初始化时应写 lcd.begin(16,2)，为什么16在前、2在后？",
+    "source": "12月31日复习录音 08:10–10:05 · LCD1602：规格、初始化与光标 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "begin(cols,rows) 配置显示尺寸，setCursor(col,row) 才是坐标。",
+    "parameterFocus": true,
+    "answer": 0,
+    "options": [
+      "begin的参数依次为列数、行数",
+      "begin的参数依次为行数、列数",
+      "begin的两个参数是起始列、起始行",
+      "第一个参数是字符编号"
+    ]
+  },
+  {
+    "id": "mcu-113",
+    "type": "fill",
+    "chapter": 3,
+    "topic": "LCD1602：规格、初始化与光标",
+    "stem": "lcd.setCursor(0, 1) 将光标置于第____行第1列。（填自然数，从第1行开始描述）",
+    "source": "12月31日复习录音 08:10–10:05 · LCD1602：规格、初始化与光标 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "先列下标后行下标，从0开始。row=1对应第2行。",
+    "parameterFocus": true,
+    "answer": [
+      "2"
+    ]
+  },
+  {
+    "id": "mcu-114",
+    "type": "choice",
+    "chapter": 3,
+    "topic": "LCD 自定义字符：createChar 与 write",
+    "stem": "lcd.createChar(5, iconData) 中第二个参数 iconData 的含义是什么？",
+    "source": "12月31日复习录音 10:05–11:32 · LCD 自定义字符：createChar 与 write · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "createChar(number, bitmap) 第1项是字模编号，第2项是点阵数据数组。",
+    "parameterFocus": true,
+    "answer": 2,
+    "options": [
+      "第5行的列号",
+      "自定义字模编号",
+      "包含自定义字符点阵的字节数组",
+      "液晶显示器的列数"
+    ]
+  },
+  {
+    "id": "mcu-115",
+    "type": "choice",
+    "chapter": 3,
+    "topic": "LCD 自定义字符：createChar 与 write",
+    "stem": "在 LCD 已初始化并创建编号3的自定义字符后，希望在当前光标位置显示此字符，应该调用哪条语句？",
+    "source": "12月31日复习录音 10:05–11:32 · LCD 自定义字符：createChar 与 write · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "createChar保存字模，write写字符编码；print(3)显示数字文本3。",
+    "parameterFocus": true,
+    "answer": 3,
+    "options": [
+      "lcd.createChar(3, iconData);",
+      "lcd.print(3);",
+      "lcd.setCursor(3, 0);",
+      "lcd.write((byte)3);"
+    ]
+  },
+  {
+    "id": "mcu-116",
+    "type": "judge",
+    "chapter": 3,
+    "topic": "LCD 自定义字符：createChar 与 write",
+    "stem": "lcd.createChar(3, iconData) 的第一个参数3表示屏幕上的第三列。",
+    "source": "12月31日复习录音 10:05–11:32 · LCD 自定义字符：createChar 与 write · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "3是自定义字符编号，而不是屏幕位置。位置由setCursor控制。",
+    "parameterFocus": true,
+    "answer": false
+  },
+  {
+    "id": "mcu-117",
+    "type": "choice",
+    "chapter": 4,
+    "topic": "pulseIn 函数与超声波代码填空",
+    "stem": "HC-SR04的Trig接D7，Echo接D4。要获取有效的回波脉冲持续时间，哪种调用正确？",
+    "source": "12月31日复习录音 17:17–18:04、20:43–21:30 · pulseIn 函数与超声波代码填空 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "pulseIn第一个参数为实际测量的Echo引脚4，第二个参数HIGH；340是声速不是电平常量。",
+    "parameterFocus": true,
+    "answer": 1,
+    "options": [
+      "pulseIn(7, HIGH)",
+      "pulseIn(4, HIGH)",
+      "pulseIn(HIGH, 4)",
+      "pulseIn(4, 340)"
+    ]
+  },
+  {
+    "id": "mcu-118",
+    "type": "fill",
+    "chapter": 4,
+    "topic": "pulseIn 函数与超声波代码填空",
+    "stem": "pulseIn(4, HIGH) 的返回值在 Arduino Uno 上通常以____为单位。",
+    "source": "12月31日复习录音 17:17–18:04、20:43–21:30 · pulseIn 函数与超声波代码填空 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "返回指定电平的脉冲宽度，单位为微秒。",
+    "parameterFocus": true,
+    "answer": [
+      "微秒",
+      "μs",
+      "us",
+      "µs"
+    ]
+  },
+  {
+    "id": "mcu-119",
+    "type": "choice",
+    "chapter": 4,
+    "topic": "pulseIn 函数与超声波代码填空",
+    "stem": "pulseIn(6, LOW) 的含义是什么？",
+    "source": "12月31日复习录音 17:17–18:04、20:43–21:30 · pulseIn 函数与超声波代码填空 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "第二个参数指定想测量的电平，LOW表示低电平；超声波题通常填HIGH。",
+    "parameterFocus": true,
+    "answer": 2,
+    "options": [
+      "把D6输出设为LOW",
+      "读取D6的模拟电压",
+      "测量D6上的低电平脉冲持续时间",
+      "等待6毫秒"
+    ]
+  },
+  {
+    "id": "mcu-120",
+    "type": "choice",
+    "chapter": 4,
+    "topic": "舵机：Servo 与角度控制",
+    "stem": "把舵机控制线连接到D6，并命令它转到60°，哪组语句正确？",
+    "source": "12月31日复习录音 18:03–18:48 · 舵机：Servo 与角度控制 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "attach(pin)绑定引脚，write(angle)设定角度。",
+    "parameterFocus": true,
+    "answer": 3,
+    "options": [
+      "myservo.attach(60); myservo.write(6);",
+      "myservo.write(6); myservo.attach(60);",
+      "myservo.attach(6); myservo.attach(60);",
+      "myservo.attach(6); myservo.write(60);"
+    ]
+  },
+  {
+    "id": "mcu-121",
+    "type": "fill",
+    "chapter": 4,
+    "topic": "舵机：Servo 与角度控制",
+    "stem": "myservo.write(45) 中的45表示目标旋转____（填中文物理量），不是引脚号。",
+    "source": "12月31日复习录音 18:03–18:48 · 舵机：Servo 与角度控制 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "位置舵机的write接收目标角度参数。",
+    "parameterFocus": true,
+    "answer": [
+      "角度",
+      "位置角度",
+      "舵机角度"
+    ]
+  },
+  {
+    "id": "mcu-122",
+    "type": "choice",
+    "chapter": 4,
+    "topic": "步进电机：脉冲驱动和步数",
+    "stem": "四线构造函数 Stepper(200, 8, 9, 10, 11) 中后四个参数的作用是什么？",
+    "source": "12月31日复习录音 18:48–20:43 · 步进电机：脉冲驱动和步数 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "构造函数第一个参数是每圈步数，其余四个按驱动电路接线填写。",
+    "parameterFocus": true,
+    "answer": 0,
+    "options": [
+      "按实际接线声明四个驱动控制引脚",
+      "依次规定四个目标角度",
+      "指定四种允许的转速",
+      "设置电机每圈步数"
+    ]
+  },
+  {
+    "id": "mcu-123",
+    "type": "choice",
+    "chapter": 4,
+    "topic": "步进电机：脉冲驱动和步数",
+    "stem": "一台步进电机的步距角为0.9°，按四线接法使用D8、D9、D10、D11。应怎样创建对象？",
+    "source": "12月31日复习录音 18:48–20:43 · 步进电机：脉冲驱动和步数 · 函数参数专项",
+    "difficulty": "基础",
+    "explanation": "每圈步数=360÷0.9=400，构造函数第一参数是步数而非步距角。",
+    "parameterFocus": true,
+    "answer": 2,
+    "options": [
+      "Stepper motor(0.9, 8, 9, 10, 11);",
+      "Stepper motor(360, 8, 9, 10, 11);",
+      "Stepper motor(400, 8, 9, 10, 11);",
+      "Stepper motor(90, 8, 9, 10, 11);"
+    ]
+  },
+  {
+    "id": "mcu-124",
+    "type": "code",
+    "chapter": 3,
+    "topic": "LCD1602：规格、初始化与光标",
+    "stem": "LCD1602 显示普通字符。按题目给定接线，在第1行第4列显示 OK，填①～⑤（每空2分）。\n// LCD1602 普通字符显示\n#include <LiquidCrystal.h>\nLiquidCrystal lcd(12, 11, 5, 4, 3, 2);\nvoid setup() {\n  lcd.____①____(____②____, ____③____);\n  lcd.setCursor(____④____, ____⑤____);\n  lcd.print(\"OK\");\n}\nvoid loop() {\n}",
+    "source": "12月31日复习录音 08:10–10:05 · LCD1602：规格、初始化与光标 · 函数参数专项",
+    "difficulty": "适中",
+    "explanation": "按①～⑤逐空评分；参数位置、单位和函数大小写必须正确，符合题意的等价写法可给分。",
+    "parameterFocus": true,
+    "codeAnswer": "// LCD1602 普通字符显示\n#include <LiquidCrystal.h>\nLiquidCrystal lcd(12, 11, 5, 4, 3, 2);\nvoid setup() {\n  lcd.begin(16, 2);\n  lcd.setCursor(3, 0);\n  lcd.print(\"OK\");\n}\nvoid loop() {\n}",
+    "blankAnswers": [
+      "begin",
+      "16",
+      "2",
+      "3",
+      "0"
+    ],
+    "rubric": [
+      {
+        "text": "① begin：初始化显示区域",
+        "points": 2
+      },
+      {
+        "text": "② 16：列数",
+        "points": 2
+      },
+      {
+        "text": "③ 2：行数",
+        "points": 2
+      },
+      {
+        "text": "④ 3：第4列下标",
+        "points": 2
+      },
+      {
+        "text": "⑤ 0：第1行下标",
+        "points": 2
+      }
+    ]
+  },
+  {
+    "id": "mcu-125",
+    "type": "code",
+    "chapter": 4,
+    "topic": "考前编程重点：LED、LCD、超声波",
+    "stem": "LED 通过限流电阻接D5，阴极接GND。电位器接A1。要求读取电位器后反向映射：在 ADC 为0时PWM最亮，在ADC为1023时熄灭。按①～⑤补全（每空2分）。\n// 电位器反向调光\nconst int sensorPin = A1;\nconst int ledPin = 5;\nvoid setup() {\n  pinMode(ledPin, OUTPUT);\n}\nvoid loop() {\n  int raw = analogRead(____①____);\n  int duty = map(raw, 0, 1023, ____②____, ____③____);\n  analogWrite(____④____, ____⑤____);\n}",
+    "source": "12月31日复习录音 20:43–21:30 · 考前编程重点：LED、LCD、超声波 · 函数参数专项",
+    "difficulty": "适中",
+    "explanation": "按①～⑤逐空评分；参数位置、单位和函数大小写必须正确，符合题意的等价写法可给分。",
+    "parameterFocus": true,
+    "codeAnswer": "// 电位器反向调光\nconst int sensorPin = A1;\nconst int ledPin = 5;\nvoid setup() {\n  pinMode(ledPin, OUTPUT);\n}\nvoid loop() {\n  int raw = analogRead(sensorPin);\n  int duty = map(raw, 0, 1023, 255, 0);\n  analogWrite(ledPin, duty);\n}",
+    "blankAnswers": [
+      "sensorPin",
+      "255",
+      "0",
+      "ledPin",
+      "duty"
+    ],
+    "rubric": [
+      {
+        "text": "① sensorPin（或A1）：模拟输入引脚",
+        "points": 2
+      },
+      {
+        "text": "② 255：目标起始值，ADC为0时最亮",
+        "points": 2
+      },
+      {
+        "text": "③ 0：目标结束值，ADC为1023时熄灭",
+        "points": 2
+      },
+      {
+        "text": "④ ledPin（或5）：PWM输出引脚",
+        "points": 2
+      },
+      {
+        "text": "⑤ duty：映射后的占空比参数",
+        "points": 2
+      }
+    ]
+  },
+  {
+    "id": "mcu-126",
+    "type": "code",
+    "chapter": 4,
+    "topic": "pulseIn 函数与超声波代码填空",
+    "stem": "HC-SR04 Trig接D6，Echo接D7。使用题给函数实现超声波触发、测量并计算cm距离，声速340m/s。④空填写测量电平；⑤空填写将往返微秒数直接换算成单程厘米数的乘数。填①～⑤（每空2分）。\n// HC-SR04 往返时间测距\nconst int trigPin = 6;\nconst int echoPin = 7;\nvoid setup() {\n  pinMode(trigPin, ____①____);\n  pinMode(echoPin, ____②____);\n  Serial.begin(9600);\n}\nvoid loop() {\n  digitalWrite(trigPin, LOW);\n  delayMicroseconds(2);\n  digitalWrite(trigPin, HIGH);\n  delayMicroseconds(10);\n  digitalWrite(trigPin, LOW);\n  unsigned long us = pulseIn(____③____, ____④____);\n  float cm = us * ____⑤____;\n  Serial.println(cm);\n  delay(100);\n}",
+    "source": "12月31日复习录音 17:17–18:04、20:43–21:30 · pulseIn 函数与超声波代码填空 · 函数参数专项",
+    "difficulty": "适中",
+    "explanation": "按①～⑤逐空评分；参数位置、单位和函数大小写必须正确，符合题意的等价写法可给分。",
+    "parameterFocus": true,
+    "codeAnswer": "// HC-SR04 往返时间测距\nconst int trigPin = 6;\nconst int echoPin = 7;\nvoid setup() {\n  pinMode(trigPin, OUTPUT);\n  pinMode(echoPin, INPUT);\n  Serial.begin(9600);\n}\nvoid loop() {\n  digitalWrite(trigPin, LOW);\n  delayMicroseconds(2);\n  digitalWrite(trigPin, HIGH);\n  delayMicroseconds(10);\n  digitalWrite(trigPin, LOW);\n  unsigned long us = pulseIn(echoPin, HIGH);\n  float cm = us * 0.017f;\n  Serial.println(cm);\n  delay(100);\n}",
+    "blankAnswers": [
+      "OUTPUT",
+      "INPUT",
+      "echoPin",
+      "HIGH",
+      "0.017f"
+    ],
+    "rubric": [
+      {
+        "text": "① OUTPUT：Trig输出模式",
+        "points": 2
+      },
+      {
+        "text": "② INPUT：Echo输入模式",
+        "points": 2
+      },
+      {
+        "text": "③ echoPin（或7）：回波测量引脚",
+        "points": 2
+      },
+      {
+        "text": "④ HIGH：测高电平脉冲宽度",
+        "points": 2
+      },
+      {
+        "text": "⑤ 0.017（或0.017f）：340m/s=0.034cm/μs，往返除以2",
+        "points": 2
+      }
+    ]
   }
 ]
