@@ -532,5 +532,969 @@
         "points": 4
       }
     ]
+  },
+  {
+    "id": "mcu-037",
+    "type": "choice",
+    "chapter": 3,
+    "topic": "LED 极性与限流电阻",
+    "stem": "普通直插 LED 的长脚通常对应哪一极？",
+    "source": "12月31日复习录音 05:00–06:08 · LED 极性与限流电阻",
+    "difficulty": "基础",
+    "explanation": "长脚通常是阳极（正极）。",
+    "answer": 1,
+    "options": [
+      "阴极",
+      "阳极",
+      "无极性",
+      "公共端"
+    ]
+  },
+  {
+    "id": "mcu-038",
+    "type": "fill",
+    "chapter": 3,
+    "topic": "LED 极性与限流电阻",
+    "stem": "为防止电流过大损坏 LED，电路应串联____。",
+    "source": "12月31日复习录音 05:00–06:08 · LED 极性与限流电阻",
+    "difficulty": "基础",
+    "explanation": "串联限流电阻可以限制 LED 电流。",
+    "answer": [
+      "限流电阻",
+      "电阻"
+    ]
+  },
+  {
+    "id": "mcu-039",
+    "type": "judge",
+    "chapter": 3,
+    "topic": "LED 极性与限流电阻",
+    "stem": "在 LED 阳极接数字输出（串联电阻）、阴极接 GND 的电路中，输出 HIGH 可使 LED 点亮。",
+    "source": "12月31日复习录音 05:00–06:08 · LED 极性与限流电阻",
+    "difficulty": "基础",
+    "explanation": "正向导通时发光。",
+    "answer": true
+  },
+  {
+    "id": "mcu-040",
+    "type": "choice",
+    "chapter": 3,
+    "topic": "蜂鸣器：有源和无源",
+    "stem": "区分有源和无源蜂鸣器的主要依据是什么？",
+    "source": "12月31日复习录音 06:08–06:55 · 蜂鸣器：有源和无源",
+    "difficulty": "基础",
+    "explanation": "有源带振荡电路，无源需要外部周期信号。",
+    "answer": 0,
+    "options": [
+      "是否有内置振荡电路",
+      "是否使用数字引脚",
+      "外壳颜色",
+      "是否超过 5 V"
+    ]
+  },
+  {
+    "id": "mcu-041",
+    "type": "judge",
+    "chapter": 3,
+    "topic": "蜂鸣器：有源和无源",
+    "stem": "无源蜂鸣器只接恒定直流电源就能持续正常发声。",
+    "source": "12月31日复习录音 06:08–06:55 · 蜂鸣器：有源和无源",
+    "difficulty": "基础",
+    "explanation": "无源蜂鸣器需要交变信号。",
+    "answer": false
+  },
+  {
+    "id": "mcu-042",
+    "type": "choice",
+    "chapter": 3,
+    "topic": "蜂鸣器：有源和无源",
+    "stem": "tone(8, 440, 1000) 的含义是什么？",
+    "source": "12月31日复习录音 06:08–06:55 · 蜂鸣器：有源和无源",
+    "difficulty": "基础",
+    "explanation": "参数顺序为引脚、频率 Hz、时间 ms。",
+    "answer": 1,
+    "options": [
+      "D8 输出 1000 Hz 持续 440 ms",
+      "D8 输出 440 Hz 持续 1000 ms",
+      "D440 输出 8 Hz",
+      "D8 输出高电平 1000 秒"
+    ]
+  },
+  {
+    "id": "mcu-043",
+    "type": "fill",
+    "chapter": 3,
+    "topic": "蜂鸣器：有源和无源",
+    "stem": "Arduino 停止指定引脚的 tone 声音输出可用____函数（填写名称）。",
+    "source": "12月31日复习录音 06:08–06:55 · 蜂鸣器：有源和无源",
+    "difficulty": "基础",
+    "explanation": "noTone(pin) 停止输出。",
+    "answer": [
+      "noTone",
+      "noTone()"
+    ]
+  },
+  {
+    "id": "mcu-044",
+    "type": "short",
+    "chapter": 3,
+    "topic": "蜂鸣器：有源和无源",
+    "stem": "简述有源与无源蜂鸣器的区别，并说明 tone 函数的三个参数。",
+    "source": "12月31日复习录音 06:08–06:55 · 蜂鸣器：有源和无源",
+    "difficulty": "基础",
+    "explanation": "有源内置振荡电路，通电可发声；无源需外部交变信号；tone 的参数依次为引脚、频率（Hz）、持续时间（ms）",
+    "rubric": [
+      {
+        "text": "有源内置振荡电路，通电可发声；无源需外部交变信号",
+        "points": 4
+      },
+      {
+        "text": "tone 的参数依次为引脚、频率（Hz）、持续时间（ms）",
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "mcu-045",
+    "type": "choice",
+    "chapter": 3,
+    "topic": "数码管：共阴与共阳、段码",
+    "stem": "共阴极数码管公共端接 GND 时，点亮某一段需给该段什么电平？",
+    "source": "12月31日复习录音 06:55–08:10 · 数码管：共阴与共阳、段码",
+    "difficulty": "基础",
+    "explanation": "共阴极各段的阴极接地，段阳极输出高电平才正向导通。",
+    "answer": 1,
+    "options": [
+      "LOW",
+      "HIGH",
+      "高阻态",
+      "任意电平"
+    ]
+  },
+  {
+    "id": "mcu-046",
+    "type": "fill",
+    "chapter": 3,
+    "topic": "数码管：共阴与共阳、段码",
+    "stem": "显示数字 0 时，七段数码管中间的____段不应点亮。（填写段编号）",
+    "source": "12月31日复习录音 06:55–08:10 · 数码管：共阴与共阳、段码",
+    "difficulty": "基础",
+    "explanation": "外侧 a～f 点亮，中间 g 熄灭。",
+    "answer": [
+      "g",
+      "g段"
+    ]
+  },
+  {
+    "id": "mcu-047",
+    "type": "choice",
+    "chapter": 3,
+    "topic": "数码管：共阴与共阳、段码",
+    "stem": "段码顺序 a,b,c,d,e,f,g,dp，显示 0 且小数点不亮。若码为 00000011，该数码管为？",
+    "source": "12月31日复习录音 06:55–08:10 · 数码管：共阴与共阳、段码",
+    "difficulty": "适中",
+    "explanation": "a～f 需要亮，0 表示亮，因此是共阳极。",
+    "answer": 2,
+    "options": [
+      "共阴极",
+      "无法判断",
+      "共阳极",
+      "两种极性都一样"
+    ]
+  },
+  {
+    "id": "mcu-048",
+    "type": "judge",
+    "chapter": 3,
+    "topic": "数码管：共阴与共阳、段码",
+    "stem": "显示同一个数字且位序相同，共阴极与共阳极直接驱动的段码通常逐位取反。",
+    "source": "12月31日复习录音 06:55–08:10 · 数码管：共阴与共阳、段码",
+    "difficulty": "基础",
+    "explanation": "同一段在共阴极高电平亮，共阳极低电平亮。",
+    "answer": true
+  },
+  {
+    "id": "mcu-049",
+    "type": "short",
+    "chapter": 3,
+    "topic": "数码管：共阴与共阳、段码",
+    "stem": "怎样根据段码表判断是共阴还是共阳数码管？以数字 0 为例。",
+    "source": "12月31日复习录音 06:55–08:10 · 数码管：共阴与共阳、段码",
+    "difficulty": "基础",
+    "explanation": "数字0应点亮 a、b、c、d、e、f，中间g不亮；亮段用1表示则为共阴；亮段用0表示则为共阳（按题给位序判断）",
+    "rubric": [
+      {
+        "text": "数字0应点亮 a、b、c、d、e、f，中间g不亮",
+        "points": 4
+      },
+      {
+        "text": "亮段用1表示则为共阴；亮段用0表示则为共阳（按题给位序判断）",
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "mcu-050",
+    "type": "choice",
+    "chapter": 3,
+    "topic": "LCD1602：规格、初始化与光标",
+    "stem": "LCD1602 最多同时显示多少个普通字符？",
+    "source": "12月31日复习录音 08:10–10:05 · LCD1602：规格、初始化与光标",
+    "difficulty": "基础",
+    "explanation": "两行、每行16字符，共32字符。",
+    "answer": 1,
+    "options": [
+      "16",
+      "32",
+      "1602",
+      "64"
+    ]
+  },
+  {
+    "id": "mcu-051",
+    "type": "fill",
+    "chapter": 3,
+    "topic": "LCD1602：规格、初始化与光标",
+    "stem": "并行接口 LCD1602 的 Arduino 控制库通常是____。（填写库名）",
+    "source": "12月31日复习录音 08:10–10:05 · LCD1602：规格、初始化与光标",
+    "difficulty": "基础",
+    "explanation": "课上 LCD1602 使用 LiquidCrystal 库。",
+    "answer": [
+      "LiquidCrystal",
+      "LiquidCrystal.h",
+      "#include <LiquidCrystal.h>"
+    ]
+  },
+  {
+    "id": "mcu-052",
+    "type": "choice",
+    "chapter": 3,
+    "topic": "LCD1602：规格、初始化与光标",
+    "stem": "要将光标移到 LCD1602 的第2行第5列，应写哪句？",
+    "source": "12月31日复习录音 08:10–10:05 · LCD1602：规格、初始化与光标",
+    "difficulty": "适中",
+    "explanation": "先列后行，从0开始，第5列是4，第2行是1。",
+    "answer": 2,
+    "options": [
+      "lcd.setCursor(2,5);",
+      "lcd.setCursor(1,4);",
+      "lcd.setCursor(4,1);",
+      "lcd.setCursor(5,2);"
+    ]
+  },
+  {
+    "id": "mcu-053",
+    "type": "judge",
+    "chapter": 3,
+    "topic": "LCD1602：规格、初始化与光标",
+    "stem": "lcd.begin(16,2) 的第一个参数是行数。",
+    "source": "12月31日复习录音 08:10–10:05 · LCD1602：规格、初始化与光标",
+    "difficulty": "基础",
+    "explanation": "第一个参数是列数。",
+    "answer": false
+  },
+  {
+    "id": "mcu-054",
+    "type": "fill",
+    "chapter": 3,
+    "topic": "LCD1602：规格、初始化与光标",
+    "stem": "LCD1602 的有效最大列下标为____。",
+    "source": "12月31日复习录音 08:10–10:05 · LCD1602：规格、初始化与光标",
+    "difficulty": "基础",
+    "explanation": "列下标从0开始，有16列。",
+    "answer": [
+      "15"
+    ]
+  },
+  {
+    "id": "mcu-055",
+    "type": "choice",
+    "chapter": 3,
+    "topic": "LCD 自定义字符：createChar 与 write",
+    "stem": "lcd.createChar(0, bitmap) 中的 0 表示什么？",
+    "source": "12月31日复习录音 10:05–11:32 · LCD 自定义字符：createChar 与 write",
+    "difficulty": "基础",
+    "explanation": "第一个参数是自定义字符编号。",
+    "answer": 2,
+    "options": [
+      "显示列号",
+      "显示行号",
+      "自定义字符存储编号",
+      "点阵高度"
+    ]
+  },
+  {
+    "id": "mcu-056",
+    "type": "fill",
+    "chapter": 3,
+    "topic": "LCD 自定义字符：createChar 与 write",
+    "stem": "创建 LCD 自定义字符应调用 lcd.____(编号, 点阵数组)。（填写函数名）",
+    "source": "12月31日复习录音 10:05–11:32 · LCD 自定义字符：createChar 与 write",
+    "difficulty": "基础",
+    "explanation": "createChar 保存自定义字模。",
+    "answer": [
+      "createChar",
+      "createChar()"
+    ]
+  },
+  {
+    "id": "mcu-057",
+    "type": "choice",
+    "chapter": 3,
+    "topic": "LCD 自定义字符：createChar 与 write",
+    "stem": "创建编号0的自定义字符后，正确显示它的语句为？",
+    "source": "12月31日复习录音 10:05–11:32 · LCD 自定义字符：createChar 与 write",
+    "difficulty": "基础",
+    "explanation": "write 按字符编码显示，(byte)0 明确表示字节0。",
+    "answer": 1,
+    "options": [
+      "lcd.print(0);",
+      "lcd.write((byte)0);",
+      "lcd.begin(0,0);",
+      "lcd.createChar(0,0);"
+    ]
+  },
+  {
+    "id": "mcu-058",
+    "type": "judge",
+    "chapter": 3,
+    "topic": "LCD 自定义字符：createChar 与 write",
+    "stem": "调用 lcd.createChar(0, bitmap) 后，自定义字符会立即在 LCD 当前光标位置显示。",
+    "source": "12月31日复习录音 10:05–11:32 · LCD 自定义字符：createChar 与 write",
+    "difficulty": "基础",
+    "explanation": "createChar 只保存字模，还需用 write 按编号显示。",
+    "answer": false
+  },
+  {
+    "id": "mcu-059",
+    "type": "code",
+    "chapter": 3,
+    "topic": "LCD 自定义字符：createChar 与 write",
+    "stem": "已正确创建 lcd 对象，题目给定 byte bitmap[8]。写出初始化 LCD1602、将字模存到编号0、移动到第2行第3列、显示自定义字符的四条语句。",
+    "source": "12月31日复习录音 10:05–11:32 · LCD 自定义字符：createChar 与 write",
+    "difficulty": "适中",
+    "explanation": "lcd.begin(16,2) 初始化显示；createChar(0,bitmap) 创建字模；setCursor(2,1) 设置位置；write((byte)0) 显示编号0字模",
+    "rubric": [
+      {
+        "text": "lcd.begin(16,2) 初始化显示",
+        "points": 2
+      },
+      {
+        "text": "createChar(0,bitmap) 创建字模",
+        "points": 3
+      },
+      {
+        "text": "setCursor(2,1) 设置位置",
+        "points": 2
+      },
+      {
+        "text": "write((byte)0) 显示编号0字模",
+        "points": 3
+      }
+    ],
+    "codeAnswer": "lcd.begin(16, 2);\nlcd.createChar(0, bitmap);\nlcd.setCursor(2, 1);\nlcd.write((byte)0);"
+  },
+  {
+    "id": "mcu-060",
+    "type": "choice",
+    "chapter": 3,
+    "topic": "多位数码管动态扫描",
+    "stem": "4位数码管动态扫描的原理是什么？",
+    "source": "12月31日复习录音 11:32–12:05 · 多位数码管动态扫描",
+    "difficulty": "基础",
+    "explanation": "轮流选通每位，扫描足够快利用视觉暂留。",
+    "answer": 1,
+    "options": [
+      "四位永久同时导通",
+      "快速轮流显示每一位",
+      "四位始终显示同一段码",
+      "只显示第一位"
+    ]
+  },
+  {
+    "id": "mcu-061",
+    "type": "judge",
+    "chapter": 3,
+    "topic": "多位数码管动态扫描",
+    "stem": "动态扫描看起来四位同时亮，因此电路中的四位任何时刻都同时被选通。",
+    "source": "12月31日复习录音 11:32–12:05 · 多位数码管动态扫描",
+    "difficulty": "基础",
+    "explanation": "正常动态扫描时轮流选通，不是同时导通。",
+    "answer": false
+  },
+  {
+    "id": "mcu-062",
+    "type": "short",
+    "chapter": 3,
+    "topic": "多位数码管动态扫描",
+    "stem": "简述多位数码管动态扫描的工作原理。",
+    "source": "12月31日复习录音 11:32–12:05 · 多位数码管动态扫描",
+    "difficulty": "基础",
+    "explanation": "按位轮流选通，送出当前位对应的段码；高速循环，利用视觉暂留形成同时显示效果；节省 I/O",
+    "rubric": [
+      {
+        "text": "按位轮流选通，送出当前位对应的段码",
+        "points": 4
+      },
+      {
+        "text": "高速循环，利用视觉暂留形成同时显示效果；节省 I/O",
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "mcu-063",
+    "type": "choice",
+    "chapter": 4,
+    "topic": "光敏电阻、NTC 与 PTC",
+    "stem": "光敏电阻受到更强光照时，通常阻值怎样变化？",
+    "source": "12月31日复习录音 12:05–15:05 · 光敏电阻、NTC 与 PTC",
+    "difficulty": "基础",
+    "explanation": "光照增强时光敏电阻阻值通常减小。",
+    "answer": 1,
+    "options": [
+      "变大",
+      "变小",
+      "不变",
+      "必然为零"
+    ]
+  },
+  {
+    "id": "mcu-064",
+    "type": "fill",
+    "chapter": 4,
+    "topic": "光敏电阻、NTC 与 PTC",
+    "stem": "本课程实验及考试的热敏电阻采用____温度系数（填正或负）。",
+    "source": "12月31日复习录音 12:05–15:05 · 光敏电阻、NTC 与 PTC",
+    "difficulty": "基础",
+    "explanation": "老师明确指定 NTC，即负温度系数。",
+    "answer": [
+      "负",
+      "负温度系数",
+      "NTC"
+    ]
+  },
+  {
+    "id": "mcu-065",
+    "type": "judge",
+    "chapter": 4,
+    "topic": "光敏电阻、NTC 与 PTC",
+    "stem": "所有热敏电阻的阻值都随温度升高而减小。",
+    "source": "12月31日复习录音 12:05–15:05 · 光敏电阻、NTC 与 PTC",
+    "difficulty": "基础",
+    "explanation": "NTC随温度升高而减小；PTC正相反。",
+    "answer": false
+  },
+  {
+    "id": "mcu-066",
+    "type": "choice",
+    "chapter": 4,
+    "topic": "光敏电阻、NTC 与 PTC",
+    "stem": "光敏、热敏电阻实验为何通常串联固定电阻？",
+    "source": "12月31日复习录音 12:05–15:05 · 光敏电阻、NTC 与 PTC",
+    "difficulty": "基础",
+    "explanation": "传感器与固定电阻组成分压，避免低阻时过流。",
+    "answer": 0,
+    "options": [
+      "用来形成分压并限制电流",
+      "用来把模拟信号变成数字信号",
+      "代替温度传感器",
+      "改变主控位数"
+    ]
+  },
+  {
+    "id": "mcu-067",
+    "type": "choice",
+    "chapter": 4,
+    "topic": "判断分压电路：A0 的电压增减",
+    "stem": "5V→光敏电阻→A0→固定电阻→GND。光照增强时，A0 电压如何变化？",
+    "source": "12月31日复习录音 12:40–15:25 · 判断分压电路：A0 的电压增减",
+    "difficulty": "适中",
+    "explanation": "上方光敏阻值降低，下方固定，分压公式使输出升高。",
+    "answer": 1,
+    "options": [
+      "降低",
+      "升高",
+      "不变",
+      "一定为0"
+    ]
+  },
+  {
+    "id": "mcu-068",
+    "type": "choice",
+    "chapter": 4,
+    "topic": "判断分压电路：A0 的电压增减",
+    "stem": "5V→固定电阻→A0→NTC→GND。温度升高，analogRead(A0) 变化如何？",
+    "source": "12月31日复习录音 12:40–15:25 · 判断分压电路：A0 的电压增减",
+    "difficulty": "适中",
+    "explanation": "NTC在下方，阻值下降，A0/GND之间的电压减小，ADC读数下降。",
+    "answer": 2,
+    "options": [
+      "增大",
+      "不变",
+      "减小",
+      "无法读取"
+    ]
+  },
+  {
+    "id": "mcu-069",
+    "type": "fill",
+    "chapter": 4,
+    "topic": "判断分压电路：A0 的电压增减",
+    "stem": "Arduino 模拟输入 A0 测得的是 A0 相对于____的电压。",
+    "source": "12月31日复习录音 12:40–15:25 · 判断分压电路：A0 的电压增减",
+    "difficulty": "基础",
+    "explanation": "模拟输入测相对于地的电压。",
+    "answer": [
+      "GND",
+      "地",
+      "地线",
+      "地电位"
+    ]
+  },
+  {
+    "id": "mcu-070",
+    "type": "judge",
+    "chapter": 4,
+    "topic": "判断分压电路：A0 的电压增减",
+    "stem": "只要传感器是光敏电阻，光照增强就一定使模拟读数增大，与接线方式无关。",
+    "source": "12月31日复习录音 12:40–15:25 · 判断分压电路：A0 的电压增减",
+    "difficulty": "基础",
+    "explanation": "固定电阻的位置决定趋势；传感器在上/下方时结果相反。",
+    "answer": false
+  },
+  {
+    "id": "mcu-071",
+    "type": "short",
+    "chapter": 4,
+    "topic": "判断分压电路：A0 的电压增减",
+    "stem": "说明如何根据分压电路判断光照增强或 NTC 温升时 A0 读数的增减。",
+    "source": "12月31日复习录音 12:40–15:25 · 判断分压电路：A0 的电压增减",
+    "difficulty": "基础",
+    "explanation": "先判断传感器阻值变小，A0测其相对GND的电压；写出 U_A0=VCC×R下/(R上+R下)；传感器在上方A0增大；在下方A0减小",
+    "rubric": [
+      {
+        "text": "先判断传感器阻值变小，A0测其相对GND的电压",
+        "points": 3
+      },
+      {
+        "text": "写出 U_A0=VCC×R下/(R上+R下)",
+        "points": 2
+      },
+      {
+        "text": "传感器在上方A0增大；在下方A0减小",
+        "points": 3
+      }
+    ]
+  },
+  {
+    "id": "mcu-072",
+    "type": "choice",
+    "chapter": 4,
+    "topic": "DHT11 温湿度传感器",
+    "stem": "DHT11 是哪种传感器？",
+    "source": "12月31日复习录音 15:20–16:30 · DHT11 温湿度传感器",
+    "difficulty": "基础",
+    "explanation": "DHT11用于同时测量温度和相对湿度。",
+    "answer": 2,
+    "options": [
+      "光敏传感器",
+      "距离传感器",
+      "温湿度传感器",
+      "位移传感器"
+    ]
+  },
+  {
+    "id": "mcu-073",
+    "type": "choice",
+    "chapter": 4,
+    "topic": "DHT11 温湿度传感器",
+    "stem": "按老师本次复习给出的口径，DHT11的测量范围为？",
+    "source": "12月31日复习录音 15:20–16:30 · DHT11 温湿度传感器",
+    "difficulty": "基础",
+    "explanation": "本次课程范围明确为0～50℃、20%～90% RH。",
+    "answer": 0,
+    "options": [
+      "温度0～50℃、湿度20%～90% RH",
+      "温度-40～100℃、湿度0～100% RH",
+      "温度0～100℃、湿度0～50% RH",
+      "温度20～90℃、湿度0～50% RH"
+    ]
+  },
+  {
+    "id": "mcu-074",
+    "type": "fill",
+    "chapter": 4,
+    "topic": "DHT11 温湿度传感器",
+    "stem": "DHT11 传出的温湿度数据采用数字____格式，需经过解析后使用。",
+    "source": "12月31日复习录音 15:20–16:30 · DHT11 温湿度传感器",
+    "difficulty": "基础",
+    "explanation": "DHT11输出按通信协议编码的数据。",
+    "answer": [
+      "编码",
+      "编码格式"
+    ]
+  },
+  {
+    "id": "mcu-075",
+    "type": "judge",
+    "chapter": 4,
+    "topic": "DHT11 温湿度传感器",
+    "stem": "DHT11 的输出可以直接当作模拟电压，无需解析。",
+    "source": "12月31日复习录音 15:20–16:30 · DHT11 温湿度传感器",
+    "difficulty": "基础",
+    "explanation": "DHT11输出编码的数字信号，需要解码。",
+    "answer": false
+  },
+  {
+    "id": "mcu-076",
+    "type": "choice",
+    "chapter": 4,
+    "topic": "HC-SR04 超声波测距原理",
+    "stem": "HC-SR04 测得的是超声波发射到接收的往返时间，距离公式为？",
+    "source": "12月31日复习录音 16:30–17:17 · HC-SR04 超声波测距原理",
+    "difficulty": "基础",
+    "explanation": "往返一共走过两倍目标距离。",
+    "answer": 2,
+    "options": [
+      "v/t",
+      "v×t",
+      "v×t/2",
+      "2v×t"
+    ]
+  },
+  {
+    "id": "mcu-077",
+    "type": "fill",
+    "chapter": 4,
+    "topic": "HC-SR04 超声波测距原理",
+    "stem": "本课程计算超声波测距，未给声速时默认____ m/s。",
+    "source": "12月31日复习录音 16:30–17:17 · HC-SR04 超声波测距原理",
+    "difficulty": "基础",
+    "explanation": "老师明确规定默认340m/s。",
+    "answer": [
+      "340"
+    ]
+  },
+  {
+    "id": "mcu-078",
+    "type": "choice",
+    "chapter": 4,
+    "topic": "HC-SR04 超声波测距原理",
+    "stem": "若 HC-SR04 Echo 高电平保持 2000 μs，声速340m/s，距离为多少？",
+    "source": "12月31日复习录音 16:30–17:17 · HC-SR04 超声波测距原理",
+    "difficulty": "适中",
+    "explanation": "2000×0.034/2=34厘米。",
+    "answer": 1,
+    "options": [
+      "68 cm",
+      "34 cm",
+      "3.4 cm",
+      "17 cm"
+    ]
+  },
+  {
+    "id": "mcu-079",
+    "type": "judge",
+    "chapter": 4,
+    "topic": "HC-SR04 超声波测距原理",
+    "stem": "用往返时间计算距离时，不需要除以2。",
+    "source": "12月31日复习录音 16:30–17:17 · HC-SR04 超声波测距原理",
+    "difficulty": "基础",
+    "explanation": "用往返时间乘声速得到的是往返总路程。",
+    "answer": false
+  },
+  {
+    "id": "mcu-080",
+    "type": "short",
+    "chapter": 4,
+    "topic": "HC-SR04 超声波测距原理",
+    "stem": "简述超声波测距的基本过程及公式。",
+    "source": "12月31日复习录音 16:30–17:17 · HC-SR04 超声波测距原理",
+    "difficulty": "基础",
+    "explanation": "发射超声波，遇障碍物反射后接收；测量发射到接收的往返时间 t；d=vt/2；声速按题给或本课340m/s",
+    "rubric": [
+      {
+        "text": "发射超声波，遇障碍物反射后接收",
+        "points": 3
+      },
+      {
+        "text": "测量发射到接收的往返时间 t",
+        "points": 2
+      },
+      {
+        "text": "d=vt/2；声速按题给或本课340m/s",
+        "points": 3
+      }
+    ]
+  },
+  {
+    "id": "mcu-081",
+    "type": "choice",
+    "chapter": 4,
+    "topic": "pulseIn 函数与超声波代码填空",
+    "stem": "pulseIn(echoPin, HIGH) 的返回值表示什么？",
+    "source": "12月31日复习录音 17:17–18:04、20:43–21:30 · pulseIn 函数与超声波代码填空",
+    "difficulty": "基础",
+    "explanation": "pulseIn测脉宽，返回微秒数。",
+    "answer": 0,
+    "options": [
+      "Echo 引脚高电平脉冲持续时间，单位μs",
+      "目标距离，单位cm",
+      "Echo 引脚的电压",
+      "超声波频率"
+    ]
+  },
+  {
+    "id": "mcu-082",
+    "type": "fill",
+    "chapter": 4,
+    "topic": "pulseIn 函数与超声波代码填空",
+    "stem": "测量 HC-SR04 Echo 引脚高电平持续时间：pulseIn(echoPin, ____);",
+    "source": "12月31日复习录音 17:17–18:04、20:43–21:30 · pulseIn 函数与超声波代码填空",
+    "difficulty": "基础",
+    "explanation": "Echo脉冲是高电平，填写大写 HIGH。",
+    "answer": [
+      "HIGH"
+    ]
+  },
+  {
+    "id": "mcu-083",
+    "type": "judge",
+    "chapter": 4,
+    "topic": "pulseIn 函数与超声波代码填空",
+    "stem": "pulseIn 函数第二个参数可以写 HIGH，也可以按需要写 LOW。",
+    "source": "12月31日复习录音 17:17–18:04、20:43–21:30 · pulseIn 函数与超声波代码填空",
+    "difficulty": "基础",
+    "explanation": "测哪种电平的脉冲就写对应常量；HC-SR04回波通常测HIGH。",
+    "answer": true
+  },
+  {
+    "id": "mcu-084",
+    "type": "code",
+    "chapter": 4,
+    "topic": "pulseIn 函数与超声波代码填空",
+    "stem": "已完成 Trig 触发且 echoPin 已配置。补两行代码：用 pulseIn 获取高电平时长 t（μs），再按340m/s计算距离 distance（cm）。不必重写 setup/loop。",
+    "source": "12月31日复习录音 17:17–18:04、20:43–21:30 · pulseIn 函数与超声波代码填空",
+    "difficulty": "适中",
+    "explanation": "pulseIn 函数与 echoPin 参数正确；HIGH 参数正确；返回值存入 t 并按微秒换算；距离公式单位正确，乘0.034再除2（或乘0.017）",
+    "rubric": [
+      {
+        "text": "pulseIn 函数与 echoPin 参数正确",
+        "points": 3
+      },
+      {
+        "text": "HIGH 参数正确",
+        "points": 2
+      },
+      {
+        "text": "返回值存入 t 并按微秒换算",
+        "points": 2
+      },
+      {
+        "text": "距离公式单位正确，乘0.034再除2（或乘0.017）",
+        "points": 3
+      }
+    ],
+    "codeAnswer": "unsigned long t = pulseIn(echoPin, HIGH);\nfloat distance = t * 0.034f / 2.0f;"
+  },
+  {
+    "id": "mcu-085",
+    "type": "choice",
+    "chapter": 4,
+    "topic": "舵机：Servo 与角度控制",
+    "stem": "本课普通位置舵机标准控制角度范围为？",
+    "source": "12月31日复习录音 18:03–18:48 · 舵机：Servo 与角度控制",
+    "difficulty": "基础",
+    "explanation": "老师明确本实验舵机0～180°。",
+    "answer": 2,
+    "options": [
+      "0～90°",
+      "0～360°",
+      "0～180°",
+      "0～255°"
+    ]
+  },
+  {
+    "id": "mcu-086",
+    "type": "fill",
+    "chapter": 4,
+    "topic": "舵机：Servo 与角度控制",
+    "stem": "Servo 对象用____函数绑定相应的控制引脚。",
+    "source": "12月31日复习录音 18:03–18:48 · 舵机：Servo 与角度控制",
+    "difficulty": "基础",
+    "explanation": "attach(pin)绑定引脚。",
+    "answer": [
+      "attach",
+      "attach()"
+    ]
+  },
+  {
+    "id": "mcu-087",
+    "type": "choice",
+    "chapter": 4,
+    "topic": "舵机：Servo 与角度控制",
+    "stem": "myservo.write(120) 的含义是什么？",
+    "source": "12月31日复习录音 18:03–18:48 · 舵机：Servo 与角度控制",
+    "difficulty": "基础",
+    "explanation": "Servo.write(angle)参数是目标角度。",
+    "answer": 1,
+    "options": [
+      "向 EEPROM 地址120写数据",
+      "命令位置舵机转到120°",
+      "绑定引脚120",
+      "让舵机连续转120圈"
+    ]
+  },
+  {
+    "id": "mcu-088",
+    "type": "judge",
+    "chapter": 4,
+    "topic": "舵机：Servo 与角度控制",
+    "stem": "本课程使用的普通位置舵机可以直接 write(360) 实现一个完整的360°旋转。",
+    "source": "12月31日复习录音 18:03–18:48 · 舵机：Servo 与角度控制",
+    "difficulty": "基础",
+    "explanation": "本课程位置舵机使用0～180°范围。",
+    "answer": false
+  },
+  {
+    "id": "mcu-089",
+    "type": "choice",
+    "chapter": 4,
+    "topic": "步进电机：脉冲驱动和步数",
+    "stem": "步进电机主要由哪种信号方式驱动？",
+    "source": "12月31日复习录音 18:48–20:43 · 步进电机：脉冲驱动和步数",
+    "difficulty": "基础",
+    "explanation": "步进电机按照控制脉冲/相序逐步转动。",
+    "answer": 2,
+    "options": [
+      "恒定电阻",
+      "模拟电压值直接等于角度",
+      "脉冲信号及驱动时序",
+      "光照变化"
+    ]
+  },
+  {
+    "id": "mcu-090",
+    "type": "choice",
+    "chapter": 4,
+    "topic": "步进电机：脉冲驱动和步数",
+    "stem": "步距角为1.8°的步进电机旋转一圈需要多少步？",
+    "source": "12月31日复习录音 18:48–20:43 · 步进电机：脉冲驱动和步数",
+    "difficulty": "适中",
+    "explanation": "360÷1.8=200。",
+    "answer": 3,
+    "options": [
+      "90",
+      "180",
+      "360",
+      "200"
+    ]
+  },
+  {
+    "id": "mcu-091",
+    "type": "fill",
+    "chapter": 4,
+    "topic": "步进电机：脉冲驱动和步数",
+    "stem": "四线构造函数 Stepper(steps,pin1,pin2,pin3,pin4) 中的 steps 表示每____的步数。",
+    "source": "12月31日复习录音 18:48–20:43 · 步进电机：脉冲驱动和步数",
+    "difficulty": "基础",
+    "explanation": "第一个参数是每转一整圈需要的步数。",
+    "answer": [
+      "圈",
+      "转一圈",
+      "一圈",
+      "转",
+      "转360度"
+    ]
+  },
+  {
+    "id": "mcu-092",
+    "type": "judge",
+    "chapter": 4,
+    "topic": "步进电机：脉冲驱动和步数",
+    "stem": "步进电机第一参数 steps=200 表示应把目标角度设为200°。",
+    "source": "12月31日复习录音 18:48–20:43 · 步进电机：脉冲驱动和步数",
+    "difficulty": "基础",
+    "explanation": "这是转一圈的步数，非目标角度。",
+    "answer": false
+  },
+  {
+    "id": "mcu-093",
+    "type": "short",
+    "chapter": 4,
+    "topic": "步进电机：脉冲驱动和步数",
+    "stem": "说明步进电机驱动方式、每圈步数的计算方法，并指出 Stepper 构造函数第一个参数含义。",
+    "source": "12月31日复习录音 18:48–20:43 · 步进电机：脉冲驱动和步数",
+    "difficulty": "基础",
+    "explanation": "采用脉冲信号/驱动时序，逐步转动；每圈步数=360°÷步距角；第一个参数是每转一圈所需步数",
+    "rubric": [
+      {
+        "text": "采用脉冲信号/驱动时序，逐步转动",
+        "points": 3
+      },
+      {
+        "text": "每圈步数=360°÷步距角",
+        "points": 3
+      },
+      {
+        "text": "第一个参数是每转一圈所需步数",
+        "points": 2
+      }
+    ]
+  },
+  {
+    "id": "mcu-094",
+    "type": "code",
+    "chapter": 4,
+    "topic": "考前编程重点：LED、LCD、超声波",
+    "stem": "LED 阳极通过限流电阻接 D13、阴极接 GND。只补写两条关键语句：设置 D13 为输出，并点亮 LED。",
+    "source": "12月31日复习录音 20:43–21:30 · 考前编程重点：LED、LCD、超声波",
+    "difficulty": "适中",
+    "explanation": "pinMode函数与引脚13正确；OUTPUT 大写常量正确；digitalWrite函数与引脚13正确；HIGH 大写常量正确",
+    "rubric": [
+      {
+        "text": "pinMode函数与引脚13正确",
+        "points": 2
+      },
+      {
+        "text": "OUTPUT 大写常量正确",
+        "points": 3
+      },
+      {
+        "text": "digitalWrite函数与引脚13正确",
+        "points": 2
+      },
+      {
+        "text": "HIGH 大写常量正确",
+        "points": 3
+      }
+    ],
+    "codeAnswer": "pinMode(13, OUTPUT);\ndigitalWrite(13, HIGH);"
+  },
+  {
+    "id": "mcu-095",
+    "type": "code",
+    "chapter": 4,
+    "topic": "考前编程重点：LED、LCD、超声波",
+    "stem": "电位器滑动端接 A0，LED 正确接至 D9 PWM 输出。已配置引脚，补写三条核心语句：读取旋钮、映射到PWM范围、输出至D9。",
+    "source": "12月31日复习录音 20:43–21:30 · 考前编程重点：LED、LCD、超声波",
+    "difficulty": "适中",
+    "explanation": "analogRead(A0) 读取原始值；map 的 5 个参数、范围0~1023映射0~255正确；analogWrite(9,duty) 输出PWM",
+    "rubric": [
+      {
+        "text": "analogRead(A0) 读取原始值",
+        "points": 3
+      },
+      {
+        "text": "map 的 5 个参数、范围0~1023映射0~255正确",
+        "points": 4
+      },
+      {
+        "text": "analogWrite(9,duty) 输出PWM",
+        "points": 3
+      }
+    ],
+    "codeAnswer": "int raw = analogRead(A0);\nint duty = map(raw, 0, 1023, 0, 255);\nanalogWrite(9, duty);"
   }
 ]

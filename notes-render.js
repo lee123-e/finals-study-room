@@ -90,7 +90,8 @@ function renderBody(section){
  return '<div class="note-body">'+out.join('')+'</div>';
 }
 function renderSection(s){
- return '<section class="chapter-section"><h3>'+esc(s.title)+'</h3>'+renderBody(s)+(s.source?'<div class="source"><strong>对应依据：</strong>'+esc(s.source)+'</div>':'')+'</section>';
+ const fig=typeof s.figure==='string'&&/^guides\/mcu-[a-z-]+\.svg$/.test(s.figure)?'<figure class="note-figure"><img src="'+esc(s.figure)+'" alt="'+esc(s.figureAlt||'考点示意图')+'"><figcaption>'+esc(s.figureAlt||'考点示意图')+'</figcaption></figure>':'';
+ return '<section class="chapter-section"><h3>'+esc(s.title)+'</h3>'+fig+renderBody(s)+(s.source?'<div class="source"><strong>对应依据：</strong>'+esc(s.source)+'</div>':'')+'</section>';
 }
 const api={emphasize,renderBody,renderSection};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.NoteRenderer=api;

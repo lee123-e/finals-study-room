@@ -80,3 +80,5 @@
 .note-code{display:block;max-width:100%;margin:10px 0 14px;padding:14px 15px;border:1px solid #dbe4ee;border-left:3px solid #8660b3;border-radius:10px;background:#f5f7fb;color:#253b59;font:14px/1.65 ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;white-space:pre;overflow-x:auto;overscroll-behavior-x:contain;tab-size:2}
 .note-code code{font:inherit;white-space:inherit}
 @media(max-width:560px){.note-code{padding:12px;font-size:12.5px}}
+
+.note-figure{margin:14px 0 18px;padding:12px;border:1px solid #dce5eb;border-radius:12px;background:#f6f9fb}.note-figure img{display:block;width:100%;max-width:720px;height:auto;margin:0 auto}.note-figure figcaption{font-size:13px;color:#516b7d;text-align:center;margin-top:8px}
